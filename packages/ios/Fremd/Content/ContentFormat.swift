@@ -6,7 +6,8 @@
 //  ("fremd.words/1", "fremd.grammar/1", "fremd.usage/1"), so content can later be
 //  downloaded instead of bundled. Steps and quiz questions are tagged unions keyed by
 //  "type": a type this build doesn't know decodes as `.unsupported` and is skipped, so
-//  newer content never breaks an older app. See FORMAT.md next to the Xcode project.
+//  newer content never breaks an older app. Text meant for the learner can be one string or
+//  one per native language (`Localized`). See FORMAT.md next to the Xcode project.
 //
 
 import Foundation
@@ -15,7 +16,8 @@ import Foundation
 
 nonisolated enum ContentFormat {
     /// The highest version of each format this build reads.
-    static let versions = ["fremd.words": 1, "fremd.grammar": 1, "fremd.usage": 1]
+    /// Version 2 lets learner-facing text come in several native languages.
+    static let versions = ["fremd.words": 2, "fremd.grammar": 2, "fremd.usage": 2]
 
     private struct Header: Decodable { var format: String }
 
@@ -29,6 +31,79 @@ nonisolated enum ContentFormat {
     }
 }
 
+// MARK: - Native language
+
+/// The language the learner already speaks: translations and explanations are shown in it.
+nonisolated enum NativeLanguage: String, CaseIterable, Identifiable, Codable, Sendable {
+    case en, de
+
+    var id: String { rawValue }
+
+    /// The language's name in itself, as a picker shows it.
+    var nativeName: String {
+        switch self {
+        case .en: "English"
+        case .de: "Deutsch"
+        }
+    }
+
+    static let key = "nativeLanguage"
+
+    /// German on a device set to German, English otherwise.
+    static var systemDefault: NativeLanguage {
+        Locale.preferredLanguages.first?.hasPrefix("de") == true ? .de : .en
+    }
+
+    /// The learner's choice in Settings.
+    static var current: NativeLanguage {
+        UserDefaults.standard.string(forKey: key).flatMap(NativeLanguage.init) ?? systemDefault
+    }
+}
+
+/// Text in several native languages, or one value for all of them. In JSON it is either the
+/// plain value (`"the house"`, or `["…"]` for a list) or an object by language code
+/// (`{"en": "the house", "de": "das Haus"}`). A language without its own value gets English.
+nonisolated struct Localized<Value: Codable & Hashable & Sendable>: Codable, Hashable, Sendable {
+    var values: [String: Value]
+
+    init(_ value: Value) { values = ["en": value] }
+    init(values: [String: Value]) { self.values = values }
+
+    init(from decoder: Decoder) throws {
+        let container = try decoder.singleValueContainer()
+        if let value = try? container.decode(Value.self) {
+            values = ["en": value]
+        } else {
+            values = try container.decode([String: Value].self)
+        }
+    }
+
+    func encode(to encoder: Encoder) throws {
+        var container = encoder.singleValueContainer()
+        if values.count == 1, let value = values["en"] {
+            try container.encode(value)
+        } else {
+            try container.encode(values)
+        }
+    }
+
+    /// The value in a language, or else in English; never in a third language.
+    func value(for language: NativeLanguage) -> Value? {
+        values[language.rawValue] ?? values["en"]
+    }
+
+    func has(_ language: NativeLanguage) -> Bool { values[language.rawValue] != nil }
+
+    /// The value in the learner's native language.
+    var current: Value? { value(for: .current) }
+}
+
+typealias LocalizedText = Localized<String>
+
+extension Localized where Value == String {
+    var text: String { current ?? "" }
+}
+
 // MARK: - Language
 
 nonisolated enum Language: String, CaseIterable, Identifiable, Codable, Sendable {
@@ -38,9 +113,9 @@ nonisolated enum Language: String, CaseIterable, Identifiable, Codable, Sendable
 
     var name: String {
         switch self {
-        case .es: "Spanish"
-        case .fr: "French"
-        case .it: "Italian"
+        case .es: String(localized: "Spanish")
+        case .fr: String(localized: "French")
+        case .it: String(localized: "Italian")
         }
     }
 
@@ -94,14 +169,42 @@ nonisolated struct WordEntry: Codable, Hashable, Identifiable, Sendable {
     var perMillion: Double
     /// The most frequent inflected forms, most frequent first.
     var forms: [String]
-    /// Short English translation for the card.
-    var gloss: String?
+    /// Short translation for the card.
+    var glossText: LocalizedText?
     /// Fuller meanings, most common first.
-    var senses: [String]?
+    var sensesText: Localized<[String]>?
     /// Noun gender: `m`, `f` or `mf`.
     var gender: String?
     var ipa: String?
-    var example: Example?
+    /// One example (version 1), or several, each translated into some native languages.
+    var exampleOne: Example?
+    var examples: [Example]?
+
+    enum CodingKeys: String, CodingKey {
+        case rank, word, pos, perMillion, forms, gender, ipa, examples
+        case glossText = "gloss", sensesText = "senses", exampleOne = "example"
+    }
+
+    var gloss: String? { glossText?.current }
+
+    /// Senses in the same language as the gloss, so a card never mixes two languages.
+    var senses: [String]? {
+        let native = NativeLanguage.current
+        let language: NativeLanguage = glossText?.has(native) == true ? native : .en
+        return sensesText?.values[language.rawValue]
+    }
+
+    /// An example translated into the gloss's language if there is one. Otherwise the sentence
+    /// alone: a German card shows no English translation.
+    var example: Example? {
+        let all = (examples ?? []) + (exampleOne.map { [$0] } ?? [])
+        let native = NativeLanguage.current
+        let language: NativeLanguage = glossText?.has(native) == true ? native : .en
+        if let match = all.first(where: { $0.translationText.has(language) }) {
+            return Example(text: match.text, translationText: Localized(values: match.translationText.values.filter { $0.key == language.rawValue }))
+        }
+        return all.first.map { Example(text: $0.text, translationText: Localized(values: [:])) }
+    }
 
     /// Stable identity across list rebuilds: rank can shift, headword and part of speech don't.
     var id: String { "\(word)|\(pos)" }
@@ -111,7 +214,13 @@ nonisolated struct WordEntry: Codable, Hashable, Identifiable, Sendable {
 
 nonisolated struct Example: Codable, Hashable, Sendable {
     var text: String
-    var translation: String
+    var translationText: LocalizedText
+
+    enum CodingKeys: String, CodingKey {
+        case text, translationText = "translation"
+    }
+
+    var translation: String { translationText.text }
 }
 
 // MARK: - Grammar
@@ -121,15 +230,24 @@ nonisolated struct GrammarSession: Codable, Identifiable, Hashable, Sendable {
     var format: String
     var id: String
     var language: Language
-    var title: String
-    var summary: String
+    var titleText: LocalizedText
+    var summaryText: LocalizedText
     /// CEFR level, A1 to C2.
     var level: String
     /// Sessions are grouped by unit and sorted by `order`.
-    var unit: String
+    var unitText: LocalizedText
     var order: Int
     var minutes: Int
     var steps: [LessonStep]
+
+    enum CodingKeys: String, CodingKey {
+        case format, id, language, level, order, minutes, steps
+        case titleText = "title", summaryText = "summary", unitText = "unit"
+    }
+
+    var title: String { titleText.text }
+    var summary: String { summaryText.text }
+    var unit: String { unitText.text }
 
     var exerciseCount: Int { steps.filter(\.isExercise).count }
 
@@ -176,18 +294,34 @@ nonisolated enum LessonStep: Codable, Sendable, Hashable {
 
 /// Teaching card: a title, Markdown body, an optional table and examples.
 nonisolated struct Explanation: Codable, Sendable, Hashable {
-    var title: String
-    var body: String?
+    var titleText: LocalizedText
+    var bodyText: LocalizedText?
     var table: TableBlock?
     var examples: [Example]?
-    var tip: String?
+    var tipText: LocalizedText?
+
+    enum CodingKeys: String, CodingKey {
+        case table, examples
+        case titleText = "title", bodyText = "body", tipText = "tip"
+    }
+
+    var title: String { titleText.text }
+    var body: String? { bodyText?.text }
+    var tip: String? { tipText?.text }
 }
 
 nonisolated struct TableBlock: Codable, Sendable, Hashable {
-    var columns: [String]?
-    var rows: [[String]]
+    var columnTexts: [LocalizedText]?
+    var rowTexts: [[LocalizedText]]
     /// Column drawn in the accent color, such as the endings of a conjugation table.
     var highlight: Int?
+
+    enum CodingKeys: String, CodingKey {
+        case highlight, columnTexts = "columns", rowTexts = "rows"
+    }
+
+    var columns: [String]? { columnTexts?.map(\.text) }
+    var rows: [[String]] { rowTexts.map { $0.map(\.text) } }
 }
 
 // MARK: - Exercises (shared by grammar sessions and usage quizzes)
@@ -249,27 +383,47 @@ nonisolated enum Exercise: Codable, Sendable, Hashable {
         case let .cloze(e): e.filledText
         case let .order(e): e.answer
         case .match: ""
-        case let .trueFalse(e): e.answer ? "True" : "False"
+        case let .trueFalse(e): e.answer ? String(localized: "True") : String(localized: "False")
         }
     }
 }
 
 /// Pick one option. `prompt` may contain `___` for a blank.
 nonisolated struct Choice: Codable, Sendable, Hashable {
-    var prompt: String
-    var translation: String?
-    var options: [String]
+    var promptText: LocalizedText
+    var translationText: LocalizedText?
+    var optionTexts: [LocalizedText]
     var answer: Int
-    var explanation: String?
+    var explanationText: LocalizedText?
+
+    enum CodingKeys: String, CodingKey {
+        case answer
+        case promptText = "prompt", translationText = "translation", optionTexts = "options"
+        case explanationText = "explanation"
+    }
+
+    var prompt: String { promptText.text }
+    var translation: String? { translationText?.text }
+    var options: [String] { optionTexts.map(\.text) }
+    var explanation: String? { explanationText?.text }
 }
 
 /// Type the missing word. `text` marks the answer in brackets: "Nosotros [hablamos] español."
 nonisolated struct Cloze: Codable, Sendable, Hashable {
     var text: String
     var alternatives: [String]?
-    var hint: String?
-    var translation: String?
-    var explanation: String?
+    var hintText: LocalizedText?
+    var translationText: LocalizedText?
+    var explanationText: LocalizedText?
+
+    enum CodingKeys: String, CodingKey {
+        case text, alternatives
+        case hintText = "hint", translationText = "translation", explanationText = "explanation"
+    }
+
+    var hint: String? { hintText?.text }
+    var translation: String? { translationText?.text }
+    var explanation: String? { explanationText?.text }
 
     var answer: String {
         guard let open = text.firstIndex(of: "["), let close = text[open...].firstIndex(of: "]") else { return "" }
@@ -287,25 +441,48 @@ nonisolated struct Cloze: Codable, Sendable, Hashable {
 
 /// Build the sentence from word tiles. Tiles are `answer` split on spaces, plus distractors.
 nonisolated struct Order: Codable, Sendable, Hashable {
-    var prompt: String
+    var promptText: LocalizedText
     var answer: String
     var distractors: [String]?
-    var explanation: String?
+    var explanationText: LocalizedText?
+
+    enum CodingKeys: String, CodingKey {
+        case answer, distractors
+        case promptText = "prompt", explanationText = "explanation"
+    }
+
+    var prompt: String { promptText.text }
+    var explanation: String? { explanationText?.text }
 
     var tokens: [String] { answer.split(separator: " ").map(String.init) }
 }
 
 /// Connect each item on the left with its partner on the right.
 nonisolated struct Match: Codable, Sendable, Hashable {
-    var prompt: String?
-    var pairs: [[String]]
-    var explanation: String?
+    var promptText: LocalizedText?
+    var pairTexts: [[LocalizedText]]
+    var explanationText: LocalizedText?
+
+    enum CodingKeys: String, CodingKey {
+        case promptText = "prompt", pairTexts = "pairs", explanationText = "explanation"
+    }
+
+    var prompt: String? { promptText?.text }
+    var pairs: [[String]] { pairTexts.map { $0.map(\.text) } }
+    var explanation: String? { explanationText?.text }
 }
 
 nonisolated struct TrueFalse: Codable, Sendable, Hashable {
-    var statement: String
+    var statementText: LocalizedText
     var answer: Bool
-    var explanation: String?
+    var explanationText: LocalizedText?
+
+    enum CodingKeys: String, CodingKey {
+        case answer, statementText = "statement", explanationText = "explanation"
+    }
+
+    var statement: String { statementText.text }
+    var explanation: String? { explanationText?.text }
 }
 
 // MARK: - Usage
@@ -320,7 +497,7 @@ nonisolated struct UsageItem: Codable, Identifiable, Hashable, Sendable {
     /// `news`, `book`, `radio`, `podcast`, … Shown as the item's label.
     var genre: String
     var title: String
-    var summary: String?
+    var summaryText: LocalizedText?
     var level: String
     var minutes: Int
     /// ISO date (2026-12-20), for news and clips.
@@ -332,6 +509,13 @@ nonisolated struct UsageItem: Codable, Identifiable, Hashable, Sendable {
     var glossary: [GlossaryItem]?
     var quiz: [LessonStep]
 
+    enum CodingKeys: String, CodingKey {
+        case format, id, language, kind, genre, title, level, minutes, published, source, media
+        case segments, glossary, quiz, summaryText = "summary"
+    }
+
+    var summary: String? { summaryText?.text }
+
     var isAudio: Bool { kind == "audio" && media != nil }
     var questions: [Exercise] { quiz.compactMap(\.exercise) }
 
@@ -340,11 +524,18 @@ nonisolated struct UsageItem: Codable, Identifiable, Hashable, Sendable {
 }
 
 nonisolated struct UsageSource: Codable, Sendable, Hashable {
-    var name: String
+    var nameText: LocalizedText
     var author: String?
     var year: Int?
     var url: String?
-    var license: String?
+    var licenseText: LocalizedText?
+
+    enum CodingKeys: String, CodingKey {
+        case author, year, url, nameText = "name", licenseText = "license"
+    }
+
+    var name: String { nameText.text }
+    var license: String? { licenseText?.text }
 }
 
 nonisolated struct Media: Codable, Sendable, Hashable {
@@ -356,14 +547,26 @@ nonisolated struct Media: Codable, Sendable, Hashable {
 
 nonisolated struct Segment: Codable, Sendable, Hashable {
     var text: String
-    var translation: String?
+    var translationText: LocalizedText?
     var speaker: String?
     /// Seconds into the clip, for transcripts.
     var start: Double?
     var end: Double?
+
+    enum CodingKeys: String, CodingKey {
+        case text, speaker, start, end, translationText = "translation"
+    }
+
+    var translation: String? { translationText?.text }
 }
 
 nonisolated struct GlossaryItem: Codable, Sendable, Hashable {
     var term: String
-    var meaning: String
+    var meaningText: LocalizedText
+
+    enum CodingKeys: String, CodingKey {
+        case term, meaningText = "meaning"
+    }
+
+    var meaning: String { meaningText.text }
 }

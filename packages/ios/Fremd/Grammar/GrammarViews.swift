@@ -19,8 +19,8 @@ struct GrammarView: View {
             let next = library.grammar.first { results.best[$0.id] == nil }
             ScrollView {
                 VStack(alignment: .leading, spacing: 28) {
-                    ScreenHeader(title: "Grammar",
-                                 subtitle: "\(results.completedCount(in: library.grammar)) of \(library.grammar.count) lessons done")
+                    ScreenHeader(title: String(localized: "Grammar"),
+                                 subtitle: String(localized: "\(results.completedCount(in: library.grammar)) of \(library.grammar.count) lessons done"))
 
                     if let next {
                         NextLessonCard(session: next) { session = .lesson(next) }
@@ -203,13 +203,13 @@ struct LessonPlayerView: View {
         SessionScaffold(clock: clock, progress: finished ? nil : flow.progress, title: finished ? session.title : nil, onClose: { dismiss() }) {
             if finished {
                 ResultView(
-                    title: "Lesson done",
+                    title: String(localized: "Lesson done"),
                     subtitle: session.title,
                     score: flow.score,
-                    detail: "\(flow.correctCount) of \(flow.exerciseCount) right on the first try",
+                    detail: String(localized: "\(flow.correctCount) of \(flow.exerciseCount) right on the first try"),
                     accent: Theme.grammar,
                     clock: clock,
-                    again: "Practice again",
+                    again: String(localized: "Practice again"),
                     onAgain: {
                         flow = StepFlow(steps: session.steps)
                         withAnimation(.snappy) { finished = false }
@@ -310,10 +310,10 @@ struct ResultView: View {
 
     private var verdict: String {
         switch score {
-        case 0.9...: "Excellent"
-        case 0.7..<0.9: "Solid work"
-        case 0.5..<0.7: "Getting there"
-        default: "Worth another go"
+        case 0.9...: String(localized: "Excellent")
+        case 0.7..<0.9: String(localized: "Solid work")
+        case 0.5..<0.7: String(localized: "Getting there")
+        default: String(localized: "Worth another go")
         }
     }
 }

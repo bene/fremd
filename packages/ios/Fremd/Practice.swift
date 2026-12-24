@@ -15,6 +15,7 @@ enum SettingsKey {
     static let newPerDay = "words.newPerDay"
     static let autoPlay = "words.autoPlay"
     static let speechRate = "speech.rate"
+    static let nativeLanguage = NativeLanguage.key
 
     static func register() {
         var defaults: [String: Any] = [
@@ -22,6 +23,7 @@ enum SettingsKey {
             autoPlay: true,
             speechRate: 0.45,
             language: Language.es.rawValue,
+            nativeLanguage: NativeLanguage.systemDefault.rawValue,
         ]
         for part in Part.allCases { defaults[part.goalKey] = part.defaultGoal }
         UserDefaults.standard.register(defaults: defaults)
@@ -225,11 +227,11 @@ enum Fmt {
     /// "3 min", "under a minute"
     static func minutes(_ seconds: Double) -> String {
         let m = Int((seconds / 60).rounded(.up))
-        return m <= 0 ? "0 min" : "\(m) min"
+        return String(localized: "\(max(m, 0)) min")
     }
 
     static func percent(_ fraction: Double) -> String {
-        "\(Int((fraction * 100).rounded()))%"
+        fraction.formatted(.percent.precision(.fractionLength(0)))
     }
 
     static func number(_ n: Int) -> String {

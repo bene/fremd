@@ -19,9 +19,9 @@ enum Part: String, CaseIterable, Identifiable, Codable {
 
     var title: String {
         switch self {
-        case .words: "Words"
-        case .grammar: "Grammar"
-        case .usage: "Usage"
+        case .words: String(localized: "Words")
+        case .grammar: String(localized: "Grammar")
+        case .usage: String(localized: "Usage")
         }
     }
 
@@ -35,9 +35,9 @@ enum Part: String, CaseIterable, Identifiable, Codable {
 
     var activity: String {
         switch self {
-        case .words: "Flash cards"
-        case .grammar: "Lessons"
-        case .usage: "Read and listen"
+        case .words: String(localized: "Flash cards")
+        case .grammar: String(localized: "Lessons")
+        case .usage: String(localized: "Read and listen")
         }
     }
 

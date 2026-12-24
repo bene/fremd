@@ -463,5 +463,1771 @@
   "ora|adv/noun": {
    "gloss": "now; hour"
   }
+ },
+ "glosses_de": {
+  "accordo|noun": {
+   "gloss": "Vereinbarung; (d'accordo) einverstanden"
+  },
+  "addestramento|noun": {
+   "gloss": "Ausbildung, Training"
+  },
+  "addirittura|adv": {
+   "gloss": "sogar, geradezu"
+  },
+  "addormentare|verb": {
+   "gloss": "einschläfern; (addormentarsi) einschlafen"
+  },
+  "affacciare|verb": {
+   "gloss": "(affacciarsi) sich zeigen, hinausschauen"
+  },
+  "affari|noun": {
+   "gloss": "Geschäfte"
+  },
+  "affatto|adv": {
+   "gloss": "ganz; (non … affatto) gar nicht"
+  },
+  "affiancare|verb": {
+   "gloss": "zur Seite stellen, unterstützen"
+  },
+  "agenzia|noun": {
+   "gloss": "Agentur"
+  },
+  "aggirare|verb": {
+   "gloss": "umgehen"
+  },
+  "aggiudicare|verb": {
+   "gloss": "zuerkennen; (aggiudicarsi) gewinnen"
+  },
+  "aggiunta|noun": {
+   "gloss": "Zusatz, Ergänzung"
+  },
+  "aggredire|verb": {
+   "gloss": "angreifen"
+  },
+  "agio|noun": {
+   "gloss": "Bequemlichkeit; (a suo agio) wohl"
+  },
+  "alcuno|det": {
+   "gloss": "einige; (non … alcuno) kein"
+  },
+  "allerta|noun": {
+   "gloss": "Alarm, Warnung"
+  },
+  "allora|adv": {
+   "gloss": "dann, also, damals"
+  },
+  "altronde|adv": {
+   "gloss": "(d'altronde) andererseits"
+  },
+  "altro|adj/pron": {
+   "gloss": "anderer"
+  },
+  "ambientale|adj": {
+   "gloss": "Umwelt-"
+  },
+  "ambientare|verb": {
+   "gloss": "ansiedeln, spielen lassen"
+  },
+  "amico|noun": {
+   "gloss": "Freund"
+  },
+  "ammalare|verb": {
+   "gloss": "(ammalarsi) krank werden"
+  },
+  "ancora|adv": {
+   "gloss": "noch, wieder"
+  },
+  "andare|verb": {
+   "gloss": "gehen, fahren"
+  },
+  "animato|adj": {
+   "gloss": "belebt, Zeichentrick-"
+  },
+  "anno|noun": {
+   "gloss": "Jahr"
+  },
+  "anziché|adv/conj": {
+   "gloss": "anstatt"
+  },
+  "anzi|adv": {
+   "gloss": "im Gegenteil, vielmehr"
+  },
+  "appena|adv": {
+   "gloss": "gerade, kaum, sobald"
+  },
+  "apposito|adj": {
+   "gloss": "eigens dafür vorgesehen"
+  },
+  "approfondimento|noun": {
+   "gloss": "Vertiefung"
+  },
+  "approfondire|verb": {
+   "gloss": "vertiefen"
+  },
+  "arrendere|verb": {
+   "gloss": "(arrendersi) sich ergeben, aufgeben"
+  },
+  "arrivare|verb": {
+   "gloss": "ankommen"
+  },
+  "ascesa|noun": {
+   "gloss": "Aufstieg"
+  },
+  "ascolto|noun": {
+   "gloss": "Zuhören, Einschaltquote"
+  },
+  "assieme|adv": {
+   "gloss": "zusammen"
+  },
+  "attivare|verb": {
+   "gloss": "aktivieren"
+  },
+  "attorno|adv": {
+   "gloss": "herum"
+  },
+  "attuare|verb": {
+   "gloss": "umsetzen, verwirklichen"
+  },
+  "audio|adj/noun": {
+   "gloss": "Audio, Ton"
+  },
+  "audizione|noun": {
+   "gloss": "Vorsprechen, Anhörung"
+  },
+  "automobilistico|adj": {
+   "gloss": "Auto-"
+  },
+  "avere|verb": {
+   "gloss": "haben"
+  },
+  "aziendale|adj": {
+   "gloss": "Firmen-, betrieblich"
+  },
+  "azzardo|noun": {
+   "gloss": "Risiko, Glücksspiel"
+  },
+  "bancario|adj": {
+   "gloss": "Bank-"
+  },
+  "basare|verb": {
+   "gloss": "stützen, gründen"
+  },
+  "base|noun": {
+   "gloss": "Basis, Grundlage"
+  },
+  "battuta|noun": {
+   "gloss": "Witz, Bemerkung"
+  },
+  "beh|interj": {
+   "gloss": "na ja, also"
+  },
+  "beneficenza|noun": {
+   "gloss": "Wohltätigkeit"
+  },
+  "beneficio|noun": {
+   "gloss": "Nutzen, Vorteil"
+  },
+  "big|noun": {
+   "gloss": "Star, großes Tier"
+  },
+  "boh|interj/adv": {
+   "gloss": "keine Ahnung"
+  },
+  "bolletta|noun": {
+   "gloss": "Rechnung"
+  },
+  "bolognese|adj/noun": {
+   "gloss": "Bologneser"
+  },
+  "bosco|noun": {
+   "gloss": "Wald"
+  },
+  "botta|noun": {
+   "gloss": "Schlag, Stoß"
+  },
+  "brand|noun": {
+   "gloss": "Marke"
+  },
+  "brano|noun": {
+   "gloss": "Stück, Lied, Abschnitt"
+  },
+  "buonanotte|interj": {
+   "gloss": "gute Nacht"
+  },
+  "buonasera|interj": {
+   "gloss": "guten Abend"
+  },
+  "business|noun": {
+   "gloss": "Business, Geschäft"
+  },
+  "caduto|noun/adj": {
+   "gloss": "Gefallener; gefallen"
+  },
+  "calcistico|adj": {
+   "gloss": "Fußball-"
+  },
+  "cambiare|verb": {
+   "gloss": "ändern, wechseln"
+  },
+  "candidare|verb": {
+   "gloss": "(candidarsi) kandidieren"
+  },
+  "cardiaco|adj": {
+   "gloss": "Herz-"
+  },
+  "casa|noun": {
+   "gloss": "Haus, Zuhause"
+  },
+  "caso|noun": {
+   "gloss": "Fall, Zufall"
+  },
+  "cast|noun": {
+   "gloss": "Besetzung"
+  },
+  "cazzata|noun": {
+   "gloss": "Scheiß, Blödsinn (vulgär)"
+  },
+  "cazzo|noun": {
+   "gloss": "Schwanz (vulgär); verdammt"
+  },
+  "centrodestra|noun": {
+   "gloss": "Mitte-rechts"
+  },
+  "ceramica|noun": {
+   "gloss": "Keramik"
+  },
+  "cercare|verb": {
+   "gloss": "suchen, versuchen"
+  },
+  "certo|adv/adj": {
+   "gloss": "sicher, gewiss"
+  },
+  "cessione|noun": {
+   "gloss": "Abtretung, Verkauf"
+  },
+  "chef|noun": {
+   "gloss": "Koch, Chefkoch"
+  },
+  "che|pron/conj": {
+   "gloss": "dass, der/die/das, was"
+  },
+  "chiedere|verb": {
+   "gloss": "fragen, bitten"
+  },
+  "chissà|adv": {
+   "gloss": "wer weiß"
+  },
+  "chiunque|pron": {
+   "gloss": "jeder, wer auch immer"
+  },
+  "ciascuno|pron/det": {
+   "gloss": "jeder"
+  },
+  "circa|adv": {
+   "gloss": "etwa, ungefähr"
+  },
+  "circostante|adj": {
+   "gloss": "umliegend"
+  },
+  "ci|pron": {
+   "gloss": "uns; da, dort"
+  },
+  "ciò|pron": {
+   "gloss": "das, dies"
+  },
+  "classifica|noun": {
+   "gloss": "Rangliste, Tabelle"
+  },
+  "cliccare|verb": {
+   "gloss": "klicken"
+  },
+  "coach|noun": {
+   "gloss": "Trainer"
+  },
+  "coinvolgimento|noun": {
+   "gloss": "Beteiligung"
+  },
+  "coinvolto|adj": {
+   "gloss": "beteiligt, verwickelt"
+  },
+  "collaterale|adj": {
+   "gloss": "Neben-"
+  },
+  "colle|noun": {
+   "gloss": "Hügel"
+  },
+  "colui|pron": {
+   "gloss": "derjenige"
+  },
+  "combattimento|noun": {
+   "gloss": "Kampf"
+  },
+  "comunemente|adv": {
+   "gloss": "allgemein, gewöhnlich"
+  },
+  "comune|noun/adj": {
+   "gloss": "Gemeinde; gemeinsam, üblich"
+  },
+  "comunitario|adj": {
+   "gloss": "Gemeinschafts-, EU-"
+  },
+  "comunque|adv": {
+   "gloss": "jedenfalls, trotzdem"
+  },
+  "condivisione|noun": {
+   "gloss": "Teilen"
+  },
+  "condiviso|adj": {
+   "gloss": "geteilt, gemeinsam"
+  },
+  "condizionare|verb": {
+   "gloss": "beeinflussen"
+  },
+  "congiunto|adj": {
+   "gloss": "gemeinsam, verbunden"
+  },
+  "connesso|adj": {
+   "gloss": "verbunden"
+  },
+  "conoscere|verb": {
+   "gloss": "kennen, kennenlernen"
+  },
+  "conseguente|adj": {
+   "gloss": "folgend, entsprechend"
+  },
+  "conservatorio|noun": {
+   "gloss": "Konservatorium"
+  },
+  "consulenza|noun": {
+   "gloss": "Beratung"
+  },
+  "contabile|adj": {
+   "gloss": "buchhalterisch"
+  },
+  "contempo|noun": {
+   "gloss": "(nel contempo) zugleich"
+  },
+  "continuità|noun": {
+   "gloss": "Kontinuität"
+  },
+  "contrastare|verb": {
+   "gloss": "bekämpfen, entgegenwirken"
+  },
+  "contrasto|noun": {
+   "gloss": "Gegensatz, Streit"
+  },
+  "contro|prep": {
+   "gloss": "gegen"
+  },
+  "convenire|verb": {
+   "gloss": "sich lohnen, vereinbaren"
+  },
+  "convinto|adj": {
+   "gloss": "überzeugt"
+  },
+  "convivere|verb": {
+   "gloss": "zusammenleben"
+  },
+  "coordinatore|noun": {
+   "gloss": "Koordinator"
+  },
+  "corso|noun": {
+   "gloss": "Kurs, Verlauf"
+  },
+  "cosa|noun/pron": {
+   "gloss": "Sache, Ding; was"
+  },
+  "cosiddetto|adj": {
+   "gloss": "sogenannt"
+  },
+  "coso|noun": {
+   "gloss": "Dings"
+  },
+  "così|adv": {
+   "gloss": "so"
+  },
+  "credere|verb": {
+   "gloss": "glauben"
+  },
+  "cristo|noun": {
+   "gloss": "Christus"
+  },
+  "cruciale|adj": {
+   "gloss": "entscheidend"
+  },
+  "cui|pron": {
+   "gloss": "dem, dessen, den"
+  },
+  "custode|noun": {
+   "gloss": "Hausmeister, Wächter"
+  },
+  "dai|interj": {
+   "gloss": "komm schon!, los!"
+  },
+  "dannato|noun": {
+   "gloss": "Verdammter; verdammt"
+  },
+  "dannoso|adj": {
+   "gloss": "schädlich"
+  },
+  "dare|verb": {
+   "gloss": "geben"
+  },
+  "database|noun": {
+   "gloss": "Datenbank"
+  },
+  "da|prep": {
+   "gloss": "von, aus, seit, bei"
+  },
+  "debuttare|verb": {
+   "gloss": "debütieren"
+  },
+  "decedere|verb": {
+   "gloss": "versterben"
+  },
+  "degrado|noun": {
+   "gloss": "Verfall"
+  },
+  "delegato|adj/noun": {
+   "gloss": "Delegierter"
+  },
+  "denominare|verb": {
+   "gloss": "benennen"
+  },
+  "destinare|verb": {
+   "gloss": "bestimmen, zuweisen"
+  },
+  "detenere|verb": {
+   "gloss": "besitzen, innehaben"
+  },
+  "dintorni|noun": {
+   "gloss": "Umgebung"
+  },
+  "dio|noun": {
+   "gloss": "Gott"
+  },
+  "diplomare|verb": {
+   "gloss": "(diplomarsi) einen Abschluss machen"
+  },
+  "diretta|noun": {
+   "gloss": "Live-Übertragung"
+  },
+  "dispiacere|verb": {
+   "gloss": "leidtun"
+  },
+  "distante|adj": {
+   "gloss": "entfernt"
+  },
+  "dna|noun": {
+   "gloss": "DNA"
+  },
+  "documentare|verb": {
+   "gloss": "dokumentieren"
+  },
+  "doc|adj": {
+   "gloss": "echt, mit Herkunftsbezeichnung"
+  },
+  "domattina|adv": {
+   "gloss": "morgen früh"
+  },
+  "domiciliare|adj": {
+   "gloss": "Haus- (arresti domiciliari: Hausarrest)"
+  },
+  "donna|noun": {
+   "gloss": "Frau"
+  },
+  "don|noun": {
+   "gloss": "Pfarrer (Anrede)"
+  },
+  "dopo|prep": {
+   "gloss": "nach, danach"
+  },
+  "dorato|adj": {
+   "gloss": "golden, vergoldet"
+  },
+  "dotare|verb": {
+   "gloss": "ausstatten"
+  },
+  "dottorato|noun": {
+   "gloss": "Promotion, Doktorat"
+  },
+  "dovere|verb": {
+   "gloss": "müssen, sollen"
+  },
+  "ebbene|interj": {
+   "gloss": "nun, also"
+  },
+  "ecclesiastico|adj": {
+   "gloss": "kirchlich"
+  },
+  "ecco|adv": {
+   "gloss": "hier ist, da ist"
+  },
+  "edilizia|noun": {
+   "gloss": "Bauwesen"
+  },
+  "editoriale|adj": {
+   "gloss": "Verlags-"
+  },
+  "elaborazione|noun": {
+   "gloss": "Verarbeitung, Ausarbeitung"
+  },
+  "elettorale|adj": {
+   "gloss": "Wahl-"
+  },
+  "ella|pron": {
+   "gloss": "sie"
+  },
+  "emittente|noun": {
+   "gloss": "Sender"
+  },
+  "entrambi|pron/det": {
+   "gloss": "beide"
+  },
+  "equazione|noun": {
+   "gloss": "Gleichung"
+  },
+  "esclusione|noun": {
+   "gloss": "Ausschluss"
+  },
+  "esistente|adj": {
+   "gloss": "bestehend"
+  },
+  "esordire|verb": {
+   "gloss": "debütieren, beginnen"
+  },
+  "essere|verb": {
+   "gloss": "sein"
+  },
+  "evviva|interj": {
+   "gloss": "hurra!, es lebe!"
+  },
+  "extra|noun": {
+   "gloss": "Extra"
+  },
+  "fanculo|interj": {
+   "gloss": "verpiss dich! (vulgär)"
+  },
+  "fare|verb": {
+   "gloss": "machen, tun"
+  },
+  "fastidio|noun": {
+   "gloss": "Belästigung, Ärger"
+  },
+  "fa|adv": {
+   "gloss": "vor (zeitlich)"
+  },
+  "ferroviario|adj": {
+   "gloss": "Eisenbahn-"
+  },
+  "figlio|noun": {
+   "gloss": "Sohn; (figli) Kinder"
+  },
+  "film|noun": {
+   "gloss": "Film"
+  },
+  "finalizzare|verb": {
+   "gloss": "ausrichten auf, abschließen"
+  },
+  "finché|conj": {
+   "gloss": "solange, bis"
+  },
+  "fine|noun": {
+   "gloss": "Ende; Zweck"
+  },
+  "finire|verb": {
+   "gloss": "beenden, enden"
+  },
+  "fino|adv": {
+   "gloss": "(fino a) bis"
+  },
+  "focalizzare|verb": {
+   "gloss": "fokussieren"
+  },
+  "football|noun": {
+   "gloss": "Fußball"
+  },
+  "forestale|adj": {
+   "gloss": "Forst-, Wald-"
+  },
+  "formato|noun": {
+   "gloss": "Format"
+  },
+  "fornitura|noun": {
+   "gloss": "Lieferung"
+  },
+  "foro|noun": {
+   "gloss": "Loch; Gericht; Forum"
+  },
+  "forse|adv": {
+   "gloss": "vielleicht"
+  },
+  "forzato|adj": {
+   "gloss": "gezwungen, erzwungen"
+  },
+  "fosso|noun": {
+   "gloss": "Graben"
+  },
+  "fotografico|adj": {
+   "gloss": "fotografisch, Foto-"
+  },
+  "foto|noun": {
+   "gloss": "Foto"
+  },
+  "fottuto|adj": {
+   "gloss": "verdammt (vulgär)"
+  },
+  "frode|noun": {
+   "gloss": "Betrug"
+  },
+  "funebre|adj": {
+   "gloss": "Trauer-, Begräbnis-"
+  },
+  "funzionamento|noun": {
+   "gloss": "Funktionsweise, Betrieb"
+  },
+  "genovese|adj/noun": {
+   "gloss": "genuesisch"
+  },
+  "gestore|noun": {
+   "gloss": "Betreiber, Verwalter"
+  },
+  "gesù|interj": {
+   "gloss": "Jesus!"
+  },
+  "giorno|noun": {
+   "gloss": "Tag"
+  },
+  "girone|noun": {
+   "gloss": "Gruppe, Runde"
+  },
+  "già|adv": {
+   "gloss": "schon, bereits"
+  },
+  "giù|adv": {
+   "gloss": "unten, hinunter"
+  },
+  "governativo|adj": {
+   "gloss": "Regierungs-"
+  },
+  "grandioso|adj": {
+   "gloss": "großartig"
+  },
+  "grazie|interj": {
+   "gloss": "danke"
+  },
+  "guardare|verb": {
+   "gloss": "schauen, ansehen"
+  },
+  "guerra|noun": {
+   "gloss": "Krieg"
+  },
+  "ideare|verb": {
+   "gloss": "erfinden, ausdenken"
+  },
+  "idrico|adj": {
+   "gloss": "Wasser-"
+  },
+  "ignorare|verb": {
+   "gloss": "nicht wissen, ignorieren"
+  },
+  "illustre|adj": {
+   "gloss": "berühmt"
+  },
+  "il|art": {
+   "gloss": "der (Artikel)"
+  },
+  "imbarazzante|adj": {
+   "gloss": "peinlich"
+  },
+  "imbarazzo|noun": {
+   "gloss": "Verlegenheit"
+  },
+  "imbarcare|verb": {
+   "gloss": "an Bord nehmen; (imbarcarsi) an Bord gehen"
+  },
+  "imbattersi|verb": {
+   "gloss": "stoßen auf, begegnen"
+  },
+  "immergere|verb": {
+   "gloss": "eintauchen"
+  },
+  "immobiliare|adj": {
+   "gloss": "Immobilien-"
+  },
+  "impegnare|verb": {
+   "gloss": "verpflichten; (impegnarsi) sich einsetzen"
+  },
+  "imperiale|adj": {
+   "gloss": "kaiserlich"
+  },
+  "impianto|noun": {
+   "gloss": "Anlage"
+  },
+  "impiccare|verb": {
+   "gloss": "erhängen"
+  },
+  "importo|noun": {
+   "gloss": "Betrag"
+  },
+  "impostare|verb": {
+   "gloss": "einstellen, anlegen"
+  },
+  "impostazione|noun": {
+   "gloss": "Einstellung, Ansatz"
+  },
+  "imprigionare|verb": {
+   "gloss": "einsperren"
+  },
+  "improbabile|adj": {
+   "gloss": "unwahrscheinlich"
+  },
+  "inaugurare|verb": {
+   "gloss": "eröffnen, einweihen"
+  },
+  "incantesimo|noun": {
+   "gloss": "Zauber"
+  },
+  "incassare|verb": {
+   "gloss": "einnehmen, kassieren"
+  },
+  "incazzare|verb": {
+   "gloss": "(incazzarsi) sauer werden (vulgär)"
+  },
+  "incentrare|verb": {
+   "gloss": "ausrichten auf"
+  },
+  "incisione|noun": {
+   "gloss": "Einschnitt, Aufnahme"
+  },
+  "incolpare|verb": {
+   "gloss": "beschuldigen"
+  },
+  "incominciare|verb": {
+   "gloss": "anfangen"
+  },
+  "incrementare|verb": {
+   "gloss": "steigern"
+  },
+  "incrociare|verb": {
+   "gloss": "kreuzen, begegnen"
+  },
+  "indagato|noun": {
+   "gloss": "Beschuldigter"
+  },
+  "indebolire|verb": {
+   "gloss": "schwächen"
+  },
+  "indicazione|noun": {
+   "gloss": "Hinweis, Angabe"
+  },
+  "indirizzare|verb": {
+   "gloss": "richten, lenken"
+  },
+  "individuare|verb": {
+   "gloss": "ausfindig machen, erkennen"
+  },
+  "indizio|noun": {
+   "gloss": "Indiz, Hinweis"
+  },
+  "inedito|adj/noun": {
+   "gloss": "unveröffentlicht"
+  },
+  "inevitabile|adj": {
+   "gloss": "unvermeidlich"
+  },
+  "infanzia|noun": {
+   "gloss": "Kindheit"
+  },
+  "infastidire|verb": {
+   "gloss": "stören, ärgern"
+  },
+  "infatti|adv": {
+   "gloss": "tatsächlich, nämlich"
+  },
+  "infine|adv": {
+   "gloss": "schließlich, zuletzt"
+  },
+  "infliggere|verb": {
+   "gloss": "auferlegen, zufügen"
+  },
+  "informatico|adj": {
+   "gloss": "Informatik-, Computer-"
+  },
+  "infortunio|noun": {
+   "gloss": "Unfall, Verletzung"
+  },
+  "ingaggiare|verb": {
+   "gloss": "verpflichten, anwerben"
+  },
+  "inganno|noun": {
+   "gloss": "Täuschung, Betrug"
+  },
+  "ingenuo|adj": {
+   "gloss": "naiv"
+  },
+  "ingiusto|adj/noun": {
+   "gloss": "ungerecht"
+  },
+  "innamorare|verb": {
+   "gloss": "(innamorarsi) sich verlieben"
+  },
+  "innescare|verb": {
+   "gloss": "auslösen"
+  },
+  "inquietante|adj": {
+   "gloss": "beunruhigend"
+  },
+  "insediamento|noun": {
+   "gloss": "Siedlung, Amtsantritt"
+  },
+  "insegnamento|noun": {
+   "gloss": "Unterricht, Lehre"
+  },
+  "inserire|verb": {
+   "gloss": "einfügen, einsetzen"
+  },
+  "insomma|adv": {
+   "gloss": "kurz gesagt, also"
+  },
+  "insulto|noun": {
+   "gloss": "Beleidigung"
+  },
+  "integrato|adj": {
+   "gloss": "integriert"
+  },
+  "intelligence|noun": {
+   "gloss": "Geheimdienst"
+  },
+  "intento|noun": {
+   "gloss": "Absicht, Ziel"
+  },
+  "intercettare|verb": {
+   "gloss": "abfangen, abhören"
+  },
+  "interno|noun/adj": {
+   "gloss": "innen, innere"
+  },
+  "intitolare|verb": {
+   "gloss": "betiteln, benennen"
+  },
+  "intrappolare|verb": {
+   "gloss": "einfangen"
+  },
+  "intraprendere|verb": {
+   "gloss": "unternehmen"
+  },
+  "intrattenimento|noun": {
+   "gloss": "Unterhaltung"
+  },
+  "inutile|adj": {
+   "gloss": "nutzlos, unnötig"
+  },
+  "invecchiare|verb": {
+   "gloss": "altern"
+  },
+  "invece|adv": {
+   "gloss": "stattdessen, dagegen"
+  },
+  "invernale|adj": {
+   "gloss": "winterlich, Winter-"
+  },
+  "investigatore|noun": {
+   "gloss": "Ermittler, Detektiv"
+  },
+  "invio|noun": {
+   "gloss": "Versand, Senden"
+  },
+  "invocare|verb": {
+   "gloss": "anrufen, beschwören"
+  },
+  "in|prep": {
+   "gloss": "in, nach"
+  },
+  "ipotizzare|verb": {
+   "gloss": "vermuten, annehmen"
+  },
+  "isolamento|noun": {
+   "gloss": "Isolation, Dämmung"
+  },
+  "isolare|verb": {
+   "gloss": "isolieren"
+  },
+  "isolato|adj/noun": {
+   "gloss": "isoliert; Häuserblock"
+  },
+  "istituzionale|adj": {
+   "gloss": "institutionell"
+  },
+  "labbra|noun": {
+   "gloss": "Lippen"
+  },
+  "lady|noun": {
+   "gloss": "Lady"
+  },
+  "laggiù|adv": {
+   "gloss": "da unten, dort drüben"
+  },
+  "lago|noun": {
+   "gloss": "See"
+  },
+  "laico|adj/noun": {
+   "gloss": "weltlich, Laie"
+  },
+  "lasciare|verb": {
+   "gloss": "lassen, verlassen"
+  },
+  "lassù|adv": {
+   "gloss": "da oben"
+  },
+  "lavorativo|adj": {
+   "gloss": "Arbeits-"
+  },
+  "lavorazione|noun": {
+   "gloss": "Verarbeitung, Herstellung"
+  },
+  "lavoro|noun": {
+   "gloss": "Arbeit"
+  },
+  "la|pron": {
+   "gloss": "sie, es, Sie"
+  },
+  "legalità|noun": {
+   "gloss": "Rechtmäßigkeit"
+  },
+  "legame|noun": {
+   "gloss": "Bindung, Verbindung"
+  },
+  "lega|noun": {
+   "gloss": "Liga, Bund"
+  },
+  "leggermente|adv": {
+   "gloss": "leicht, etwas"
+  },
+  "legge|noun": {
+   "gloss": "Gesetz"
+  },
+  "letteralmente|adv": {
+   "gloss": "wörtlich, buchstäblich"
+  },
+  "leva|noun": {
+   "gloss": "Hebel; Wehrpflicht"
+  },
+  "le|pron": {
+   "gloss": "ihr, sie"
+  },
+  "liberazione|noun": {
+   "gloss": "Befreiung"
+  },
+  "libro|noun": {
+   "gloss": "Buch"
+  },
+  "live|noun/adj": {
+   "gloss": "live"
+  },
+  "lord|noun": {
+   "gloss": "Lord"
+  },
+  "lottare|verb": {
+   "gloss": "kämpfen"
+  },
+  "lo|pron": {
+   "gloss": "ihn, es"
+  },
+  "luna|noun": {
+   "gloss": "Mond"
+  },
+  "lungo|adj": {
+   "gloss": "lang"
+  },
+  "lì|adv": {
+   "gloss": "dort, da"
+  },
+  "madonna|noun": {
+   "gloss": "Muttergottes"
+  },
+  "madre|noun": {
+   "gloss": "Mutter"
+  },
+  "mafioso|adj": {
+   "gloss": "mafiös, Mafioso"
+  },
+  "magari|adv": {
+   "gloss": "vielleicht; schön wär's"
+  },
+  "magistratura|noun": {
+   "gloss": "Justiz, Richterschaft"
+  },
+  "mai|adv": {
+   "gloss": "nie, jemals"
+  },
+  "malapena|adv": {
+   "gloss": "(a malapena) kaum"
+  },
+  "male|adv/noun": {
+   "gloss": "schlecht; Schmerz, Böses"
+  },
+  "manco|adv": {
+   "gloss": "nicht einmal"
+  },
+  "mantenimento|noun": {
+   "gloss": "Erhaltung, Unterhalt"
+  },
+  "maturare|verb": {
+   "gloss": "reifen"
+  },
+  "mediatico|adj": {
+   "gloss": "Medien-"
+  },
+  "medievale|adj": {
+   "gloss": "mittelalterlich"
+  },
+  "menare|verb": {
+   "gloss": "verprügeln; führen"
+  },
+  "meteo|noun": {
+   "gloss": "Wetterbericht"
+  },
+  "mezzo|noun/adj": {
+   "gloss": "halb; Mittel, Mitte"
+  },
+  "me|pron": {
+   "gloss": "mich, mir"
+  },
+  "migrante|adj": {
+   "gloss": "Migrant, wandernd"
+  },
+  "milanese|adj": {
+   "gloss": "Mailänder"
+  },
+  "mini|noun": {
+   "gloss": "Minirock"
+  },
+  "mio|det": {
+   "gloss": "mein"
+  },
+  "mira|noun": {
+   "gloss": "Ziel, Visier"
+  },
+  "mobilità|noun": {
+   "gloss": "Mobilität"
+  },
+  "modalità|noun": {
+   "gloss": "Modus, Art und Weise"
+  },
+  "molto|adv/det": {
+   "gloss": "sehr, viel"
+  },
+  "monitorare|verb": {
+   "gloss": "überwachen"
+  },
+  "morire|verb": {
+   "gloss": "sterben"
+  },
+  "mo|adv": {
+   "gloss": "jetzt"
+  },
+  "multinazionale|noun": {
+   "gloss": "multinationaler Konzern"
+  },
+  "multiplo|adj": {
+   "gloss": "mehrfach"
+  },
+  "muscolare|adj": {
+   "gloss": "Muskel-"
+  },
+  "natale|adj": {
+   "gloss": "Geburts-; (Natale) Weihnachten"
+  },
+  "navale|adj": {
+   "gloss": "See-, Marine-"
+  },
+  "neanche|adv": {
+   "gloss": "auch nicht, nicht einmal"
+  },
+  "necessitare|verb": {
+   "gloss": "benötigen, nötig sein"
+  },
+  "negoziato|noun": {
+   "gloss": "Verhandlung"
+  },
+  "nemmeno|adv": {
+   "gloss": "nicht einmal, auch nicht"
+  },
+  "ne|pron": {
+   "gloss": "davon, darüber"
+  },
+  "niente|pron": {
+   "gloss": "nichts"
+  },
+  "noi|pron": {
+   "gloss": "wir, uns"
+  },
+  "nome|noun": {
+   "gloss": "Name"
+  },
+  "nonché|conj": {
+   "gloss": "sowie"
+  },
+  "no|interj": {
+   "gloss": "nein, nicht"
+  },
+  "nulla|pron": {
+   "gloss": "nichts"
+  },
+  "nuovo|adj": {
+   "gloss": "neu"
+  },
+  "né|conj": {
+   "gloss": "weder … noch"
+  },
+  "odierno|adj": {
+   "gloss": "heutig"
+  },
+  "ognuno|pron": {
+   "gloss": "jeder"
+  },
+  "oltre|adv": {
+   "gloss": "über, darüber hinaus"
+  },
+  "onorevole|noun": {
+   "gloss": "Abgeordneter"
+  },
+  "opera|noun": {
+   "gloss": "Werk, Oper"
+  },
+  "ora|adv/noun": {
+   "gloss": "jetzt; Stunde"
+  },
+  "ordinanza|noun": {
+   "gloss": "Verordnung"
+  },
+  "orto|noun": {
+   "gloss": "Gemüsegarten"
+  },
+  "ossia|conj": {
+   "gloss": "das heißt"
+  },
+  "ottimo|adj": {
+   "gloss": "ausgezeichnet, sehr gut"
+  },
+  "ottocento|noun": {
+   "gloss": "achthundert; (Ottocento) 19. Jahrhundert"
+  },
+  "ove|adv/conj": {
+   "gloss": "wo; falls"
+  },
+  "o|conj": {
+   "gloss": "oder"
+  },
+  "paese|noun": {
+   "gloss": "Land, Dorf"
+  },
+  "pannello|noun": {
+   "gloss": "Paneel, Tafel"
+  },
+  "pantaloni|noun": {
+   "gloss": "Hose"
+  },
+  "paragone|noun": {
+   "gloss": "Vergleich"
+  },
+  "parola|noun": {
+   "gloss": "Wort"
+  },
+  "parte|noun": {
+   "gloss": "Teil, Seite"
+  },
+  "partigiano|noun/adj": {
+   "gloss": "Partisan"
+  },
+  "passare|verb": {
+   "gloss": "vorbeigehen, verbringen, vergehen"
+  },
+  "pazzesco|adj": {
+   "gloss": "verrückt, irre"
+  },
+  "pellicola|noun": {
+   "gloss": "Film, Folie"
+  },
+  "pensare|verb": {
+   "gloss": "denken"
+  },
+  "perdere|verb": {
+   "gloss": "verlieren, verpassen"
+  },
+  "perduto|adj": {
+   "gloss": "verloren"
+  },
+  "perseguitare|verb": {
+   "gloss": "verfolgen"
+  },
+  "persino|adv": {
+   "gloss": "sogar"
+  },
+  "però|adv": {
+   "gloss": "aber, jedoch"
+  },
+  "piacere|verb": {
+   "gloss": "gefallen, mögen"
+  },
+  "pianificazione|noun": {
+   "gloss": "Planung"
+  },
+  "piano|noun": {
+   "gloss": "Plan, Stockwerk, Ebene"
+  },
+  "più|adv": {
+   "gloss": "mehr, am meisten"
+  },
+  "pochino|noun": {
+   "gloss": "bisschen"
+  },
+  "podio|noun": {
+   "gloss": "Podium, Siegertreppchen"
+  },
+  "pontefice|noun": {
+   "gloss": "Papst"
+  },
+  "portare|verb": {
+   "gloss": "bringen, tragen"
+  },
+  "postazione|noun": {
+   "gloss": "Posten, Arbeitsplatz"
+  },
+  "posto|noun": {
+   "gloss": "Platz, Ort, Stelle"
+  },
+  "potenziare|verb": {
+   "gloss": "stärken, ausbauen"
+  },
+  "preferito|adj": {
+   "gloss": "Lieblings-"
+  },
+  "prefetto|noun": {
+   "gloss": "Präfekt"
+  },
+  "preliminare|adj": {
+   "gloss": "vorläufig, Vor-"
+  },
+  "prendere|verb": {
+   "gloss": "nehmen"
+  },
+  "presidente|noun": {
+   "gloss": "Präsident, Vorsitzender"
+  },
+  "presidio|noun": {
+   "gloss": "Posten, Mahnwache"
+  },
+  "presiedere|verb": {
+   "gloss": "vorsitzen"
+  },
+  "prestigioso|adj": {
+   "gloss": "angesehen"
+  },
+  "primato|noun": {
+   "gloss": "Rekord, Vorrang"
+  },
+  "prima|adv": {
+   "gloss": "vorher, früher, zuerst"
+  },
+  "primo|adj": {
+   "gloss": "erste"
+  },
+  "privacy|noun": {
+   "gloss": "Privatsphäre"
+  },
+  "problematica|noun": {
+   "gloss": "Problematik"
+  },
+  "progettazione|noun": {
+   "gloss": "Planung, Entwurf"
+  },
+  "proprio|adv/adj": {
+   "gloss": "genau, wirklich; eigen"
+  },
+  "provare|verb": {
+   "gloss": "versuchen, probieren, fühlen"
+  },
+  "provinciale|adj": {
+   "gloss": "Provinz-"
+  },
+  "pro|noun": {
+   "gloss": "Pro, Vorteil"
+  },
+  "pubblicitario|adj": {
+   "gloss": "Werbe-"
+  },
+  "pure|adv": {
+   "gloss": "auch, ruhig"
+  },
+  "qualche|det": {
+   "gloss": "einige, ein paar"
+  },
+  "quale|pron": {
+   "gloss": "welcher"
+  },
+  "qualora|conj": {
+   "gloss": "falls"
+  },
+  "quando|conj": {
+   "gloss": "wenn, als, wann"
+  },
+  "quanto|pron/adv": {
+   "gloss": "wie viel"
+  },
+  "quello|pron/det": {
+   "gloss": "jener, der da"
+  },
+  "questo|det/pron": {
+   "gloss": "dieser, das"
+  },
+  "quindi|adv": {
+   "gloss": "also, deshalb"
+  },
+  "qui|adv": {
+   "gloss": "hier"
+  },
+  "radiofonico|adj": {
+   "gloss": "Radio-"
+  },
+  "ragazzino|noun": {
+   "gloss": "kleiner Junge"
+  },
+  "ragazzo|noun": {
+   "gloss": "Junge, Jugendlicher; Freund"
+  },
+  "ragionare|verb": {
+   "gloss": "nachdenken, überlegen"
+  },
+  "rassegna|noun": {
+   "gloss": "Übersicht, Festival"
+  },
+  "recare|verb": {
+   "gloss": "bringen, tragen"
+  },
+  "recupero|noun": {
+   "gloss": "Wiederherstellung, Nachspielzeit"
+  },
+  "rendere|verb": {
+   "gloss": "machen zu, zurückgeben"
+  },
+  "residenziale|adj": {
+   "gloss": "Wohn-"
+  },
+  "resoconto|noun": {
+   "gloss": "Bericht"
+  },
+  "riaprire|verb": {
+   "gloss": "wieder öffnen"
+  },
+  "riavere|verb": {
+   "gloss": "zurückbekommen"
+  },
+  "ricadere|verb": {
+   "gloss": "zurückfallen, fallen"
+  },
+  "richiamo|noun": {
+   "gloss": "Ruf, Mahnung, Rückruf"
+  },
+  "ricominciare|verb": {
+   "gloss": "neu anfangen"
+  },
+  "ricordare|verb": {
+   "gloss": "sich erinnern, erinnern an"
+  },
+  "ricorrere|verb": {
+   "gloss": "zurückgreifen; wiederkehren"
+  },
+  "rifare|verb": {
+   "gloss": "wieder machen, neu machen"
+  },
+  "rifugiare|verb": {
+   "gloss": "(rifugiarsi) sich flüchten"
+  },
+  "rilanciare|verb": {
+   "gloss": "neu beleben, überbieten"
+  },
+  "rilievo|noun": {
+   "gloss": "Bedeutung, Relief"
+  },
+  "rimanere|verb": {
+   "gloss": "bleiben"
+  },
+  "ripagare|verb": {
+   "gloss": "zurückzahlen, entschädigen"
+  },
+  "riproporre|verb": {
+   "gloss": "erneut vorschlagen"
+  },
+  "ripulire|verb": {
+   "gloss": "säubern, aufräumen"
+  },
+  "risentire|verb": {
+   "gloss": "wieder hören; leiden unter"
+  },
+  "risvegliare|verb": {
+   "gloss": "wecken; (risvegliarsi) aufwachen"
+  },
+  "ritrovamento|noun": {
+   "gloss": "Fund"
+  },
+  "riuscire|verb": {
+   "gloss": "schaffen, gelingen"
+  },
+  "rom|noun": {
+   "gloss": "Roma"
+  },
+  "saggezza|noun": {
+   "gloss": "Weisheit"
+  },
+  "salvezza|noun": {
+   "gloss": "Rettung, Klassenerhalt"
+  },
+  "sanità|noun": {
+   "gloss": "Gesundheitswesen"
+  },
+  "sapere|verb": {
+   "gloss": "wissen, können"
+  },
+  "sbloccare|verb": {
+   "gloss": "freigeben, entsperren"
+  },
+  "scatenare|verb": {
+   "gloss": "entfesseln, auslösen"
+  },
+  "scatto|noun": {
+   "gloss": "Aufnahme, Sprung"
+  },
+  "sceneggiatura|noun": {
+   "gloss": "Drehbuch"
+  },
+  "sceriffo|noun": {
+   "gloss": "Sheriff"
+  },
+  "schierare|verb": {
+   "gloss": "aufstellen"
+  },
+  "scientifico|adj": {
+   "gloss": "wissenschaftlich"
+  },
+  "scommessa|noun": {
+   "gloss": "Wette"
+  },
+  "scontare|verb": {
+   "gloss": "abbüßen; rabattieren"
+  },
+  "scontrare|verb": {
+   "gloss": "(scontrarsi) zusammenstoßen"
+  },
+  "secondario|adj": {
+   "gloss": "zweitrangig, Neben-"
+  },
+  "secondo|adj/prep": {
+   "gloss": "zweite; laut, nach"
+  },
+  "seduta|noun": {
+   "gloss": "Sitzung"
+  },
+  "seggio|noun": {
+   "gloss": "Sitz; Wahllokal"
+  },
+  "segnalazione|noun": {
+   "gloss": "Meldung, Hinweis"
+  },
+  "segreteria|noun": {
+   "gloss": "Sekretariat; Mailbox"
+  },
+  "seguace|noun": {
+   "gloss": "Anhänger"
+  },
+  "sembrare|verb": {
+   "gloss": "scheinen"
+  },
+  "sentire|verb": {
+   "gloss": "hören, fühlen"
+  },
+  "senza|prep": {
+   "gloss": "ohne"
+  },
+  "sergente|noun": {
+   "gloss": "Feldwebel"
+  },
+  "servizio|noun": {
+   "gloss": "Dienst, Service, Bericht"
+  },
+  "sessione|noun": {
+   "gloss": "Sitzung"
+  },
+  "settimana|noun": {
+   "gloss": "Woche"
+  },
+  "sfigato|adj/noun": {
+   "gloss": "Pechvogel, Loser"
+  },
+  "sfortunatamente|adv": {
+   "gloss": "leider"
+  },
+  "sfumatura|noun": {
+   "gloss": "Nuance, Schattierung"
+  },
+  "sia|conj": {
+   "gloss": "sowohl … als auch"
+  },
+  "sinistra|noun": {
+   "gloss": "Linke, linke Seite"
+  },
+  "si|pron": {
+   "gloss": "sich, man"
+  },
+  "soccorrere|verb": {
+   "gloss": "helfen, retten"
+  },
+  "social|noun": {
+   "gloss": "soziale Medien"
+  },
+  "solista|noun/adj": {
+   "gloss": "Solist"
+  },
+  "solo|adv": {
+   "gloss": "nur; allein"
+  },
+  "sospeso|adj": {
+   "gloss": "ausgesetzt, schwebend"
+  },
+  "sostenitore|noun": {
+   "gloss": "Anhänger, Unterstützer"
+  },
+  "sotto|prep": {
+   "gloss": "unter"
+  },
+  "spacciare|verb": {
+   "gloss": "dealen; ausgeben als"
+  },
+  "spaccio|noun": {
+   "gloss": "Drogenhandel; Laden"
+  },
+  "specializzare|verb": {
+   "gloss": "(specializzarsi) sich spezialisieren"
+  },
+  "sperimentale|adj": {
+   "gloss": "experimentell"
+  },
+  "spiacere|verb": {
+   "gloss": "leidtun"
+  },
+  "spiccare|verb": {
+   "gloss": "hervorstechen"
+  },
+  "spuntare|verb": {
+   "gloss": "auftauchen; abhaken"
+  },
+  "stare|verb": {
+   "gloss": "sein, bleiben, stehen"
+  },
+  "stato|noun": {
+   "gloss": "Staat, Zustand"
+  },
+  "statunitense|adj": {
+   "gloss": "US-amerikanisch"
+  },
+  "stesso|adj": {
+   "gloss": "selbe, selbst"
+  },
+  "stradale|adj": {
+   "gloss": "Straßen-"
+  },
+  "stronzata|noun": {
+   "gloss": "Mist, Blödsinn (vulgär)"
+  },
+  "studio|noun": {
+   "gloss": "Studium, Studie, Büro"
+  },
+  "succedere|verb": {
+   "gloss": "passieren, geschehen"
+  },
+  "suddividere|verb": {
+   "gloss": "unterteilen"
+  },
+  "suicidare|verb": {
+   "gloss": "(suicidarsi) Selbstmord begehen"
+  },
+  "supremo|adj": {
+   "gloss": "oberste, höchste"
+  },
+  "su|prep": {
+   "gloss": "auf, über"
+  },
+  "sé|pron": {
+   "gloss": "sich"
+  },
+  "sì|interj": {
+   "gloss": "ja"
+  },
+  "tanto|adv/det": {
+   "gloss": "so viel, so sehr"
+  },
+  "telefonico|adj": {
+   "gloss": "Telefon-"
+  },
+  "televisivo|adj": {
+   "gloss": "Fernseh-"
+  },
+  "tematica|noun": {
+   "gloss": "Thematik"
+  },
+  "tempo|noun": {
+   "gloss": "Zeit, Wetter"
+  },
+  "tenere|verb": {
+   "gloss": "halten"
+  },
+  "tentato|adj": {
+   "gloss": "versucht"
+  },
+  "te|pron": {
+   "gloss": "dich, dir"
+  },
+  "tipo|noun": {
+   "gloss": "Typ, Art"
+  },
+  "ti|pron": {
+   "gloss": "dich, dir"
+  },
+  "top|noun": {
+   "gloss": "Top"
+  },
+  "tornare|verb": {
+   "gloss": "zurückkommen"
+  },
+  "trasferta|noun": {
+   "gloss": "Auswärtsspiel, Dienstreise"
+  },
+  "trasmissione|noun": {
+   "gloss": "Sendung, Übertragung"
+  },
+  "trattare|verb": {
+   "gloss": "behandeln; verhandeln"
+  },
+  "tra|prep": {
+   "gloss": "zwischen, unter, in (zeitlich)"
+  },
+  "troppo|adv": {
+   "gloss": "zu, zu viel"
+  },
+  "trovare|verb": {
+   "gloss": "finden"
+  },
+  "tuo|det": {
+   "gloss": "dein"
+  },
+  "turbare|verb": {
+   "gloss": "stören, beunruhigen"
+  },
+  "tuttora|adv": {
+   "gloss": "noch immer"
+  },
+  "tutto|det/pron": {
+   "gloss": "alle, ganz, alles"
+  },
+  "uccidere|verb": {
+   "gloss": "töten"
+  },
+  "uccisione|noun": {
+   "gloss": "Tötung"
+  },
+  "ultimo|adj": {
+   "gloss": "letzte"
+  },
+  "ungherese|adj": {
+   "gloss": "ungarisch"
+  },
+  "unito|adj": {
+   "gloss": "vereint"
+  },
+  "universitario|adj": {
+   "gloss": "Universitäts-"
+  },
+  "uno|pron": {
+   "gloss": "einer, man"
+  },
+  "un|art": {
+   "gloss": "ein, eine"
+  },
+  "uomo|noun": {
+   "gloss": "Mann, Mensch"
+  },
+  "urbanistico|adj": {
+   "gloss": "städtebaulich"
+  },
+  "vantare|verb": {
+   "gloss": "rühmen; (vantarsi) prahlen"
+  },
+  "vedere|verb": {
+   "gloss": "sehen"
+  },
+  "veneto|adj/noun": {
+   "gloss": "venetisch"
+  },
+  "verbale|noun/adj": {
+   "gloss": "Protokoll; mündlich"
+  },
+  "vergognare|verb": {
+   "gloss": "(vergognarsi) sich schämen"
+  },
+  "vero|adj": {
+   "gloss": "wahr, echt"
+  },
+  "versante|noun": {
+   "gloss": "Hang; Seite"
+  },
+  "verso|prep": {
+   "gloss": "gegen, in Richtung"
+  },
+  "veste|noun": {
+   "gloss": "Kleid; Eigenschaft"
+  },
+  "vetta|noun": {
+   "gloss": "Gipfel, Spitze"
+  },
+  "via|noun/adv": {
+   "gloss": "Straße, Weg; weg"
+  },
+  "vice|noun": {
+   "gloss": "Stellvertreter"
+  },
+  "vicino|adv/adj": {
+   "gloss": "nah; Nachbar"
+  },
+  "vincente|adj": {
+   "gloss": "siegreich"
+  },
+  "vincolo|noun": {
+   "gloss": "Bindung, Auflage"
+  },
+  "vita|noun": {
+   "gloss": "Leben"
+  },
+  "vivente|adj": {
+   "gloss": "lebend"
+  },
+  "vi|pron": {
+   "gloss": "euch; da"
+  },
+  "vocale|adj": {
+   "gloss": "Stimm-, Sprach-"
+  },
+  "volere|verb": {
+   "gloss": "wollen"
+  },
+  "volontariato|noun": {
+   "gloss": "Ehrenamt"
+  },
+  "volta|noun": {
+   "gloss": "Mal"
+  },
+  "votazione|noun": {
+   "gloss": "Abstimmung"
+  }
  }
 }

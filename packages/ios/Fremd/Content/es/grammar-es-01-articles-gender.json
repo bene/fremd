@@ -1,42 +1,75 @@
 {
-  "format": "fremd.grammar/1",
+  "format": "fremd.grammar/2",
   "id": "es.articles-gender",
   "language": "es",
-  "title": "Gender and articles",
-  "summary": "Every noun is masculine or feminine, and the article tells you which.",
+  "title": {
+    "en": "Gender and articles",
+    "de": "Geschlecht und Artikel"
+  },
+  "summary": {
+    "en": "Every noun is masculine or feminine, and the article tells you which.",
+    "de": "Jedes Nomen ist männlich oder weiblich, und der Artikel verrät, welches."
+  },
   "level": "A1",
-  "unit": "First steps",
+  "unit": {
+    "en": "First steps",
+    "de": "Erste Schritte"
+  },
   "order": 1,
   "minutes": 5,
   "steps": [
     {
       "type": "explain",
-      "title": "Every noun has a gender",
-      "body": "Spanish nouns are **masculine** or **feminine**, and the article changes with them. Most nouns ending in **-o** are masculine; most ending in **-a** are feminine.",
+      "title": {
+        "en": "Every noun has a gender",
+        "de": "Jedes Nomen hat ein Geschlecht"
+      },
+      "body": {
+        "en": "Spanish nouns are **masculine** or **feminine**, and the article changes with them. Most nouns ending in **-o** are masculine; most ending in **-a** are feminine.",
+        "de": "Spanische Nomen sind **männlich** oder **weiblich**, und der Artikel richtet sich danach. Die meisten Nomen auf **-o** sind männlich, die meisten auf **-a** weiblich."
+      },
       "table": {
         "columns": [
           "",
-          "Masculine",
-          "Feminine"
+          {
+            "en": "Masculine",
+            "de": "Männlich"
+          },
+          {
+            "en": "Feminine",
+            "de": "Weiblich"
+          }
         ],
         "rows": [
           [
-            "the (one)",
+            {
+              "en": "the (one)",
+              "de": "der/die (einer)"
+            },
             "el libro",
             "la casa"
           ],
           [
-            "the (many)",
+            {
+              "en": "the (many)",
+              "de": "die (mehrere)"
+            },
             "los libros",
             "las casas"
           ],
           [
-            "a",
+            {
+              "en": "a",
+              "de": "ein/eine"
+            },
             "un libro",
             "una casa"
           ],
           [
-            "some",
+            {
+              "en": "some",
+              "de": "einige"
+            },
             "unos libros",
             "unas casas"
           ]
@@ -45,76 +78,124 @@
       "examples": [
         {
           "text": "El chico come una manzana.",
-          "translation": "The boy is eating an apple."
+          "translation": {
+            "en": "The boy is eating an apple.",
+            "de": "Der Junge isst einen Apfel."
+          }
         },
         {
           "text": "Las casas son grandes.",
-          "translation": "The houses are big."
+          "translation": {
+            "en": "The houses are big.",
+            "de": "Die Häuser sind groß."
+          }
         }
       ]
     },
     {
       "type": "choice",
       "prompt": "___ casa es bonita.",
-      "translation": "The house is pretty.",
+      "translation": {
+        "en": "The house is pretty.",
+        "de": "Das Haus ist hübsch."
+      },
       "options": [
         "El",
         "La",
         "Los"
       ],
       "answer": 1,
-      "explanation": "*Casa* ends in -a and is feminine: **la casa**."
+      "explanation": {
+        "en": "*Casa* ends in -a and is feminine: **la casa**.",
+        "de": "*Casa* endet auf -a und ist weiblich: **la casa**."
+      }
     },
     {
       "type": "choice",
       "prompt": "Tengo ___ perro.",
-      "translation": "I have a dog.",
+      "translation": {
+        "en": "I have a dog.",
+        "de": "Ich habe einen Hund."
+      },
       "options": [
         "un",
         "una",
         "unos"
       ],
       "answer": 0,
-      "explanation": "*Perro* is masculine and singular: **un perro**."
+      "explanation": {
+        "en": "*Perro* is masculine and singular: **un perro**.",
+        "de": "*Perro* ist männlich und Singular: **un perro**."
+      }
     },
     {
       "type": "explain",
-      "title": "Watch out for these",
-      "body": "Some everyday nouns break the pattern. Learn them together with their article.",
+      "title": {
+        "en": "Watch out for these",
+        "de": "Vorsicht bei diesen"
+      },
+      "body": {
+        "en": "Some everyday nouns break the pattern. Learn them together with their article.",
+        "de": "Manche Alltagswörter halten sich nicht an die Regel. Lerne sie gleich mit ihrem Artikel."
+      },
       "examples": [
         {
           "text": "el día",
-          "translation": "the day"
+          "translation": {
+            "en": "the day",
+            "de": "der Tag"
+          }
         },
         {
           "text": "el problema",
-          "translation": "the problem"
+          "translation": {
+            "en": "the problem",
+            "de": "das Problem"
+          }
         },
         {
           "text": "la mano",
-          "translation": "the hand"
+          "translation": {
+            "en": "the hand",
+            "de": "die Hand"
+          }
         },
         {
           "text": "la foto",
-          "translation": "the photo (short for *la fotografía*)"
+          "translation": {
+            "en": "the photo (short for *la fotografía*)",
+            "de": "das Foto (kurz für *la fotografía*)"
+          }
         }
       ],
-      "tip": "Nouns ending in **-ción**, **-dad** and **-tud** are always feminine: *la canción, la ciudad, la actitud*."
+      "tip": {
+        "en": "Nouns ending in **-ción**, **-dad** and **-tud** are always feminine: *la canción, la ciudad, la actitud*.",
+        "de": "Nomen auf **-ción**, **-dad** und **-tud** sind immer weiblich: *la canción, la ciudad, la actitud*."
+      }
     },
     {
       "type": "choice",
       "prompt": "___ problema es difícil.",
-      "translation": "The problem is difficult.",
+      "translation": {
+        "en": "The problem is difficult.",
+        "de": "Das Problem ist schwierig."
+      },
       "options": [
         "El",
         "La"
       ],
       "answer": 0,
-      "explanation": "*Problema* ends in -a but is masculine: **el problema**. Many nouns from Greek ending in *-ma* are."
+      "explanation": {
+        "en": "*Problema* ends in -a but is masculine: **el problema**. Many nouns from Greek ending in *-ma* are.",
+        "de": "*Problema* endet auf -a, ist aber männlich: **el problema**. Das gilt für viele Wörter griechischen Ursprungs auf *-ma*."
+      }
     },
     {
       "type": "match",
-      "prompt": "Match each noun with its article.",
+      "prompt": {
+        "en": "Match each noun with its article.",
+        "de": "Ordne jedem Nomen seinen Artikel zu."
+      },
       "pairs": [
         [
           "ciudad",
@@ -138,28 +219,49 @@
       "type": "cloze",
       "text": "Necesito [una] mesa nueva.",
       "hint": "un / una",
-      "translation": "I need a new table.",
-      "explanation": "*Mesa* is feminine, so “a” is **una**."
+      "translation": {
+        "en": "I need a new table.",
+        "de": "Ich brauche einen neuen Tisch."
+      },
+      "explanation": {
+        "en": "*Mesa* is feminine, so “a” is **una**.",
+        "de": "*Mesa* ist weiblich, also heißt „ein“ hier **una**."
+      }
     },
     {
       "type": "cloze",
       "text": "[Los] niños juegan en el parque.",
       "hint": "el / la / los / las",
-      "translation": "The children are playing in the park.",
-      "explanation": "*Niños* is masculine plural: **los niños**."
+      "translation": {
+        "en": "The children are playing in the park.",
+        "de": "Die Kinder spielen im Park."
+      },
+      "explanation": {
+        "en": "*Niños* is masculine plural: **los niños**.",
+        "de": "*Niños* ist männlich Plural: **los niños**."
+      }
     },
     {
       "type": "order",
-      "prompt": "The city is very big.",
+      "prompt": {
+        "en": "The city is very big.",
+        "de": "Die Stadt ist sehr groß."
+      },
       "answer": "La ciudad es muy grande.",
       "distractors": [
         "El"
       ],
-      "explanation": "*Ciudad* ends in -dad, so it's feminine: **la ciudad**."
+      "explanation": {
+        "en": "*Ciudad* ends in -dad, so it's feminine: **la ciudad**.",
+        "de": "*Ciudad* endet auf -dad, also ist es weiblich: **la ciudad**."
+      }
     },
     {
       "type": "choice",
-      "prompt": "Which of these nouns is feminine?",
+      "prompt": {
+        "en": "Which of these nouns is feminine?",
+        "de": "Welches dieser Nomen ist weiblich?"
+      },
       "options": [
         "mapa",
         "canción",
@@ -167,7 +269,10 @@
         "día"
       ],
       "answer": 1,
-      "explanation": "Nouns in -ción are feminine: **la canción**. *Mapa*, *sofá* and *día* are masculine."
+      "explanation": {
+        "en": "Nouns in -ción are feminine: **la canción**. *Mapa*, *sofá* and *día* are masculine.",
+        "de": "Nomen auf -ción sind weiblich: **la canción**. *Mapa*, *sofá* und *día* sind männlich."
+      }
     }
   ]
 }

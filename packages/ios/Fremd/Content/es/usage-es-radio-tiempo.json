@@ -1,16 +1,25 @@
 {
-  "format": "fremd.usage/1",
+  "format": "fremd.usage/2",
   "id": "es.radio-tiempo",
   "language": "es",
   "kind": "audio",
   "genre": "radio",
   "title": "El tiempo para el fin de semana",
-  "summary": "A short weather report: rain in the north, sun and warmth in the south.",
+  "summary": {
+    "en": "A short weather report: rain in the north, sun and warmth in the south.",
+    "de": "Ein kurzer Wetterbericht: Regen im Norden, Sonne und Wärme im Süden."
+  },
   "level": "A2",
   "minutes": 2,
   "source": {
-    "name": "Fremd sample broadcast",
-    "license": "Written for Fremd, read by a system voice"
+    "name": {
+      "en": "Fremd sample broadcast",
+      "de": "Fremd-Beispielsendung"
+    },
+    "license": {
+      "en": "Written for Fremd, read by a system voice",
+      "de": "Für Fremd geschrieben, von einer Systemstimme gelesen"
+    }
   },
   "media": {
     "src": "usage-es-radio-tiempo.m4a",
@@ -20,35 +29,50 @@
     {
       "speaker": "Presentadora",
       "text": "Buenos días. Les contamos el tiempo para este fin de semana.",
-      "translation": "Good morning. Here's the weather for this weekend.",
+      "translation": {
+        "en": "Good morning. Here's the weather for this weekend.",
+        "de": "Guten Morgen. Hier ist das Wetter für das Wochenende."
+      },
       "start": 0.35,
       "end": 3.74
     },
     {
       "speaker": "Presentadora",
       "text": "El sábado llega una tormenta por el norte. En Galicia y en Asturias va a llover durante todo el día, y en la costa el viento va a ser fuerte.",
-      "translation": "On Saturday a storm arrives in the north. In Galicia and Asturias it's going to rain all day, and on the coast the wind will be strong.",
+      "translation": {
+        "en": "On Saturday a storm arrives in the north. In Galicia and Asturias it's going to rain all day, and on the coast the wind will be strong.",
+        "de": "Am Samstag zieht im Norden ein Sturm auf. In Galicien und Asturien regnet es den ganzen Tag, und an der Küste weht ein kräftiger Wind."
+      },
       "start": 4.19,
       "end": 11.01
     },
     {
       "speaker": "Presentadora",
       "text": "En el centro, en Madrid, el cielo va a estar nublado por la mañana, pero por la tarde sale el sol. Las temperaturas van a estar entre ocho y diecisiete grados.",
-      "translation": "In the centre, in Madrid, the sky will be cloudy in the morning, but the sun comes out in the afternoon. Temperatures will be between eight and seventeen degrees.",
+      "translation": {
+        "en": "In the centre, in Madrid, the sky will be cloudy in the morning, but the sun comes out in the afternoon. Temperatures will be between eight and seventeen degrees.",
+        "de": "In der Mitte, in Madrid, ist der Himmel am Vormittag bewölkt, aber am Nachmittag kommt die Sonne heraus. Die Temperaturen liegen zwischen acht und siebzehn Grad."
+      },
       "start": 11.46,
       "end": 19.91
     },
     {
       "speaker": "Presentadora",
       "text": "En el sur hace buen tiempo: sol en Andalucía y hasta veinticuatro grados en Sevilla.",
-      "translation": "In the south the weather is good: sunshine in Andalusia and up to twenty-four degrees in Seville.",
+      "translation": {
+        "en": "In the south the weather is good: sunshine in Andalusia and up to twenty-four degrees in Seville.",
+        "de": "Im Süden ist das Wetter schön: Sonnenschein in Andalusien und bis zu vierundzwanzig Grad in Sevilla."
+      },
       "start": 20.36,
       "end": 24.63
     },
     {
       "speaker": "Presentadora",
       "text": "El domingo la lluvia se va hacia el este, y en Barcelona y Valencia se esperan chubascos por la tarde. Si van a salir, ¡no olviden el paraguas!",
-      "translation": "On Sunday the rain moves east, and showers are expected in Barcelona and Valencia in the afternoon. If you're going out, don't forget your umbrella!",
+      "translation": {
+        "en": "On Sunday the rain moves east, and showers are expected in Barcelona and Valencia in the afternoon. If you're going out, don't forget your umbrella!",
+        "de": "Am Sonntag zieht der Regen nach Osten, und am Nachmittag werden in Barcelona und Valencia Schauer erwartet. Wer rausgeht, sollte den Regenschirm nicht vergessen!"
+      },
       "start": 25.08,
       "end": 32.5
     }
@@ -56,27 +80,45 @@
   "glossary": [
     {
       "term": "la tormenta",
-      "meaning": "storm"
+      "meaning": {
+        "en": "storm",
+        "de": "Sturm"
+      }
     },
     {
       "term": "llover",
-      "meaning": "to rain"
+      "meaning": {
+        "en": "to rain",
+        "de": "regnen"
+      }
     },
     {
       "term": "nublado",
-      "meaning": "cloudy"
+      "meaning": {
+        "en": "cloudy",
+        "de": "bewölkt"
+      }
     },
     {
       "term": "los grados",
-      "meaning": "degrees"
+      "meaning": {
+        "en": "degrees",
+        "de": "Grad"
+      }
     },
     {
       "term": "los chubascos",
-      "meaning": "showers"
+      "meaning": {
+        "en": "showers",
+        "de": "Schauer"
+      }
     },
     {
       "term": "el paraguas",
-      "meaning": "umbrella"
+      "meaning": {
+        "en": "umbrella",
+        "de": "Regenschirm"
+      }
     }
   ],
   "quiz": [
@@ -104,7 +146,10 @@
       "type": "truefalse",
       "statement": "En Madrid hace sol todo el sábado.",
       "answer": false,
-      "explanation": "Cloudy in the morning; the sun comes out in the afternoon."
+      "explanation": {
+        "en": "Cloudy in the morning; the sun comes out in the afternoon.",
+        "de": "Am Vormittag bewölkt, am Nachmittag kommt die Sonne heraus."
+      }
     },
     {
       "type": "choice",

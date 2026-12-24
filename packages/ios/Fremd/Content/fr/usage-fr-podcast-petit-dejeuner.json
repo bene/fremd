@@ -1,16 +1,25 @@
 {
-  "format": "fremd.usage/1",
+  "format": "fremd.usage/2",
   "id": "fr.podcast-petit-dejeuner",
   "language": "fr",
   "kind": "audio",
   "genre": "podcast",
   "title": "Le petit-déjeuner",
-  "summary": "Two colleagues compare their breakfast habits.",
+  "summary": {
+    "en": "Two colleagues compare their breakfast habits.",
+    "de": "Zwei Kollegen vergleichen ihre Frühstücksgewohnheiten."
+  },
   "level": "B1",
   "minutes": 2,
   "source": {
-    "name": "Fremd sample podcast",
-    "license": "Written for Fremd, read by system voices"
+    "name": {
+      "en": "Fremd sample podcast",
+      "de": "Fremd-Beispielpodcast"
+    },
+    "license": {
+      "en": "Written for Fremd, read by system voices",
+      "de": "Für Fremd geschrieben, von Systemstimmen gelesen"
+    }
   },
   "media": {
     "src": "usage-fr-podcast-petit-dejeuner.m4a",
@@ -20,56 +29,80 @@
     {
       "speaker": "Claire",
       "text": "Thomas, qu’est-ce que tu as mangé ce matin ?",
-      "translation": "Thomas, what did you have this morning?",
+      "translation": {
+        "en": "Thomas, what did you have this morning?",
+        "de": "Thomas, was hattest du heute Morgen?"
+      },
       "start": 0.35,
       "end": 2.86
     },
     {
       "speaker": "Thomas",
       "text": "Rien du tout. Juste un café noir, debout dans la cuisine. Et toi ?",
-      "translation": "Nothing at all. Just a black coffee, standing in the kitchen. And you?",
+      "translation": {
+        "en": "Nothing at all. Just a black coffee, standing in the kitchen. And you?",
+        "de": "Gar nichts. Nur einen schwarzen Kaffee, im Stehen in der Küche. Und du?"
+      },
       "start": 3.56,
       "end": 8.17
     },
     {
       "speaker": "Claire",
       "text": "Moi, je ne peux pas commencer la journée sans un vrai petit-déjeuner : une tartine avec du beurre et de la confiture, un jus d’orange et un grand bol de café au lait.",
-      "translation": "I can’t start the day without a proper breakfast: bread with butter and jam, an orange juice and a big bowl of milky coffee.",
+      "translation": {
+        "en": "I can’t start the day without a proper breakfast: bread with butter and jam, an orange juice and a big bowl of milky coffee.",
+        "de": "Ich kann den Tag nicht ohne richtiges Frühstück anfangen: Brot mit Butter und Marmelade, ein Orangensaft und eine große Schale Milchkaffee."
+      },
       "start": 8.87,
       "end": 17.86
     },
     {
       "speaker": "Thomas",
       "text": "Un bol ? Comme mes grands-parents !",
-      "translation": "A bowl? Like my grandparents!",
+      "translation": {
+        "en": "A bowl? Like my grandparents!",
+        "de": "Eine Schale? Wie meine Großeltern!"
+      },
       "start": 18.56,
       "end": 20.42
     },
     {
       "speaker": "Claire",
       "text": "Exactement. J’y trempe ma tartine. C’est ce que je préfère.",
-      "translation": "Exactly. I dunk my bread in it. That’s my favourite part.",
+      "translation": {
+        "en": "Exactly. I dunk my bread in it. That’s my favourite part.",
+        "de": "Genau. Ich tunke mein Brot hinein. Das ist mein Lieblingsteil."
+      },
       "start": 21.12,
       "end": 25.57
     },
     {
       "speaker": "Thomas",
       "text": "Le week-end, je fais un effort. Je vais à la boulangerie et j’achète des croissants pour toute la famille.",
-      "translation": "At the weekend I make an effort. I go to the bakery and buy croissants for the whole family.",
+      "translation": {
+        "en": "At the weekend I make an effort. I go to the bakery and buy croissants for the whole family.",
+        "de": "Am Wochenende gebe ich mir Mühe. Ich gehe zur Bäckerei und kaufe Croissants für die ganze Familie."
+      },
       "start": 26.27,
       "end": 32.5
     },
     {
       "speaker": "Claire",
       "text": "Tu vois, tu es plus traditionnel que tu ne le crois.",
-      "translation": "You see, you’re more traditional than you think.",
+      "translation": {
+        "en": "You see, you’re more traditional than you think.",
+        "de": "Siehst du, du bist traditioneller, als du denkst."
+      },
       "start": 33.2,
       "end": 36.28
     },
     {
       "speaker": "Thomas",
       "text": "Peut-être. Mais en semaine, je préfère dormir dix minutes de plus !",
-      "translation": "Maybe. But on weekdays I’d rather sleep ten minutes longer!",
+      "translation": {
+        "en": "Maybe. But on weekdays I’d rather sleep ten minutes longer!",
+        "de": "Vielleicht. Aber unter der Woche schlafe ich lieber zehn Minuten länger!"
+      },
       "start": 36.98,
       "end": 41.38
     }
@@ -77,23 +110,38 @@
   "glossary": [
     {
       "term": "le petit-déjeuner",
-      "meaning": "breakfast"
+      "meaning": {
+        "en": "breakfast",
+        "de": "Frühstück"
+      }
     },
     {
       "term": "une tartine",
-      "meaning": "slice of bread with a spread"
+      "meaning": {
+        "en": "slice of bread with a spread",
+        "de": "Brotscheibe mit Aufstrich"
+      }
     },
     {
       "term": "la confiture",
-      "meaning": "jam"
+      "meaning": {
+        "en": "jam",
+        "de": "Marmelade"
+      }
     },
     {
       "term": "tremper",
-      "meaning": "to dunk"
+      "meaning": {
+        "en": "to dunk",
+        "de": "tunken, eintauchen"
+      }
     },
     {
       "term": "en semaine",
-      "meaning": "on weekdays"
+      "meaning": {
+        "en": "on weekdays",
+        "de": "unter der Woche"
+      }
     }
   ],
   "quiz": [

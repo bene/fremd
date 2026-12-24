@@ -728,5 +728,1444 @@
   "quoi|pron": {
    "gloss": "what"
   }
+ },
+ "glosses_de": {
+  "aboutir|verb": {
+   "gloss": "führen zu, gelingen"
+  },
+  "accord|noun": {
+   "gloss": "Einigung; (d'accord) einverstanden"
+  },
+  "accroître|verb": {
+   "gloss": "steigern, vergrößern"
+  },
+  "activement|adv": {
+   "gloss": "aktiv"
+  },
+  "affaire|noun": {
+   "gloss": "Angelegenheit, Geschäft, Fall"
+  },
+  "affrontement|noun": {
+   "gloss": "Zusammenstoß"
+  },
+  "affronter|verb": {
+   "gloss": "sich stellen, antreten gegen"
+  },
+  "afin|adv": {
+   "gloss": "(afin de, afin que) um zu, damit"
+  },
+  "agir|verb": {
+   "gloss": "handeln"
+  },
+  "ainsi|adv": {
+   "gloss": "so, auf diese Weise"
+  },
+  "aise|noun": {
+   "gloss": "(à l'aise) wohl, bequem"
+  },
+  "alentours|noun": {
+   "gloss": "Umgebung"
+  },
+  "alerte|noun": {
+   "gloss": "Alarm, Warnung"
+  },
+  "aligner|verb": {
+   "gloss": "aufreihen, ausrichten"
+  },
+  "alimentaire|adj": {
+   "gloss": "Lebensmittel-"
+  },
+  "aller|verb": {
+   "gloss": "gehen, fahren"
+  },
+  "ami|noun": {
+   "gloss": "Freund"
+  },
+  "amont|noun/adv": {
+   "gloss": "(en amont) im Vorfeld, flussaufwärts"
+  },
+  "aménagement|noun": {
+   "gloss": "Einrichtung, Gestaltung"
+  },
+  "angle|noun": {
+   "gloss": "Winkel, Ecke"
+  },
+  "animateur|noun": {
+   "gloss": "Moderator, Betreuer"
+  },
+  "année|noun": {
+   "gloss": "Jahr"
+  },
+  "antérieur|adj": {
+   "gloss": "vorherig, früher"
+  },
+  "an|noun": {
+   "gloss": "Jahr"
+  },
+  "anéantir|verb": {
+   "gloss": "vernichten"
+  },
+  "appeler|verb": {
+   "gloss": "rufen, anrufen, nennen"
+  },
+  "appellation|noun": {
+   "gloss": "Bezeichnung"
+  },
+  "apport|noun": {
+   "gloss": "Beitrag"
+  },
+  "approfondir|verb": {
+   "gloss": "vertiefen"
+  },
+  "approprier|verb": {
+   "gloss": "(s'approprier) sich aneignen"
+  },
+  "après|prep": {
+   "gloss": "nach, danach"
+  },
+  "argent|noun": {
+   "gloss": "Geld, Silber"
+  },
+  "armé|adj": {
+   "gloss": "bewaffnet"
+  },
+  "arriver|verb": {
+   "gloss": "ankommen, passieren"
+  },
+  "arrêter|verb": {
+   "gloss": "aufhören, anhalten, festnehmen"
+  },
+  "artifice|noun": {
+   "gloss": "Kunstgriff; (feu d'artifice) Feuerwerk"
+  },
+  "assise|noun": {
+   "gloss": "Grundlage; (assises) Tagung"
+  },
+  "atteinte|noun": {
+   "gloss": "Verletzung, Angriff"
+  },
+  "au-dessus|adv": {
+   "gloss": "darüber, oberhalb"
+  },
+  "audio|adj": {
+   "gloss": "Audio-"
+  },
+  "aujourd'hui|adv": {
+   "gloss": "heute"
+  },
+  "auprès|adv": {
+   "gloss": "(auprès de) bei"
+  },
+  "auquel|pron": {
+   "gloss": "dem, an den"
+  },
+  "autre|adj": {
+   "gloss": "anderer"
+  },
+  "avoir|verb": {
+   "gloss": "haben"
+  },
+  "avérer|verb": {
+   "gloss": "(s'avérer) sich erweisen"
+  },
+  "aîné|noun/adj": {
+   "gloss": "älteste, älterer"
+  },
+  "balader|verb": {
+   "gloss": "(se balader) spazieren gehen"
+  },
+  "bancaire|adj": {
+   "gloss": "Bank-"
+  },
+  "banlieue|noun": {
+   "gloss": "Vorort, Vorstadt"
+  },
+  "baser|verb": {
+   "gloss": "stützen, gründen"
+  },
+  "bd|noun": {
+   "gloss": "Comic"
+  },
+  "ben|adv/noun": {
+   "gloss": "na ja, also"
+  },
+  "bien|adv": {
+   "gloss": "gut"
+  },
+  "bio|adj/noun": {
+   "gloss": "bio, Bio-"
+  },
+  "black|noun": {
+   "gloss": "Schwarzer"
+  },
+  "blessé|noun": {
+   "gloss": "Verletzter"
+  },
+  "blindé|adj/noun": {
+   "gloss": "gepanzert"
+  },
+  "bouffe|noun": {
+   "gloss": "Essen, Futter"
+  },
+  "bouleverser|verb": {
+   "gloss": "erschüttern, umwälzen"
+  },
+  "bourg|noun": {
+   "gloss": "Marktflecken"
+  },
+  "brave|noun": {
+   "gloss": "tapfer, anständig"
+  },
+  "bravo|interj": {
+   "gloss": "bravo!"
+  },
+  "break|noun": {
+   "gloss": "Kombi; Pause"
+  },
+  "bruxellois|adj": {
+   "gloss": "Brüsseler"
+  },
+  "budgétaire|adj": {
+   "gloss": "Haushalts-"
+  },
+  "business|noun": {
+   "gloss": "Geschäft"
+  },
+  "buter|verb": {
+   "gloss": "stoßen; umlegen"
+  },
+  "c'est-à-dire|conj": {
+   "gloss": "das heißt"
+  },
+  "camp|noun": {
+   "gloss": "Lager"
+  },
+  "cardiaque|adj": {
+   "gloss": "Herz-"
+  },
+  "carrément|adv": {
+   "gloss": "geradezu, glatt"
+  },
+  "car|conj": {
+   "gloss": "denn"
+  },
+  "cela|pron": {
+   "gloss": "das"
+  },
+  "celui-ci|pron": {
+   "gloss": "dieser hier, Letzterer"
+  },
+  "censé|adj": {
+   "gloss": "sollen, angeblich"
+  },
+  "centrale|noun": {
+   "gloss": "Kraftwerk"
+  },
+  "certain|adj": {
+   "gloss": "sicher, bestimmt; gewiss"
+  },
+  "certitude|noun": {
+   "gloss": "Gewissheit"
+  },
+  "ce|pron/det": {
+   "gloss": "dieser; das, es"
+  },
+  "chanceux|adj": {
+   "gloss": "glücklich, Glück habend"
+  },
+  "change|noun": {
+   "gloss": "Wechsel, Tausch"
+  },
+  "chercher|verb": {
+   "gloss": "suchen, holen"
+  },
+  "chez|prep": {
+   "gloss": "bei, zu"
+  },
+  "chiant|adj": {
+   "gloss": "nervig, langweilig"
+  },
+  "chuter|verb": {
+   "gloss": "fallen, stürzen"
+  },
+  "cibler|verb": {
+   "gloss": "ins Visier nehmen"
+  },
+  "cinquantaine|noun": {
+   "gloss": "etwa fünfzig"
+  },
+  "circonscription|noun": {
+   "gloss": "Wahlkreis, Bezirk"
+  },
+  "cogner|verb": {
+   "gloss": "schlagen, stoßen"
+  },
+  "coincé|adj": {
+   "gloss": "eingeklemmt; verklemmt"
+  },
+  "collectivité|noun": {
+   "gloss": "Gemeinschaft, Gebietskörperschaft"
+  },
+  "comme|prep": {
+   "gloss": "wie, als"
+  },
+  "communal|adj": {
+   "gloss": "Gemeinde-"
+  },
+  "communautaire|adj": {
+   "gloss": "Gemeinschafts-"
+  },
+  "communiqué|noun": {
+   "gloss": "Mitteilung"
+  },
+  "compte|noun": {
+   "gloss": "Konto, Rechnung"
+  },
+  "condamnation|noun": {
+   "gloss": "Verurteilung"
+  },
+  "conformément|adv": {
+   "gloss": "gemäß"
+  },
+  "confronter|verb": {
+   "gloss": "gegenüberstellen"
+  },
+  "confrère|noun": {
+   "gloss": "Kollege"
+  },
+  "consentir|verb": {
+   "gloss": "einwilligen"
+  },
+  "conservatoire|noun": {
+   "gloss": "Konservatorium"
+  },
+  "console|noun": {
+   "gloss": "Konsole"
+  },
+  "constat|noun": {
+   "gloss": "Feststellung"
+  },
+  "conséquent|noun": {
+   "gloss": "(par conséquent) folglich"
+  },
+  "continuité|noun": {
+   "gloss": "Kontinuität"
+  },
+  "contrairement|adv": {
+   "gloss": "im Gegensatz zu"
+  },
+  "contre|prep": {
+   "gloss": "gegen"
+  },
+  "coordonnées|noun": {
+   "gloss": "Kontaktdaten, Koordinaten"
+  },
+  "couille|noun": {
+   "gloss": "Eier, Hoden (vulgär)"
+  },
+  "couple|noun": {
+   "gloss": "Paar"
+  },
+  "coup|noun": {
+   "gloss": "Schlag, Stoß; Mal"
+  },
+  "coût|noun": {
+   "gloss": "Kosten"
+  },
+  "crime|noun": {
+   "gloss": "Verbrechen"
+  },
+  "croire|verb": {
+   "gloss": "glauben"
+  },
+  "crucial|adj": {
+   "gloss": "entscheidend"
+  },
+  "célébration|noun": {
+   "gloss": "Feier"
+  },
+  "dalle|noun": {
+   "gloss": "Platte; (avoir la dalle) Hunger haben"
+  },
+  "dans|prep": {
+   "gloss": "in"
+  },
+  "delà|adv": {
+   "gloss": "(au-delà) darüber hinaus"
+  },
+  "demandeur|noun": {
+   "gloss": "Antragsteller"
+  },
+  "dessus|adv/noun": {
+   "gloss": "darauf, oben"
+  },
+  "devancer|verb": {
+   "gloss": "überholen, zuvorkommen"
+  },
+  "de|prep": {
+   "gloss": "von, aus"
+  },
+  "diminution|noun": {
+   "gloss": "Verringerung"
+  },
+  "diplomatie|noun": {
+   "gloss": "Diplomatie"
+  },
+  "diplômé|noun": {
+   "gloss": "Absolvent"
+  },
+  "dissolution|noun": {
+   "gloss": "Auflösung"
+  },
+  "donc|adv": {
+   "gloss": "also, deshalb"
+  },
+  "donnée|noun": {
+   "gloss": "Angabe, Datum"
+  },
+  "droguer|verb": {
+   "gloss": "(se droguer) Drogen nehmen"
+  },
+  "durant|prep": {
+   "gloss": "während"
+  },
+  "débrouiller|verb": {
+   "gloss": "(se débrouiller) zurechtkommen"
+  },
+  "décerner|verb": {
+   "gloss": "verleihen"
+  },
+  "découler|verb": {
+   "gloss": "sich ergeben aus"
+  },
+  "définitivement|adv": {
+   "gloss": "endgültig"
+  },
+  "défoncer|verb": {
+   "gloss": "einschlagen, eintreten"
+  },
+  "dégradation|noun": {
+   "gloss": "Verschlechterung, Beschädigung"
+  },
+  "départemental|adj": {
+   "gloss": "Departements-"
+  },
+  "déploiement|noun": {
+   "gloss": "Einsatz, Stationierung"
+  },
+  "déplorer|verb": {
+   "gloss": "beklagen"
+  },
+  "détailler|verb": {
+   "gloss": "ausführlich darlegen"
+  },
+  "détriment|noun": {
+   "gloss": "(au détriment de) zum Nachteil von"
+  },
+  "elle-même|pron": {
+   "gloss": "sie selbst"
+  },
+  "emparer|verb": {
+   "gloss": "(s'emparer) an sich reißen"
+  },
+  "emprisonner|verb": {
+   "gloss": "einsperren"
+  },
+  "encontre|noun": {
+   "gloss": "(à l'encontre de) gegen"
+  },
+  "enculé|noun": {
+   "gloss": "Arschloch (vulgär)"
+  },
+  "enfoiré|noun": {
+   "gloss": "Mistkerl (vulgär)"
+  },
+  "enfuir|verb": {
+   "gloss": "(s'enfuir) fliehen"
+  },
+  "entourage|noun": {
+   "gloss": "Umfeld"
+  },
+  "entraîneur|noun": {
+   "gloss": "Trainer"
+  },
+  "environnemental|adj": {
+   "gloss": "Umwelt-"
+  },
+  "envisager|verb": {
+   "gloss": "ins Auge fassen, erwägen"
+  },
+  "envoler|verb": {
+   "gloss": "(s'envoler) wegfliegen, abheben"
+  },
+  "en|prep": {
+   "gloss": "in, nach"
+  },
+  "essentiellement|adv": {
+   "gloss": "im Wesentlichen"
+  },
+  "eux-mêmes|pron": {
+   "gloss": "sie selbst"
+  },
+  "excitant|adj": {
+   "gloss": "aufregend"
+  },
+  "exprès|adv": {
+   "gloss": "absichtlich"
+  },
+  "expérimental|adj": {
+   "gloss": "experimentell"
+  },
+  "exécutif|adj": {
+   "gloss": "ausführend, Exekutiv-"
+  },
+  "face|noun": {
+   "gloss": "Gesicht; (en face) gegenüber"
+  },
+  "fac|noun": {
+   "gloss": "Uni"
+  },
+  "faire|verb": {
+   "gloss": "machen, tun"
+  },
+  "falloir|verb": {
+   "gloss": "(il faut) müssen, nötig sein"
+  },
+  "femme|noun": {
+   "gloss": "Frau, Ehefrau"
+  },
+  "ferroviaire|adj": {
+   "gloss": "Eisenbahn-"
+  },
+  "ficher|verb": {
+   "gloss": "erfassen; (s'en ficher) pfeifen auf"
+  },
+  "fierté|noun": {
+   "gloss": "Stolz"
+  },
+  "fier|verb": {
+   "gloss": "(se fier à) vertrauen"
+  },
+  "figurer|verb": {
+   "gloss": "stehen, aufgeführt sein"
+  },
+  "file|noun": {
+   "gloss": "Schlange, Reihe"
+  },
+  "filière|noun": {
+   "gloss": "Branche, Studiengang"
+  },
+  "fillette|noun": {
+   "gloss": "kleines Mädchen"
+  },
+  "fille|noun": {
+   "gloss": "Mädchen, Tochter"
+  },
+  "finaliste|noun": {
+   "gloss": "Finalist"
+  },
+  "financer|verb": {
+   "gloss": "finanzieren"
+  },
+  "fi|interj": {
+   "gloss": "pfui"
+  },
+  "flou|adv/noun": {
+   "gloss": "unscharf; Unklarheit"
+  },
+  "forestier|adj": {
+   "gloss": "Forst-, Wald-"
+  },
+  "format|noun": {
+   "gloss": "Format"
+  },
+  "fortement|adv": {
+   "gloss": "stark"
+  },
+  "foulée|noun": {
+   "gloss": "Schritt; (dans la foulée) gleich danach"
+  },
+  "franchir|verb": {
+   "gloss": "überqueren, überwinden"
+  },
+  "frite|noun": {
+   "gloss": "Pommes frites"
+  },
+  "fur|noun": {
+   "gloss": "(au fur et à mesure) nach und nach"
+  },
+  "féministe|adj": {
+   "gloss": "feministisch"
+  },
+  "gendarmerie|noun": {
+   "gloss": "Gendarmerie"
+  },
+  "genre|noun": {
+   "gloss": "Art, Gattung"
+  },
+  "gestionnaire|noun/adj": {
+   "gloss": "Verwalter, Manager"
+  },
+  "gouvernance|noun": {
+   "gloss": "Regierungsführung"
+  },
+  "gouvernemental|adj": {
+   "gloss": "Regierungs-"
+  },
+  "grand-chose|adv/pron": {
+   "gloss": "(pas grand-chose) nicht viel"
+  },
+  "grand|adj": {
+   "gloss": "groß"
+  },
+  "groupement|noun": {
+   "gloss": "Gruppierung, Verband"
+  },
+  "groupe|noun": {
+   "gloss": "Gruppe"
+  },
+  "guère|adv": {
+   "gloss": "kaum"
+  },
+  "hollandais|adj/noun": {
+   "gloss": "holländisch"
+  },
+  "homologue|noun": {
+   "gloss": "Amtskollege, Gegenüber"
+  },
+  "hop|interj": {
+   "gloss": "hopp!, zack!"
+  },
+  "hors|prep": {
+   "gloss": "außerhalb"
+  },
+  "hyper|adv": {
+   "gloss": "super, total"
+  },
+  "ici|adv": {
+   "gloss": "hier"
+  },
+  "imbécile|noun": {
+   "gloss": "Dummkopf"
+  },
+  "implantation|noun": {
+   "gloss": "Ansiedlung"
+  },
+  "importation|noun": {
+   "gloss": "Import, Einfuhr"
+  },
+  "instar|noun": {
+   "gloss": "(à l'instar de) nach dem Vorbild von"
+  },
+  "instaurer|verb": {
+   "gloss": "einführen"
+  },
+  "intituler|verb": {
+   "gloss": "betiteln"
+  },
+  "intégralité|noun": {
+   "gloss": "Gesamtheit"
+  },
+  "intégral|adj": {
+   "gloss": "vollständig"
+  },
+  "inverse|noun": {
+   "gloss": "Gegenteil"
+  },
+  "issu|adj": {
+   "gloss": "stammend aus"
+  },
+  "jamais|adv": {
+   "gloss": "nie"
+  },
+  "jusque-là|adv": {
+   "gloss": "bis dahin"
+  },
+  "juste|adv": {
+   "gloss": "nur, gerade; gerecht"
+  },
+  "label|noun": {
+   "gloss": "Label, Gütesiegel"
+  },
+  "lancement|noun": {
+   "gloss": "Start, Einführung"
+  },
+  "lanceur|noun": {
+   "gloss": "Werfer; Trägerrakete"
+  },
+  "las|adj": {
+   "gloss": "müde, überdrüssig"
+  },
+  "lendemain|noun": {
+   "gloss": "nächster Tag"
+  },
+  "lent|adj": {
+   "gloss": "langsam"
+  },
+  "lequel|pron": {
+   "gloss": "welcher, der"
+  },
+  "leur|det": {
+   "gloss": "ihr"
+  },
+  "le|art": {
+   "gloss": "der, die, das (Artikel)"
+  },
+  "littoral|noun": {
+   "gloss": "Küste"
+  },
+  "livret|noun": {
+   "gloss": "Heft, Sparbuch"
+  },
+  "loge|noun": {
+   "gloss": "Loge"
+  },
+  "lors|adv": {
+   "gloss": "(lors de) während, bei"
+  },
+  "lui-même|pron": {
+   "gloss": "er selbst"
+  },
+  "lycéen|noun": {
+   "gloss": "Gymnasiast"
+  },
+  "lycée|noun": {
+   "gloss": "Gymnasium"
+  },
+  "lyonnais|adj/noun": {
+   "gloss": "aus Lyon"
+  },
+  "légèrement|adv": {
+   "gloss": "leicht"
+  },
+  "magistrat|noun": {
+   "gloss": "Richter, Staatsanwalt"
+  },
+  "maintien|noun": {
+   "gloss": "Erhaltung, Beibehaltung"
+  },
+  "main|noun": {
+   "gloss": "Hand"
+  },
+  "majoritaire|adj": {
+   "gloss": "Mehrheits-"
+  },
+  "mal|adv/noun": {
+   "gloss": "schlecht; Schmerz, Böses"
+  },
+  "manifestant|noun": {
+   "gloss": "Demonstrant"
+  },
+  "marrer|verb": {
+   "gloss": "(se marrer) sich amüsieren"
+  },
+  "mater|verb": {
+   "gloss": "bändigen; begaffen"
+  },
+  "maths|noun": {
+   "gloss": "Mathe"
+  },
+  "maturité|noun": {
+   "gloss": "Reife"
+  },
+  "maîtrise|noun": {
+   "gloss": "Beherrschung, Kontrolle"
+  },
+  "meeting|noun": {
+   "gloss": "Kundgebung"
+  },
+  "mettre|verb": {
+   "gloss": "legen, stellen, anziehen"
+  },
+  "mien|pron": {
+   "gloss": "meiner"
+  },
+  "mieux|adv": {
+   "gloss": "besser"
+  },
+  "migrant|noun": {
+   "gloss": "Migrant"
+  },
+  "minier|adj": {
+   "gloss": "Bergbau-"
+  },
+  "minimal|adj": {
+   "gloss": "minimal"
+  },
+  "mini|adj": {
+   "gloss": "Mini-"
+  },
+  "missile|noun": {
+   "gloss": "Rakete"
+  },
+  "mixte|adj": {
+   "gloss": "gemischt"
+  },
+  "mobilité|noun": {
+   "gloss": "Mobilität"
+  },
+  "modalité|noun": {
+   "gloss": "Modalität, Art"
+  },
+  "moi-même|pron": {
+   "gloss": "ich selbst"
+  },
+  "moins|adv": {
+   "gloss": "weniger"
+  },
+  "monseigneur|noun": {
+   "gloss": "Monsignore, Eure Exzellenz"
+  },
+  "monsieur|noun": {
+   "gloss": "Herr"
+  },
+  "montrer|verb": {
+   "gloss": "zeigen"
+  },
+  "mont|noun": {
+   "gloss": "Berg"
+  },
+  "mon|det": {
+   "gloss": "mein"
+  },
+  "moquer|verb": {
+   "gloss": "(se moquer) sich lustig machen"
+  },
+  "mort|noun": {
+   "gloss": "Tod; Toter"
+  },
+  "motion|noun": {
+   "gloss": "Antrag"
+  },
+  "mourir|verb": {
+   "gloss": "sterben"
+  },
+  "moyen|noun/adj": {
+   "gloss": "Mittel; durchschnittlich"
+  },
+  "méfier|verb": {
+   "gloss": "(se méfier) misstrauen"
+  },
+  "métropolitain|adj": {
+   "gloss": "großstädtisch; Mutterland-"
+  },
+  "même|adv/adj": {
+   "gloss": "selbst, sogar; gleich"
+  },
+  "natal|adj": {
+   "gloss": "Geburts-, Heimat-"
+  },
+  "naval|adj": {
+   "gloss": "See-, Marine-"
+  },
+  "navette|noun": {
+   "gloss": "Shuttle, Pendelverkehr"
+  },
+  "nazi|adj": {
+   "gloss": "Nazi-"
+  },
+  "nettement|adv": {
+   "gloss": "deutlich"
+  },
+  "notamment|adv": {
+   "gloss": "insbesondere"
+  },
+  "notice|noun": {
+   "gloss": "Anleitung, Beipackzettel"
+  },
+  "nôtre|noun/pron": {
+   "gloss": "unserer"
+  },
+  "open|noun": {
+   "gloss": "Open (Turnier)"
+  },
+  "ordure|noun": {
+   "gloss": "Müll; Dreckskerl"
+  },
+  "oriental|adj": {
+   "gloss": "östlich, orientalisch"
+  },
+  "originaire|adj": {
+   "gloss": "stammend aus"
+  },
+  "ouais|interj": {
+   "gloss": "ja, jo"
+  },
+  "ou|conj": {
+   "gloss": "oder"
+  },
+  "pair|noun": {
+   "gloss": "Gleichgestellter; (au pair) Au-pair"
+  },
+  "palmarès|noun": {
+   "gloss": "Siegerliste, Erfolgsbilanz"
+  },
+  "paniquer|verb": {
+   "gloss": "in Panik geraten"
+  },
+  "pan|noun": {
+   "gloss": "Teil, Stück"
+  },
+  "parallèlement|adv": {
+   "gloss": "parallel, gleichzeitig"
+  },
+  "parcours|noun": {
+   "gloss": "Strecke, Werdegang"
+  },
+  "partage|noun": {
+   "gloss": "Teilen, Teilung"
+  },
+  "particularité|noun": {
+   "gloss": "Besonderheit"
+  },
+  "partie|noun": {
+   "gloss": "Teil; Partie"
+  },
+  "partir|verb": {
+   "gloss": "weggehen, abfahren"
+  },
+  "part|noun": {
+   "gloss": "Teil, Anteil; Seite"
+  },
+  "par|prep": {
+   "gloss": "durch, von, pro"
+  },
+  "passage|noun": {
+   "gloss": "Durchgang, Passage"
+  },
+  "passer|verb": {
+   "gloss": "vorbeigehen, verbringen, vergehen"
+  },
+  "payant|adj": {
+   "gloss": "kostenpflichtig"
+  },
+  "pdg|noun": {
+   "gloss": "Generaldirektor, CEO"
+  },
+  "penser|verb": {
+   "gloss": "denken"
+  },
+  "perdre|verb": {
+   "gloss": "verlieren"
+  },
+  "persister|verb": {
+   "gloss": "fortbestehen, beharren"
+  },
+  "perso|noun": {
+   "gloss": "Figur; persönlich"
+  },
+  "peu|adv": {
+   "gloss": "wenig"
+  },
+  "pib|noun": {
+   "gloss": "BIP"
+  },
+  "piger|verb": {
+   "gloss": "kapieren"
+  },
+  "pire|adj/noun": {
+   "gloss": "schlimmer, schlechter"
+  },
+  "piéger|verb": {
+   "gloss": "in die Falle locken"
+  },
+  "placement|noun": {
+   "gloss": "Anlage, Vermittlung"
+  },
+  "plaie|noun": {
+   "gloss": "Wunde, Plage"
+  },
+  "plateforme|noun": {
+   "gloss": "Plattform"
+  },
+  "plupart|noun": {
+   "gloss": "(la plupart) die meisten"
+  },
+  "potentiellement|adv": {
+   "gloss": "potenziell"
+  },
+  "pour|prep": {
+   "gloss": "für, um zu"
+  },
+  "pouvoir|verb": {
+   "gloss": "können, dürfen"
+  },
+  "pratiquement|adv": {
+   "gloss": "praktisch, fast"
+  },
+  "premier|adj": {
+   "gloss": "erste"
+  },
+  "prendre|verb": {
+   "gloss": "nehmen"
+  },
+  "privilégier|verb": {
+   "gloss": "bevorzugen"
+  },
+  "privilégié|adj": {
+   "gloss": "privilegiert"
+  },
+  "problème|noun": {
+   "gloss": "Problem"
+  },
+  "prof|noun": {
+   "gloss": "Lehrer"
+  },
+  "progression|noun": {
+   "gloss": "Fortschritt, Anstieg"
+  },
+  "promoteur|noun": {
+   "gloss": "Bauträger, Förderer"
+  },
+  "promo|noun": {
+   "gloss": "Jahrgang; Sonderangebot"
+  },
+  "près|adv": {
+   "gloss": "nah, in der Nähe"
+  },
+  "préféré|adj": {
+   "gloss": "Lieblings-"
+  },
+  "prélèvement|noun": {
+   "gloss": "Entnahme, Abbuchung"
+  },
+  "président|noun": {
+   "gloss": "Präsident"
+  },
+  "présumer|verb": {
+   "gloss": "vermuten"
+  },
+  "prôner|verb": {
+   "gloss": "befürworten, propagieren"
+  },
+  "publicitaire|adj": {
+   "gloss": "Werbe-"
+  },
+  "publiquement|adv": {
+   "gloss": "öffentlich"
+  },
+  "père|noun": {
+   "gloss": "Vater"
+  },
+  "pétrolier|adj": {
+   "gloss": "Öl-"
+  },
+  "quant|adv": {
+   "gloss": "(quant à) was … betrifft"
+  },
+  "quasi|adv": {
+   "gloss": "fast, quasi"
+  },
+  "quelqu'un|pron": {
+   "gloss": "jemand"
+  },
+  "quelques-uns|pron": {
+   "gloss": "einige"
+  },
+  "quelque|det": {
+   "gloss": "einige, irgendein"
+  },
+  "quel|adj/det": {
+   "gloss": "welcher, was für ein"
+  },
+  "quiconque|pron": {
+   "gloss": "wer auch immer, jeder"
+  },
+  "quinzaine|noun": {
+   "gloss": "etwa fünfzehn; zwei Wochen"
+  },
+  "québécois|adj": {
+   "gloss": "aus Quebec"
+  },
+  "raid|noun": {
+   "gloss": "Angriff, Razzia"
+  },
+  "rallier|verb": {
+   "gloss": "sich anschließen, gewinnen"
+  },
+  "rapprochement|noun": {
+   "gloss": "Annäherung"
+  },
+  "rattacher|verb": {
+   "gloss": "anbinden, zuordnen"
+  },
+  "recenser|verb": {
+   "gloss": "erfassen, zählen"
+  },
+  "recommencer|verb": {
+   "gloss": "neu anfangen"
+  },
+  "reconstruire|verb": {
+   "gloss": "wieder aufbauen"
+  },
+  "recrutement|noun": {
+   "gloss": "Rekrutierung, Einstellung"
+  },
+  "reculer|verb": {
+   "gloss": "zurückweichen"
+  },
+  "redevenir|verb": {
+   "gloss": "wieder werden"
+  },
+  "rejet|noun": {
+   "gloss": "Ablehnung"
+  },
+  "relancer|verb": {
+   "gloss": "ankurbeln, wieder aufnehmen"
+  },
+  "relayer|verb": {
+   "gloss": "ablösen; weitergeben"
+  },
+  "rendre|verb": {
+   "gloss": "zurückgeben; machen"
+  },
+  "reparler|verb": {
+   "gloss": "wieder sprechen"
+  },
+  "repartir|verb": {
+   "gloss": "wieder losgehen, wieder anfangen"
+  },
+  "repenser|verb": {
+   "gloss": "überdenken"
+  },
+  "report|noun": {
+   "gloss": "Verschiebung"
+  },
+  "respectivement|adv": {
+   "gloss": "beziehungsweise"
+  },
+  "rester|verb": {
+   "gloss": "bleiben"
+  },
+  "resto|noun": {
+   "gloss": "Restaurant"
+  },
+  "retracer|verb": {
+   "gloss": "nachzeichnen, schildern"
+  },
+  "revendication|noun": {
+   "gloss": "Forderung"
+  },
+  "revivre|verb": {
+   "gloss": "wieder erleben, aufleben"
+  },
+  "rigoler|verb": {
+   "gloss": "lachen, Spaß machen"
+  },
+  "rigueur|noun": {
+   "gloss": "Strenge, Genauigkeit"
+  },
+  "routier|adj": {
+   "gloss": "Straßen-"
+  },
+  "règlement|noun": {
+   "gloss": "Regelung, Vorschrift; Bezahlung"
+  },
+  "récurrent|adj": {
+   "gloss": "wiederkehrend"
+  },
+  "réfugier|verb": {
+   "gloss": "(se réfugier) sich flüchten"
+  },
+  "régulièrement|adv": {
+   "gloss": "regelmäßig"
+  },
+  "réputé|adj": {
+   "gloss": "berühmt, bekannt"
+  },
+  "résident|noun": {
+   "gloss": "Bewohner"
+  },
+  "réussite|noun": {
+   "gloss": "Erfolg"
+  },
+  "sabre|noun": {
+   "gloss": "Säbel"
+  },
+  "saint|noun": {
+   "gloss": "Heiliger"
+  },
+  "salaud|noun": {
+   "gloss": "Mistkerl"
+  },
+  "sanguin|adj": {
+   "gloss": "Blut-"
+  },
+  "saoudite|adj": {
+   "gloss": "saudisch"
+  },
+  "senior|noun": {
+   "gloss": "Senior"
+  },
+  "sentir|verb": {
+   "gloss": "fühlen, riechen"
+  },
+  "serre|noun": {
+   "gloss": "Gewächshaus"
+  },
+  "serré|adj": {
+   "gloss": "eng, knapp"
+  },
+  "session|noun": {
+   "gloss": "Sitzung"
+  },
+  "seulement|adv": {
+   "gloss": "nur, erst"
+  },
+  "shérif|noun": {
+   "gloss": "Sheriff"
+  },
+  "sinon|adv": {
+   "gloss": "sonst, ansonsten"
+  },
+  "site|noun": {
+   "gloss": "Website, Stätte"
+  },
+  "sortant|adj": {
+   "gloss": "scheidend, bisherig"
+  },
+  "sortir|verb": {
+   "gloss": "hinausgehen, ausgehen"
+  },
+  "soucier|verb": {
+   "gloss": "(se soucier) sich sorgen"
+  },
+  "souffrance|noun": {
+   "gloss": "Leiden"
+  },
+  "spécialiser|verb": {
+   "gloss": "(se spécialiser) sich spezialisieren"
+  },
+  "stationnement|noun": {
+   "gloss": "Parken"
+  },
+  "stop|noun": {
+   "gloss": "Stopp; Stoppschild"
+  },
+  "stupéfiant|noun/adj": {
+   "gloss": "Rauschgift; verblüffend"
+  },
+  "succéder|verb": {
+   "gloss": "nachfolgen"
+  },
+  "suffrage|noun": {
+   "gloss": "Stimme, Wahl"
+  },
+  "suite|noun": {
+   "gloss": "Folge, Fortsetzung"
+  },
+  "suivi|noun": {
+   "gloss": "Betreuung, Nachverfolgung"
+  },
+  "superbe|adj": {
+   "gloss": "herrlich"
+  },
+  "suprême|adj": {
+   "gloss": "oberste, höchste"
+  },
+  "surnommer|verb": {
+   "gloss": "einen Spitznamen geben"
+  },
+  "sur|prep": {
+   "gloss": "auf, über"
+  },
+  "susceptible|adj": {
+   "gloss": "wahrscheinlich; empfindlich"
+  },
+  "susciter|verb": {
+   "gloss": "hervorrufen"
+  },
+  "syndical|adj": {
+   "gloss": "Gewerkschafts-"
+  },
+  "sécuriser|verb": {
+   "gloss": "sichern"
+  },
+  "sélectionneur|noun": {
+   "gloss": "Nationaltrainer"
+  },
+  "sérieusement|adv": {
+   "gloss": "ernsthaft"
+  },
+  "sûreté|noun": {
+   "gloss": "Sicherheit"
+  },
+  "tant|adv": {
+   "gloss": "so viel, so sehr"
+  },
+  "taré|adj": {
+   "gloss": "bekloppt"
+  },
+  "temps|noun": {
+   "gloss": "Zeit, Wetter"
+  },
+  "tentative|noun": {
+   "gloss": "Versuch"
+  },
+  "terrestre|adj": {
+   "gloss": "Erd-, irdisch"
+  },
+  "tien|pron": {
+   "gloss": "deiner"
+  },
+  "toi-même|pron": {
+   "gloss": "du selbst"
+  },
+  "top|noun": {
+   "gloss": "Top; Signalton"
+  },
+  "toujours|adv": {
+   "gloss": "immer, noch immer"
+  },
+  "tour|noun": {
+   "gloss": "Runde, Tour; Turm"
+  },
+  "tout|det/pron": {
+   "gloss": "alle, ganz, alles"
+  },
+  "traquer|verb": {
+   "gloss": "jagen, verfolgen"
+  },
+  "travers|noun": {
+   "gloss": "(à travers) durch"
+  },
+  "tremblement|noun": {
+   "gloss": "Zittern; (tremblement de terre) Erdbeben"
+  },
+  "trentaine|noun": {
+   "gloss": "etwa dreißig"
+  },
+  "trio|noun": {
+   "gloss": "Trio"
+  },
+  "triple|noun": {
+   "gloss": "dreifach"
+  },
+  "très|adv": {
+   "gloss": "sehr"
+  },
+  "tweet|noun": {
+   "gloss": "Tweet"
+  },
+  "téléviser|verb": {
+   "gloss": "im Fernsehen übertragen"
+  },
+  "ténèbres|noun": {
+   "gloss": "Finsternis"
+  },
+  "uniquement|adv": {
+   "gloss": "nur, ausschließlich"
+  },
+  "unique|adj": {
+   "gloss": "einzig, einzigartig"
+  },
+  "unir|verb": {
+   "gloss": "vereinen"
+  },
+  "universitaire|adj": {
+   "gloss": "Universitäts-"
+  },
+  "uni|adj/noun": {
+   "gloss": "vereint; einfarbig"
+  },
+  "un|art": {
+   "gloss": "ein, eine"
+  },
+  "valoriser|verb": {
+   "gloss": "aufwerten"
+  },
+  "vaste|adj": {
+   "gloss": "weit, riesig"
+  },
+  "venir|verb": {
+   "gloss": "kommen"
+  },
+  "vers|prep": {
+   "gloss": "gegen, in Richtung"
+  },
+  "vice-président|noun": {
+   "gloss": "Vizepräsident"
+  },
+  "vigueur|noun": {
+   "gloss": "Kraft; (en vigueur) in Kraft"
+  },
+  "vilain|noun/adj": {
+   "gloss": "hässlich, böse"
+  },
+  "vingtaine|noun": {
+   "gloss": "etwa zwanzig"
+  },
+  "virer|verb": {
+   "gloss": "abbiegen; rauswerfen; überweisen"
+  },
+  "visa|noun": {
+   "gloss": "Visum"
+  },
+  "vivement|adv": {
+   "gloss": "lebhaft, sehr"
+  },
+  "vocal|adj": {
+   "gloss": "Stimm-"
+  },
+  "voilà|prep": {
+   "gloss": "da ist, das ist; vor (zeitlich)"
+  },
+  "votre|det": {
+   "gloss": "Ihr, euer"
+  },
+  "vouer|verb": {
+   "gloss": "widmen"
+  },
+  "vôtre|noun": {
+   "gloss": "Ihrer, eurer"
+  },
+  "y|pron": {
+   "gloss": "dort, dahin; daran"
+  },
+  "zombi|adj": {
+   "gloss": "Zombie"
+  },
+  "éducatif|adj": {
+   "gloss": "pädagogisch, Bildungs-"
+  },
+  "électoral|adj": {
+   "gloss": "Wahl-"
+  },
+  "élevage|noun": {
+   "gloss": "Viehzucht, Zucht"
+  },
+  "élevé|adj": {
+   "gloss": "hoch"
+  },
+  "élu|noun": {
+   "gloss": "Gewählter, Abgeordneter"
+  },
+  "élémentaire|adj": {
+   "gloss": "grundlegend; (école élémentaire) Grundschule"
+  },
+  "énergétique|adj": {
+   "gloss": "Energie-"
+  },
+  "énormément|adv": {
+   "gloss": "enorm, sehr viel"
+  },
+  "épreuve|noun": {
+   "gloss": "Prüfung, Wettkampf"
+  },
+  "état-major|noun": {
+   "gloss": "Generalstab"
+  },
+  "éveiller|verb": {
+   "gloss": "wecken"
+  },
+  "évoquer|verb": {
+   "gloss": "erwähnen, ansprechen"
+  },
+  "évènement|noun": {
+   "gloss": "Ereignis"
+  },
+  "être|verb": {
+   "gloss": "sein"
+  }
  }
 }

@@ -57,9 +57,9 @@ extension WordEntry {
 
     var genderName: String? {
         switch gender {
-        case "m": "masculine"
-        case "f": "feminine"
-        case "mf": "masculine or feminine"
+        case "m": String(localized: "masculine")
+        case "f": String(localized: "feminine")
+        case "mf": String(localized: "masculine or feminine")
         default: nil
         }
     }
@@ -72,17 +72,17 @@ extension WordEntry {
 enum PartOfSpeech {
     static func name(_ code: String) -> String {
         switch code {
-        case "noun": "Noun"
-        case "verb": "Verb"
-        case "adj": "Adjective"
-        case "adv": "Adverb"
-        case "pron": "Pronoun"
-        case "det": "Determiner"
-        case "art": "Article"
-        case "prep": "Preposition"
-        case "conj": "Conjunction"
-        case "num": "Number"
-        case "interj": "Interjection"
+        case "noun": String(localized: "Noun")
+        case "verb": String(localized: "Verb")
+        case "adj": String(localized: "Adjective")
+        case "adv": String(localized: "Adverb")
+        case "pron": String(localized: "Pronoun")
+        case "det": String(localized: "Determiner")
+        case "art": String(localized: "Article")
+        case "prep": String(localized: "Preposition")
+        case "conj": String(localized: "Conjunction")
+        case "num": String(localized: "Number")
+        case "interj": String(localized: "Interjection")
         default: code.capitalized
         }
     }
@@ -115,10 +115,10 @@ enum WordStatus {
 
     var title: String {
         switch self {
-        case .new: "New"
-        case .learning: "Learning"
-        case .known: "Known"
-        case .mastered: "Mastered"
+        case .new: String(localized: "New")
+        case .learning: String(localized: "Learning")
+        case .known: String(localized: "Known")
+        case .mastered: String(localized: "Mastered")
         }
     }
 
@@ -237,10 +237,10 @@ struct WordDetailSheet: View {
     }
 
     private func statusLine(_ card: WordCard?) -> String {
-        guard let card else { return "Not in your reviews yet. It comes up in rank order, or add it now." }
-        if card.skipped { return "Marked as known. It comes back in a few months to check." }
-        let due = card.due <= .now ? "due now" : "next review \(card.due.formatted(.relative(presentation: .named)))"
-        return "Seen \(card.reps) \(card.reps == 1 ? "time" : "times"), \(due)"
+        guard let card else { return String(localized: "Not in your reviews yet. It comes up in rank order, or add it now.") }
+        if card.skipped { return String(localized: "Marked as known. It comes back in a few months to check.") }
+        let due = card.due <= .now ? String(localized: "due now") : String(localized: "next review \(card.due.formatted(.relative(presentation: .named)))")
+        return String(localized: "Seen \(card.reps) times") + ", " + due
     }
 
     /// Starts the word as a learning card that's due now, so it leads the next session.

@@ -1,18 +1,33 @@
 {
-  "format": "fremd.grammar/1",
+  "format": "fremd.grammar/2",
   "id": "fr.present-regular",
   "language": "fr",
-  "title": "Present tense of -er verbs",
-  "summary": "The biggest verb family, and its mostly silent endings.",
+  "title": {
+    "en": "Present tense of -er verbs",
+    "de": "Präsens der Verben auf -er"
+  },
+  "summary": {
+    "en": "The biggest verb family, and its mostly silent endings.",
+    "de": "Die größte Verbfamilie und ihre meist stummen Endungen."
+  },
   "level": "A1",
-  "unit": "First steps",
+  "unit": {
+    "en": "First steps",
+    "de": "Erste Schritte"
+  },
   "order": 2,
   "minutes": 6,
   "steps": [
     {
       "type": "explain",
-      "title": "The biggest verb family",
-      "body": "Most French verbs end in **-er**, and almost all of them follow one pattern: drop *-er* and add the ending.",
+      "title": {
+        "en": "The biggest verb family",
+        "de": "Die größte Verbfamilie"
+      },
+      "body": {
+        "en": "Most French verbs end in **-er**, and almost all of them follow one pattern: drop *-er* and add the ending.",
+        "de": "Die meisten französischen Verben enden auf **-er**, und fast alle folgen einem Muster: *-er* weg, Endung dran."
+      },
       "table": {
         "columns": [
           "",
@@ -52,54 +67,87 @@
           ]
         ]
       },
-      "tip": "*-e, -es* and *-ent* are silent: *parle, parles, parlent* all sound the same."
+      "tip": {
+        "en": "*-e, -es* and *-ent* are silent: *parle, parles, parlent* all sound the same.",
+        "de": "*-e, -es* und *-ent* sind stumm: *parle, parles, parlent* klingen alle gleich."
+      }
     },
     {
       "type": "cloze",
       "text": "Je [parle] un peu français.",
       "hint": "parler",
-      "translation": "I speak a little French."
+      "translation": {
+        "en": "I speak a little French.",
+        "de": "Ich spreche ein bisschen Französisch."
+      }
     },
     {
       "type": "cloze",
       "text": "Nous [habitons] à Lyon.",
       "hint": "habiter",
-      "translation": "We live in Lyon."
+      "translation": {
+        "en": "We live in Lyon.",
+        "de": "Wir wohnen in Lyon."
+      }
     },
     {
       "type": "choice",
       "prompt": "Vous ___ le café ?",
-      "translation": "Do you like coffee?",
+      "translation": {
+        "en": "Do you like coffee?",
+        "de": "Mögen Sie Kaffee?"
+      },
       "options": [
         "aimez",
         "aimes",
         "aiment"
       ],
       "answer": 0,
-      "explanation": "With *vous*, the ending is **-ez**."
+      "explanation": {
+        "en": "With *vous*, the ending is **-ez**.",
+        "de": "Mit *vous* lautet die Endung **-ez**."
+      }
     },
     {
       "type": "explain",
-      "title": "Je becomes j’",
-      "body": "Before a vowel or a silent *h*, **je** becomes **j’**. In speech, **on** often replaces *nous*.",
+      "title": {
+        "en": "Je becomes j’",
+        "de": "Je wird zu j’"
+      },
+      "body": {
+        "en": "Before a vowel or a silent *h*, **je** becomes **j’**. In speech, **on** often replaces *nous*.",
+        "de": "Vor einem Vokal oder stummen *h* wird **je** zu **j’**. In der gesprochenen Sprache ersetzt **on** oft *nous*."
+      },
       "examples": [
         {
           "text": "J’aime la musique.",
-          "translation": "I like music."
+          "translation": {
+            "en": "I like music.",
+            "de": "Ich mag Musik."
+          }
         },
         {
           "text": "J’habite à Paris.",
-          "translation": "I live in Paris."
+          "translation": {
+            "en": "I live in Paris.",
+            "de": "Ich wohne in Paris."
+          }
         },
         {
           "text": "On mange à midi.",
-          "translation": "We eat at noon."
+          "translation": {
+            "en": "We eat at noon.",
+            "de": "Wir essen mittags."
+          }
         }
       ]
     },
     {
       "type": "match",
-      "prompt": "Match each subject with its form of regarder.",
+      "prompt": {
+        "en": "Match each subject with its form of regarder.",
+        "de": "Ordne jedem Subjekt seine Form von regarder zu."
+      },
       "pairs": [
         [
           "je",
@@ -122,18 +170,27 @@
     {
       "type": "choice",
       "prompt": "Ils ___ dans un restaurant.",
-      "translation": "They work in a restaurant.",
+      "translation": {
+        "en": "They work in a restaurant.",
+        "de": "Sie arbeiten in einem Restaurant."
+      },
       "options": [
         "travaillent",
         "travaillons",
         "travailles"
       ],
       "answer": 0,
-      "explanation": "With *ils*, the ending is **-ent** (silent)."
+      "explanation": {
+        "en": "With *ils*, the ending is **-ent** (silent).",
+        "de": "Mit *ils* lautet die Endung **-ent** (stumm)."
+      }
     },
     {
       "type": "order",
-      "prompt": "We are looking for the station.",
+      "prompt": {
+        "en": "We are looking for the station.",
+        "de": "Wir suchen den Bahnhof."
+      },
       "answer": "Nous cherchons la gare.",
       "distractors": [
         "cherchez"
@@ -143,7 +200,10 @@
       "type": "cloze",
       "text": "Tu [écoutes] la radio ?",
       "hint": "écouter",
-      "translation": "Are you listening to the radio?"
+      "translation": {
+        "en": "Are you listening to the radio?",
+        "de": "Hörst du Radio?"
+      }
     }
   ]
 }

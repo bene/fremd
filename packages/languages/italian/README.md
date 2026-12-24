@@ -40,6 +40,11 @@ every word in the list. Entries are keyed by `word|pos`, as in the CSV:
 Every word has a gloss, 2,711 of the Italian nouns have a gender, and 596 words have an
 example. The pipeline README explains how the file is made and corrected.
 
+[`top-5000-glosses-de.json`](top-5000-glosses-de.json) does the same in German, from German
+Wiktionary: `gloss`, `senses` and `example` as above (*casa*: `"Haus, Zuhause"`), and `via`, which
+says where the gloss came from. Every word has a German gloss. 588 of them were written or
+corrected by hand, and 203 words have an example with a German translation.
+
 ## What counts as one word
 
 - **Only verbs are split off from other parts of speech.** *potere* "can" (#21) and *il potere*

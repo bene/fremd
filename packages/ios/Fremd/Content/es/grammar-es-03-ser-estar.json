@@ -1,18 +1,33 @@
 {
-  "format": "fremd.grammar/1",
+  "format": "fremd.grammar/2",
   "id": "es.ser-estar",
   "language": "es",
-  "title": "Ser and estar",
-  "summary": "Two verbs for “to be”: what something is, and how or where it is.",
+  "title": {
+    "en": "Ser and estar",
+    "de": "Ser und estar"
+  },
+  "summary": {
+    "en": "Two verbs for “to be”: what something is, and how or where it is.",
+    "de": "Zwei Verben für „sein“: was etwas ist, und wie oder wo es ist."
+  },
   "level": "A1",
-  "unit": "First steps",
+  "unit": {
+    "en": "First steps",
+    "de": "Erste Schritte"
+  },
   "order": 3,
   "minutes": 6,
   "steps": [
     {
       "type": "explain",
-      "title": "Two verbs for “to be”",
-      "body": "Spanish splits *to be* in two. **Ser** describes what something *is*: identity, origin, profession, time. **Estar** describes how or where something *is*: location, feelings, temporary states.",
+      "title": {
+        "en": "Two verbs for “to be”",
+        "de": "Zwei Verben für „sein“"
+      },
+      "body": {
+        "en": "Spanish splits *to be* in two. **Ser** describes what something *is*: identity, origin, profession, time. **Estar** describes how or where something *is*: location, feelings, temporary states.",
+        "de": "Das Spanische teilt *sein* in zwei Verben. **Ser** beschreibt, was etwas *ist*: Identität, Herkunft, Beruf, Uhrzeit. **Estar** beschreibt, wie oder wo etwas *ist*: Ort, Gefühle, vorübergehende Zustände."
+      },
       "table": {
         "columns": [
           "",
@@ -55,116 +70,194 @@
     },
     {
       "type": "explain",
-      "title": "Which one?",
+      "title": {
+        "en": "Which one?",
+        "de": "Welches nehme ich?"
+      },
       "examples": [
         {
           "text": "Soy profesora.",
-          "translation": "I'm a teacher. (profession: ser)"
+          "translation": {
+            "en": "I'm a teacher. (profession: ser)",
+            "de": "Ich bin Lehrer. (Beruf: ser)"
+          }
         },
         {
           "text": "Somos de México.",
-          "translation": "We're from Mexico. (origin: ser)"
+          "translation": {
+            "en": "We're from Mexico. (origin: ser)",
+            "de": "Wir kommen aus Mexiko. (Herkunft: ser)"
+          }
         },
         {
           "text": "Estoy cansado.",
-          "translation": "I'm tired. (state: estar)"
+          "translation": {
+            "en": "I'm tired. (state: estar)",
+            "de": "Ich bin müde. (Zustand: estar)"
+          }
         },
         {
           "text": "El banco está en la plaza.",
-          "translation": "The bank is on the square. (location: estar)"
+          "translation": {
+            "en": "The bank is on the square. (location: estar)",
+            "de": "Die Bank ist am Platz. (Ort: estar)"
+          }
         }
       ],
-      "tip": "Location takes **estar**, except for events: *La fiesta es en mi casa* means the party takes place at my house."
+      "tip": {
+        "en": "Location takes **estar**, except for events: *La fiesta es en mi casa* means the party takes place at my house.",
+        "de": "Für den Ort steht **estar**, außer bei Ereignissen: *La fiesta es en mi casa* heißt, die Party findet bei mir zu Hause statt."
+      }
     },
     {
       "type": "choice",
       "prompt": "Mi hermana ___ médica.",
-      "translation": "My sister is a doctor.",
+      "translation": {
+        "en": "My sister is a doctor.",
+        "de": "Meine Schwester ist Ärztin."
+      },
       "options": [
         "es",
         "está"
       ],
       "answer": 0,
-      "explanation": "Professions take **ser**."
+      "explanation": {
+        "en": "Professions take **ser**.",
+        "de": "Berufe stehen mit **ser**."
+      }
     },
     {
       "type": "choice",
       "prompt": "¿Dónde ___ las llaves?",
-      "translation": "Where are the keys?",
+      "translation": {
+        "en": "Where are the keys?",
+        "de": "Wo sind die Schlüssel?"
+      },
       "options": [
         "son",
         "están"
       ],
       "answer": 1,
-      "explanation": "Location takes **estar**."
+      "explanation": {
+        "en": "Location takes **estar**.",
+        "de": "Für den Ort steht **estar**."
+      }
     },
     {
       "type": "choice",
       "prompt": "Hoy ___ muy contenta.",
-      "translation": "Today I'm very happy.",
+      "translation": {
+        "en": "Today I'm very happy.",
+        "de": "Heute bin ich sehr froh."
+      },
       "options": [
         "soy",
         "estoy"
       ],
       "answer": 1,
-      "explanation": "A feeling right now takes **estar**."
+      "explanation": {
+        "en": "A feeling right now takes **estar**.",
+        "de": "Ein Gefühl im Moment steht mit **estar**."
+      }
     },
     {
       "type": "cloze",
       "text": "Nosotros [somos] de Argentina.",
       "hint": "ser",
-      "translation": "We're from Argentina.",
-      "explanation": "Origin takes **ser**: *somos de…*"
+      "translation": {
+        "en": "We're from Argentina.",
+        "de": "Wir kommen aus Argentinien."
+      },
+      "explanation": {
+        "en": "Origin takes **ser**: *somos de…*",
+        "de": "Herkunft steht mit **ser**: *somos de…*"
+      }
     },
     {
       "type": "cloze",
       "text": "La sopa [está] fría.",
       "hint": "estar",
-      "translation": "The soup is cold.",
-      "explanation": "A temporary state takes **estar**."
+      "translation": {
+        "en": "The soup is cold.",
+        "de": "Die Suppe ist kalt."
+      },
+      "explanation": {
+        "en": "A temporary state takes **estar**.",
+        "de": "Ein vorübergehender Zustand steht mit **estar**."
+      }
     },
     {
       "type": "explain",
-      "title": "Same adjective, new meaning",
-      "body": "Some adjectives change their meaning with the verb.",
+      "title": {
+        "en": "Same adjective, new meaning",
+        "de": "Gleiches Adjektiv, neue Bedeutung"
+      },
+      "body": {
+        "en": "Some adjectives change their meaning with the verb.",
+        "de": "Manche Adjektive ändern ihre Bedeutung je nach Verb."
+      },
       "examples": [
         {
           "text": "Juan es aburrido.",
-          "translation": "Juan is boring."
+          "translation": {
+            "en": "Juan is boring.",
+            "de": "Juan ist langweilig."
+          }
         },
         {
           "text": "Juan está aburrido.",
-          "translation": "Juan is bored."
+          "translation": {
+            "en": "Juan is bored.",
+            "de": "Juan ist gelangweilt."
+          }
         },
         {
           "text": "La manzana es verde.",
-          "translation": "It's a green apple."
+          "translation": {
+            "en": "It's a green apple.",
+            "de": "Es ist ein grüner Apfel."
+          }
         },
         {
           "text": "La manzana está verde.",
-          "translation": "The apple isn't ripe yet."
+          "translation": {
+            "en": "The apple isn't ripe yet.",
+            "de": "Der Apfel ist noch nicht reif."
+          }
         }
       ]
     },
     {
       "type": "choice",
       "prompt": "Él ___ aburrido porque la película es lenta.",
-      "translation": "He's bored because the film is slow.",
+      "translation": {
+        "en": "He's bored because the film is slow.",
+        "de": "Er langweilt sich, weil der Film langsam ist."
+      },
       "options": [
         "es",
         "está"
       ],
       "answer": 1,
-      "explanation": "Being bored is a state: **está aburrido**. *Es aburrido* would mean he's a boring person."
+      "explanation": {
+        "en": "Being bored is a state: **está aburrido**. *Es aburrido* would mean he's a boring person.",
+        "de": "Gelangweilt sein ist ein Zustand: **está aburrido**. *Es aburrido* hieße, dass er ein langweiliger Mensch ist."
+      }
     },
     {
       "type": "order",
-      "prompt": "The museum is closed today.",
+      "prompt": {
+        "en": "The museum is closed today.",
+        "de": "Das Museum ist heute geschlossen."
+      },
       "answer": "El museo está cerrado hoy.",
       "distractors": [
         "es"
       ],
-      "explanation": "*Cerrado* is a state that changes, so it takes **estar**."
+      "explanation": {
+        "en": "*Cerrado* is a state that changes, so it takes **estar**.",
+        "de": "*Cerrado* ist ein Zustand, der sich ändert, daher steht **estar**."
+      }
     }
   ]
 }

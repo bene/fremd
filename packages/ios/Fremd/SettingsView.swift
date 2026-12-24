@@ -8,6 +8,7 @@ import SwiftUI
 struct SettingsView: View {
     @Environment(\.dismiss) private var dismiss
     @AppStorage(SettingsKey.language) private var language: Language = .es
+    @AppStorage(SettingsKey.nativeLanguage) private var native: NativeLanguage = .systemDefault
     @AppStorage(Part.words.goalKey) private var goalWords = Part.words.defaultGoal
     @AppStorage(Part.grammar.goalKey) private var goalGrammar = Part.grammar.defaultGoal
     @AppStorage(Part.usage.goalKey) private var goalUsage = Part.usage.defaultGoal
@@ -21,16 +22,22 @@ struct SettingsView: View {
         NavigationStack {
             Form {
                 Section {
-                    Picker("Learning", selection: $language) {
+                    Picker("I'm learning", selection: $language) {
                         ForEach(Language.allCases) { language in
                             Text("\(language.name) · \(language.nativeName)").tag(language)
+                        }
+                    }
+                    .listRowBackground(Theme.surface)
+                    Picker("I speak", selection: $native) {
+                        ForEach(NativeLanguage.allCases) { native in
+                            Text(native.nativeName).tag(native)
                         }
                     }
                     .listRowBackground(Theme.surface)
                 } header: {
                     Text("Language")
                 } footer: {
-                    Text("Each language keeps its own words, lessons and results. Your streak and daily minutes count across all of them.")
+                    Text("Each language keeps its own words, lessons and results. Your streak and daily minutes count across all of them. Translations and explanations are shown in the language you speak.")
                 }
 
                 Section {
@@ -68,7 +75,7 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    Text(library.credit.isEmpty ? "Word frequency list based on wordfreq by Robyn Speer, OpenSubtitles and Wiktionary. Licensed under CC BY-SA 4.0." : library.credit)
+                    Text("Word frequency list based on wordfreq by Robyn Speer, OpenSubtitles and Wiktionary. Translations from the English and German Wiktionary via kaikki.org. Licensed under CC BY-SA 4.0.")
                         .font(.footnote)
                         .foregroundStyle(Theme.inkSoft)
                         .listRowBackground(Theme.surface)
@@ -122,6 +129,7 @@ struct OnboardingView: View {
     let onDone: () -> Void
 
     @AppStorage(SettingsKey.language) private var language: Language = .es
+    @AppStorage(SettingsKey.nativeLanguage) private var native: NativeLanguage = .systemDefault
     @AppStorage(Part.words.goalKey) private var goalWords = Part.words.defaultGoal
     @AppStorage(Part.grammar.goalKey) private var goalGrammar = Part.grammar.defaultGoal
     @AppStorage(Part.usage.goalKey) private var goalUsage = Part.usage.defaultGoal
@@ -223,6 +231,13 @@ struct OnboardingView: View {
                     .accessibilityAddTraits(language == option ? .isSelected : [])
                 }
             }
+
+            VStack(alignment: .leading, spacing: 12) {
+                Text("Translations in")
+                    .font(.headline)
+                    .foregroundStyle(Theme.ink)
+                PillPicker(selection: $native, options: NativeLanguage.allCases) { $0.nativeName }
+            }
         }
     }
 
@@ -240,9 +255,9 @@ struct OnboardingView: View {
             }
 
             VStack(spacing: 12) {
-                GoalStepper(part: .words, description: "Flash cards of the \(Fmt.number(5_000)) most common words, spaced so they stick.", minutes: $goalWords)
-                GoalStepper(part: .grammar, description: "Short lessons that explain one idea, then practice it.", minutes: $goalGrammar)
-                GoalStepper(part: .usage, description: "News, book excerpts, radio and podcasts, with a quiz after.", minutes: $goalUsage)
+                GoalStepper(part: .words, description: String(localized: "Flash cards of the \(Fmt.number(5_000)) most common words, spaced so they stick."), minutes: $goalWords)
+                GoalStepper(part: .grammar, description: String(localized: "Short lessons that explain one idea, then practice it."), minutes: $goalGrammar)
+                GoalStepper(part: .usage, description: String(localized: "News, book excerpts, radio and podcasts, with a quiz after."), minutes: $goalUsage)
             }
 
             HStack {

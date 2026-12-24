@@ -689,5 +689,2086 @@
   "ganar|verb": {
    "gloss": "to win, to earn"
   }
+ },
+ "glosses_de": {
+  "acabar|verb": {
+   "gloss": "beenden, fertig werden"
+  },
+  "acerca|adv": {
+   "gloss": "(acerca de) über, bezüglich"
+  },
+  "acorde|adj": {
+   "gloss": "entsprechend"
+  },
+  "acuerdo|noun": {
+   "gloss": "Einigung; (de acuerdo) einverstanden"
+  },
+  "adjunto|adj": {
+   "gloss": "beigefügt; stellvertretend"
+  },
+  "adonde|adv": {
+   "gloss": "wohin"
+  },
+  "adorable|adj": {
+   "gloss": "liebenswert, entzückend"
+  },
+  "afiliar|verb": {
+   "gloss": "(afiliarse) beitreten"
+  },
+  "afirmación|noun": {
+   "gloss": "Behauptung, Aussage"
+  },
+  "afortunadamente|adv": {
+   "gloss": "glücklicherweise"
+  },
+  "afortunado|adj": {
+   "gloss": "glücklich"
+  },
+  "agotado|adj": {
+   "gloss": "erschöpft, ausverkauft"
+  },
+  "agredir|verb": {
+   "gloss": "angreifen"
+  },
+  "agrupación|noun": {
+   "gloss": "Gruppe, Vereinigung"
+  },
+  "agrupar|verb": {
+   "gloss": "gruppieren"
+  },
+  "ahora|adv": {
+   "gloss": "jetzt, nun"
+  },
+  "ajeno|adj": {
+   "gloss": "fremd"
+  },
+  "albergar|verb": {
+   "gloss": "beherbergen"
+  },
+  "alcaldía|noun": {
+   "gloss": "Rathaus, Bürgermeisteramt"
+  },
+  "alejado|adj": {
+   "gloss": "entfernt, abgelegen"
+  },
+  "alertar|verb": {
+   "gloss": "warnen, alarmieren"
+  },
+  "alerta|noun": {
+   "gloss": "Alarm, Warnung"
+  },
+  "alguno|det": {
+   "gloss": "irgendein, einige"
+  },
+  "alimentario|adj": {
+   "gloss": "Lebensmittel-"
+  },
+  "alrededor|adv": {
+   "gloss": "herum, ringsum"
+  },
+  "alza|noun": {
+   "gloss": "Anstieg"
+  },
+  "ambiental|adj": {
+   "gloss": "Umwelt-"
+  },
+  "amenazado|adj": {
+   "gloss": "bedroht"
+  },
+  "anciano|noun": {
+   "gloss": "alter Mensch, Greis"
+  },
+  "andaluz|adj": {
+   "gloss": "andalusisch"
+  },
+  "anoche|adv": {
+   "gloss": "gestern Abend, letzte Nacht"
+  },
+  "antes|adv": {
+   "gloss": "vorher, früher"
+  },
+  "apartado|noun/adj": {
+   "gloss": "Abschnitt; abgelegen"
+  },
+  "apetecer|verb": {
+   "gloss": "Lust haben auf"
+  },
+  "aportación|noun": {
+   "gloss": "Beitrag"
+  },
+  "aporte|noun": {
+   "gloss": "Beitrag"
+  },
+  "aprecio|noun": {
+   "gloss": "Wertschätzung"
+  },
+  "aprobado|adj": {
+   "gloss": "genehmigt, bestanden"
+  },
+  "apurar|verb": {
+   "gloss": "beeilen; austrinken"
+  },
+  "apuñalar|verb": {
+   "gloss": "erstechen"
+  },
+  "aquello|pron": {
+   "gloss": "jenes, das"
+  },
+  "aquí|adv": {
+   "gloss": "hier"
+  },
+  "armada|noun": {
+   "gloss": "Marine, Flotte"
+  },
+  "armado|adj": {
+   "gloss": "bewaffnet"
+  },
+  "arranque|noun": {
+   "gloss": "Start, Anlauf"
+  },
+  "arrebatar|verb": {
+   "gloss": "entreißen"
+  },
+  "asco|noun": {
+   "gloss": "Ekel"
+  },
+  "asentar|verb": {
+   "gloss": "festigen; (asentarse) sich niederlassen"
+  },
+  "asesor|noun": {
+   "gloss": "Berater"
+  },
+  "asignación|noun": {
+   "gloss": "Zuweisung, Zulage"
+  },
+  "asignado|adj": {
+   "gloss": "zugewiesen"
+  },
+  "asociado|adj": {
+   "gloss": "verbunden, assoziiert"
+  },
+  "asombroso|adj": {
+   "gloss": "erstaunlich"
+  },
+  "aspirar|verb": {
+   "gloss": "einatmen; anstreben"
+  },
+  "asustado|adj": {
+   "gloss": "erschrocken, verängstigt"
+  },
+  "así|adv": {
+   "gloss": "so"
+  },
+  "atado|adj": {
+   "gloss": "gebunden, gefesselt"
+  },
+  "atrapado|adj": {
+   "gloss": "gefangen"
+  },
+  "atrever|verb": {
+   "gloss": "(atreverse) wagen, sich trauen"
+  },
+  "audio|noun": {
+   "gloss": "Audio, Sprachnachricht"
+  },
+  "aunque|conj": {
+   "gloss": "obwohl"
+  },
+  "aun|adv": {
+   "gloss": "sogar, selbst"
+  },
+  "auxilio|noun": {
+   "gloss": "Hilfe"
+  },
+  "avergonzar|verb": {
+   "gloss": "beschämen; (avergonzarse) sich schämen"
+  },
+  "ay|interj": {
+   "gloss": "ach!, au!"
+  },
+  "a|prep": {
+   "gloss": "zu, nach, an"
+  },
+  "aéreo|adj": {
+   "gloss": "Luft-"
+  },
+  "año|noun": {
+   "gloss": "Jahr"
+  },
+  "aún|adv": {
+   "gloss": "noch"
+  },
+  "bajo|prep/adj": {
+   "gloss": "unter; niedrig, klein"
+  },
+  "bancario|adj": {
+   "gloss": "Bank-"
+  },
+  "basado|adj": {
+   "gloss": "basierend, gestützt"
+  },
+  "basar|verb": {
+   "gloss": "stützen, gründen"
+  },
+  "basta|interj": {
+   "gloss": "genug!, Schluss!"
+  },
+  "beneficiar|verb": {
+   "gloss": "nützen, begünstigen"
+  },
+  "bien|adv": {
+   "gloss": "gut"
+  },
+  "bodega|noun": {
+   "gloss": "Weinkeller, Lager"
+  },
+  "bueno|adj/interj": {
+   "gloss": "gut; na gut"
+  },
+  "buscar|verb": {
+   "gloss": "suchen"
+  },
+  "busca|noun": {
+   "gloss": "Suche"
+  },
+  "cabecera|noun": {
+   "gloss": "Kopfende, Spitze"
+  },
+  "cabildo|noun": {
+   "gloss": "Stadtrat, Inselrat"
+  },
+  "cabo|noun": {
+   "gloss": "Ende, Kap; Gefreiter"
+  },
+  "calificación|noun": {
+   "gloss": "Note, Bewertung"
+  },
+  "callado|adj": {
+   "gloss": "still, schweigsam"
+  },
+  "callar|verb": {
+   "gloss": "schweigen, verschweigen"
+  },
+  "callejero|adj": {
+   "gloss": "Straßen-"
+  },
+  "cambio|noun": {
+   "gloss": "Änderung, Wechsel"
+  },
+  "camioneta|noun": {
+   "gloss": "Kleinlaster, Pick-up"
+  },
+  "camiseta|noun": {
+   "gloss": "T-Shirt"
+  },
+  "campeonato|noun": {
+   "gloss": "Meisterschaft"
+  },
+  "candidatura|noun": {
+   "gloss": "Kandidatur"
+  },
+  "cansar|verb": {
+   "gloss": "ermüden"
+  },
+  "capacitación|noun": {
+   "gloss": "Ausbildung, Schulung"
+  },
+  "capacitar|verb": {
+   "gloss": "ausbilden, befähigen"
+  },
+  "capitalista|adj/noun": {
+   "gloss": "kapitalistisch, Kapitalist"
+  },
+  "cardíaco|adj": {
+   "gloss": "Herz-"
+  },
+  "cargado|adj": {
+   "gloss": "beladen, geladen"
+  },
+  "caridad|noun": {
+   "gloss": "Wohltätigkeit, Nächstenliebe"
+  },
+  "casi|adv": {
+   "gloss": "fast"
+  },
+  "caso|noun": {
+   "gloss": "Fall"
+  },
+  "catalogar|verb": {
+   "gloss": "katalogisieren, einstufen"
+  },
+  "catedrático|noun": {
+   "gloss": "Professor"
+  },
+  "caudal|noun": {
+   "gloss": "Durchfluss, Vermögen"
+  },
+  "caído|adj": {
+   "gloss": "gefallen"
+  },
+  "celebración|noun": {
+   "gloss": "Feier"
+  },
+  "celebrado|adj": {
+   "gloss": "gefeiert"
+  },
+  "cenar|verb": {
+   "gloss": "zu Abend essen"
+  },
+  "centenario|noun": {
+   "gloss": "Hundertjahrfeier"
+  },
+  "centenar|noun": {
+   "gloss": "Hundert"
+  },
+  "centrado|adj": {
+   "gloss": "konzentriert, zentriert"
+  },
+  "cercanía|noun": {
+   "gloss": "Nähe"
+  },
+  "cerrado|adj": {
+   "gloss": "geschlossen, zu"
+  },
+  "chico|noun": {
+   "gloss": "Junge, Kerl"
+  },
+  "cierto|adj": {
+   "gloss": "sicher, wahr; gewiss"
+  },
+  "cinematográfico|adj": {
+   "gloss": "Film-"
+  },
+  "citado|adj": {
+   "gloss": "genannt, zitiert"
+  },
+  "claramente|adv": {
+   "gloss": "deutlich, klar"
+  },
+  "clasificado|adj": {
+   "gloss": "klassifiziert, qualifiziert"
+  },
+  "cobertura|noun": {
+   "gloss": "Abdeckung, Berichterstattung, Empfang"
+  },
+  "colaborador|noun": {
+   "gloss": "Mitarbeiter"
+  },
+  "colocado|adj": {
+   "gloss": "platziert; high"
+  },
+  "colorado|adj": {
+   "gloss": "rot"
+  },
+  "combinado|adj": {
+   "gloss": "kombiniert"
+  },
+  "comicios|noun": {
+   "gloss": "Wahlen"
+  },
+  "como|conj": {
+   "gloss": "wie, als, da"
+  },
+  "comprometido|adj": {
+   "gloss": "engagiert, verlobt"
+  },
+  "compuesto|adj": {
+   "gloss": "zusammengesetzt"
+  },
+  "comunicado|noun": {
+   "gloss": "Mitteilung, Kommuniqué"
+  },
+  "comunitario|adj": {
+   "gloss": "Gemeinschafts-"
+  },
+  "concejal|noun": {
+   "gloss": "Stadtrat, Gemeinderat"
+  },
+  "concejo|noun": {
+   "gloss": "Gemeinderat"
+  },
+  "conducción|noun": {
+   "gloss": "Fahren, Leitung"
+  },
+  "conformar|verb": {
+   "gloss": "bilden; (conformarse) sich begnügen"
+  },
+  "conforme|noun": {
+   "gloss": "einverstanden; gemäß"
+  },
+  "confundido|adj": {
+   "gloss": "verwirrt"
+  },
+  "congelado|adj": {
+   "gloss": "gefroren, tiefgekühlt"
+  },
+  "conllevar|verb": {
+   "gloss": "mit sich bringen"
+  },
+  "conmigo|pron": {
+   "gloss": "mit mir"
+  },
+  "conseguir|verb": {
+   "gloss": "erreichen, bekommen, schaffen"
+  },
+  "consejero|noun": {
+   "gloss": "Berater, Rat"
+  },
+  "consigo|pron": {
+   "gloss": "mit sich"
+  },
+  "consistente|adj": {
+   "gloss": "solide, konsistent"
+  },
+  "constar|verb": {
+   "gloss": "feststehen; bestehen aus"
+  },
+  "constatar|verb": {
+   "gloss": "feststellen"
+  },
+  "construido|adj": {
+   "gloss": "gebaut"
+  },
+  "contemporáneo|adj": {
+   "gloss": "zeitgenössisch"
+  },
+  "contigo|pron": {
+   "gloss": "mit dir"
+  },
+  "continuidad|noun": {
+   "gloss": "Kontinuität"
+  },
+  "contra|prep": {
+   "gloss": "gegen"
+  },
+  "contundente|adj": {
+   "gloss": "durchschlagend, eindeutig"
+  },
+  "convencido|adj": {
+   "gloss": "überzeugt"
+  },
+  "convento|noun": {
+   "gloss": "Kloster"
+  },
+  "convertido|adj": {
+   "gloss": "verwandelt"
+  },
+  "convertir|verb": {
+   "gloss": "verwandeln, umwandeln"
+  },
+  "convivencia|noun": {
+   "gloss": "Zusammenleben"
+  },
+  "convivir|verb": {
+   "gloss": "zusammenleben"
+  },
+  "coordinador|noun": {
+   "gloss": "Koordinator"
+  },
+  "corporal|adj": {
+   "gloss": "Körper-"
+  },
+  "corporativo|adj": {
+   "gloss": "Unternehmens-"
+  },
+  "cortado|adj": {
+   "gloss": "geschnitten, unterbrochen"
+  },
+  "costado|noun": {
+   "gloss": "Seite"
+  },
+  "coste|noun": {
+   "gloss": "Kosten"
+  },
+  "costo|noun": {
+   "gloss": "Kosten"
+  },
+  "creado|adj": {
+   "gloss": "geschaffen"
+  },
+  "creciente|adj": {
+   "gloss": "wachsend, zunehmend"
+  },
+  "creencia|noun": {
+   "gloss": "Glaube, Überzeugung"
+  },
+  "creer|verb": {
+   "gloss": "glauben, meinen"
+  },
+  "criar|verb": {
+   "gloss": "aufziehen, züchten"
+  },
+  "cristo|noun": {
+   "gloss": "Christus"
+  },
+  "cruel|adj": {
+   "gloss": "grausam"
+  },
+  "cruzado|adj": {
+   "gloss": "gekreuzt"
+  },
+  "cualidad|noun": {
+   "gloss": "Eigenschaft"
+  },
+  "cual|pron": {
+   "gloss": "welcher, der"
+  },
+  "cubierto|adj": {
+   "gloss": "bedeckt; Besteck"
+  },
+  "cuenta|noun": {
+   "gloss": "Rechnung, Konto"
+  },
+  "culpar|verb": {
+   "gloss": "beschuldigen"
+  },
+  "cumplido|adj/noun": {
+   "gloss": "Kompliment; erfüllt"
+  },
+  "cursar|verb": {
+   "gloss": "studieren, belegen"
+  },
+  "cuán|adv": {
+   "gloss": "wie"
+  },
+  "cátedra|noun": {
+   "gloss": "Lehrstuhl"
+  },
+  "dar|verb": {
+   "gloss": "geben"
+  },
+  "debajo|adv": {
+   "gloss": "darunter, unten"
+  },
+  "deber|verb": {
+   "gloss": "müssen, sollen; schulden"
+  },
+  "debutar|verb": {
+   "gloss": "debütieren"
+  },
+  "decena|noun": {
+   "gloss": "zehn Stück, etwa zehn"
+  },
+  "decepción|noun": {
+   "gloss": "Enttäuschung"
+  },
+  "decir|verb": {
+   "gloss": "sagen"
+  },
+  "declarado|adj": {
+   "gloss": "erklärt"
+  },
+  "decorado|adj": {
+   "gloss": "dekoriert"
+  },
+  "demorar|verb": {
+   "gloss": "verzögern, dauern"
+  },
+  "demás|pron": {
+   "gloss": "die anderen, das Übrige"
+  },
+  "denominado|adj": {
+   "gloss": "genannt"
+  },
+  "dentro|adv": {
+   "gloss": "drinnen, innen"
+  },
+  "denuncia|noun": {
+   "gloss": "Anzeige, Beschwerde"
+  },
+  "deportista|noun": {
+   "gloss": "Sportler"
+  },
+  "deportivo|adj": {
+   "gloss": "sportlich, Sport-"
+  },
+  "derecho|noun": {
+   "gloss": "Recht"
+  },
+  "derrotar|verb": {
+   "gloss": "besiegen"
+  },
+  "derrumbar|verb": {
+   "gloss": "einreißen; (derrumbarse) einstürzen"
+  },
+  "desafiar|verb": {
+   "gloss": "herausfordern"
+  },
+  "desayunar|verb": {
+   "gloss": "frühstücken"
+  },
+  "descarga|noun": {
+   "gloss": "Entladung, Download"
+  },
+  "desconocer|verb": {
+   "gloss": "nicht kennen, nicht wissen"
+  },
+  "descubierto|adj": {
+   "gloss": "entdeckt, unbedeckt"
+  },
+  "desempeñar|verb": {
+   "gloss": "ausüben, spielen"
+  },
+  "desgraciado|adj/noun": {
+   "gloss": "unglücklich, Mistkerl"
+  },
+  "desmayar|verb": {
+   "gloss": "(desmayarse) ohnmächtig werden"
+  },
+  "despejado|adj": {
+   "gloss": "klar, wolkenlos"
+  },
+  "destacado|adj": {
+   "gloss": "herausragend"
+  },
+  "destinado|adj": {
+   "gloss": "bestimmt"
+  },
+  "detallar|verb": {
+   "gloss": "ausführen, detailliert beschreiben"
+  },
+  "detectar|verb": {
+   "gloss": "entdecken, erkennen"
+  },
+  "deterioro|noun": {
+   "gloss": "Verschlechterung, Schaden"
+  },
+  "de|prep": {
+   "gloss": "von, aus"
+  },
+  "dicho|adj": {
+   "gloss": "besagt, genannt"
+  },
+  "dinero|noun": {
+   "gloss": "Geld"
+  },
+  "directiva|noun": {
+   "gloss": "Vorstand, Richtlinie"
+  },
+  "dirigido|adj": {
+   "gloss": "gerichtet, geleitet"
+  },
+  "discapacidad|noun": {
+   "gloss": "Behinderung"
+  },
+  "diseñado|adj": {
+   "gloss": "entworfen"
+  },
+  "disposición|noun": {
+   "gloss": "Verfügung, Bereitschaft"
+  },
+  "donde|adv": {
+   "gloss": "wo"
+  },
+  "dramático|adj": {
+   "gloss": "dramatisch"
+  },
+  "educado|adj": {
+   "gloss": "höflich, gebildet"
+  },
+  "educativo|adj": {
+   "gloss": "Bildungs-, pädagogisch"
+  },
+  "efectivamente|adv": {
+   "gloss": "tatsächlich, in der Tat"
+  },
+  "elaborado|adj": {
+   "gloss": "aufwendig, ausgearbeitet"
+  },
+  "electoral|adj": {
+   "gloss": "Wahl-"
+  },
+  "electo|adj": {
+   "gloss": "gewählt"
+  },
+  "ello|pron": {
+   "gloss": "es, das"
+  },
+  "el|art": {
+   "gloss": "der (Artikel)"
+  },
+  "embargo|noun": {
+   "gloss": "(sin embargo) jedoch"
+  },
+  "emisora|noun": {
+   "gloss": "Sender, Radiosender"
+  },
+  "emocionado|adj": {
+   "gloss": "gerührt, aufgeregt"
+  },
+  "emocionar|verb": {
+   "gloss": "bewegen, rühren"
+  },
+  "empatar|verb": {
+   "gloss": "unentschieden spielen"
+  },
+  "emperador|noun": {
+   "gloss": "Kaiser"
+  },
+  "empezar|verb": {
+   "gloss": "anfangen, beginnen"
+  },
+  "empresarial|adj": {
+   "gloss": "Unternehmens-"
+  },
+  "empresa|noun": {
+   "gloss": "Unternehmen, Firma"
+  },
+  "enamorar|verb": {
+   "gloss": "(enamorarse) sich verlieben"
+  },
+  "encajar|verb": {
+   "gloss": "passen, einfügen"
+  },
+  "encerrado|adj": {
+   "gloss": "eingesperrt"
+  },
+  "encontrado|adj": {
+   "gloss": "gefunden; gegensätzlich"
+  },
+  "encontrar|verb": {
+   "gloss": "finden, treffen"
+  },
+  "enfadar|verb": {
+   "gloss": "ärgern; (enfadarse) sich ärgern"
+  },
+  "enfermar|verb": {
+   "gloss": "erkranken"
+  },
+  "enfermería|noun": {
+   "gloss": "Krankenpflege, Krankenstation"
+  },
+  "enfrentar|verb": {
+   "gloss": "gegenüberstellen, sich stellen"
+  },
+  "engaño|noun": {
+   "gloss": "Betrug, Täuschung"
+  },
+  "enhorabuena|noun": {
+   "gloss": "Glückwunsch"
+  },
+  "enojar|verb": {
+   "gloss": "ärgern; (enojarse) sich ärgern"
+  },
+  "entendido|adj": {
+   "gloss": "verstanden; Kenner"
+  },
+  "enterar|verb": {
+   "gloss": "(enterarse) erfahren, mitbekommen"
+  },
+  "enterrado|adj": {
+   "gloss": "begraben"
+  },
+  "ente|noun": {
+   "gloss": "Wesen, Einrichtung"
+  },
+  "entonces|adv": {
+   "gloss": "dann, damals, also"
+  },
+  "entrenar|verb": {
+   "gloss": "trainieren"
+  },
+  "entretenimiento|noun": {
+   "gloss": "Unterhaltung"
+  },
+  "envuelto|adj": {
+   "gloss": "eingewickelt, verwickelt"
+  },
+  "en|prep": {
+   "gloss": "in, an, auf"
+  },
+  "equipo|noun": {
+   "gloss": "Mannschaft, Team, Ausrüstung"
+  },
+  "equivaler|verb": {
+   "gloss": "entsprechen"
+  },
+  "escolar|adj": {
+   "gloss": "Schul-"
+  },
+  "escuchar|verb": {
+   "gloss": "zuhören, hören"
+  },
+  "escucha|noun": {
+   "gloss": "Zuhören, Abhören"
+  },
+  "ese|det": {
+   "gloss": "dieser, jener"
+  },
+  "esforzar|verb": {
+   "gloss": "(esforzarse) sich anstrengen"
+  },
+  "eso|pron": {
+   "gloss": "das"
+  },
+  "especialidad|noun": {
+   "gloss": "Spezialität, Fachgebiet"
+  },
+  "esperado|adj": {
+   "gloss": "erwartet"
+  },
+  "esperar|verb": {
+   "gloss": "warten, hoffen, erwarten"
+  },
+  "espera|noun/interj": {
+   "gloss": "Warten, Wartezeit"
+  },
+  "establecido|adj": {
+   "gloss": "festgelegt, etabliert"
+  },
+  "estadounidense|adj": {
+   "gloss": "US-amerikanisch"
+  },
+  "estado|noun": {
+   "gloss": "Staat, Zustand"
+  },
+  "estadístico|adj": {
+   "gloss": "statistisch"
+  },
+  "estar|verb": {
+   "gloss": "sein, sich befinden"
+  },
+  "estatuto|noun": {
+   "gloss": "Statut, Satzung"
+  },
+  "este|det": {
+   "gloss": "dieser"
+  },
+  "esto|pron": {
+   "gloss": "das, dies"
+  },
+  "estrellar|verb": {
+   "gloss": "zerschmettern; (estrellarse) abstürzen"
+  },
+  "evidenciar|verb": {
+   "gloss": "zeigen, belegen"
+  },
+  "evolucionar|verb": {
+   "gloss": "sich entwickeln"
+  },
+  "expedición|noun": {
+   "gloss": "Expedition"
+  },
+  "experimental|adj": {
+   "gloss": "experimentell"
+  },
+  "explorador|noun": {
+   "gloss": "Entdecker, Pfadfinder"
+  },
+  "expresidente|noun": {
+   "gloss": "Ex-Präsident"
+  },
+  "expuesto|adj": {
+   "gloss": "ausgesetzt, ausgestellt"
+  },
+  "extendido|adj": {
+   "gloss": "verbreitet, ausgedehnt"
+  },
+  "extra|adj": {
+   "gloss": "zusätzlich, extra"
+  },
+  "extrañar|verb": {
+   "gloss": "vermissen; wundern"
+  },
+  "facilidad|noun": {
+   "gloss": "Leichtigkeit"
+  },
+  "facultad|noun": {
+   "gloss": "Fakultät, Fähigkeit"
+  },
+  "falla|noun": {
+   "gloss": "Fehler, Störung"
+  },
+  "fallecimiento|noun": {
+   "gloss": "Tod, Ableben"
+  },
+  "familia|noun": {
+   "gloss": "Familie"
+  },
+  "fascinante|adj": {
+   "gloss": "faszinierend"
+  },
+  "favor|noun": {
+   "gloss": "Gefallen; (por favor) bitte"
+  },
+  "ferroviario|adj": {
+   "gloss": "Eisenbahn-"
+  },
+  "festejar|verb": {
+   "gloss": "feiern"
+  },
+  "fe|noun": {
+   "gloss": "Glaube"
+  },
+  "fiar|verb": {
+   "gloss": "vertrauen; anschreiben"
+  },
+  "fichar|verb": {
+   "gloss": "verpflichten; stempeln"
+  },
+  "figurar|verb": {
+   "gloss": "erscheinen, aufgeführt sein"
+  },
+  "finalidad|noun": {
+   "gloss": "Zweck, Ziel"
+  },
+  "final|noun": {
+   "gloss": "Ende, Finale"
+  },
+  "financiación|noun": {
+   "gloss": "Finanzierung"
+  },
+  "finanzas|noun": {
+   "gloss": "Finanzen"
+  },
+  "fin|noun": {
+   "gloss": "Ende; Zweck"
+  },
+  "firmado|adj": {
+   "gloss": "unterschrieben"
+  },
+  "follar|verb": {
+   "gloss": "vögeln (vulgär)"
+  },
+  "forestal|adj": {
+   "gloss": "Wald-, Forst-"
+  },
+  "forma|noun": {
+   "gloss": "Form, Art"
+  },
+  "formular|verb": {
+   "gloss": "formulieren"
+  },
+  "forzado|adj": {
+   "gloss": "gezwungen, erzwungen"
+  },
+  "fotográfico|adj": {
+   "gloss": "fotografisch"
+  },
+  "fronterizo|adj": {
+   "gloss": "Grenz-"
+  },
+  "fruto|noun": {
+   "gloss": "Frucht, Ergebnis"
+  },
+  "ganas|noun": {
+   "gloss": "Lust"
+  },
+  "gay|noun": {
+   "gloss": "Schwuler"
+  },
+  "generado|adj": {
+   "gloss": "erzeugt"
+  },
+  "general|adj/noun": {
+   "gloss": "allgemein; General"
+  },
+  "geográfico|adj": {
+   "gloss": "geografisch"
+  },
+  "gestión|noun": {
+   "gloss": "Verwaltung, Management"
+  },
+  "grabado|adj": {
+   "gloss": "aufgenommen, eingraviert"
+  },
+  "gracias|interj/noun": {
+   "gloss": "danke"
+  },
+  "grande|adj": {
+   "gloss": "groß"
+  },
+  "gravedad|noun": {
+   "gloss": "Ernst, Schwere"
+  },
+  "grupo|noun": {
+   "gloss": "Gruppe"
+  },
+  "gubernamental|adj": {
+   "gloss": "Regierungs-"
+  },
+  "guerra|noun": {
+   "gloss": "Krieg"
+  },
+  "gustar|verb": {
+   "gloss": "gefallen, mögen"
+  },
+  "haber|verb": {
+   "gloss": "haben (Hilfsverb); (hay) es gibt"
+  },
+  "hacer|verb": {
+   "gloss": "machen, tun"
+  },
+  "hacia|prep": {
+   "gloss": "nach, in Richtung"
+  },
+  "hallar|verb": {
+   "gloss": "finden"
+  },
+  "harto|adj": {
+   "gloss": "satt, überdrüssig"
+  },
+  "hasta|prep": {
+   "gloss": "bis"
+  },
+  "hecho|noun/adj": {
+   "gloss": "Tatsache; gemacht"
+  },
+  "herencia|noun": {
+   "gloss": "Erbe, Erbschaft"
+  },
+  "hermandad|noun": {
+   "gloss": "Bruderschaft"
+  },
+  "hijo|noun": {
+   "gloss": "Sohn; (hijos) Kinder"
+  },
+  "hincha|noun": {
+   "gloss": "Fan"
+  },
+  "hispano|adj": {
+   "gloss": "hispanisch, spanisch"
+  },
+  "historia|noun": {
+   "gloss": "Geschichte"
+  },
+  "hombre|noun": {
+   "gloss": "Mann, Mensch"
+  },
+  "honor|noun": {
+   "gloss": "Ehre"
+  },
+  "ida|noun": {
+   "gloss": "Hinweg, Hinfahrt"
+  },
+  "identificado|adj": {
+   "gloss": "identifiziert"
+  },
+  "iluminación|noun": {
+   "gloss": "Beleuchtung"
+  },
+  "imbécil|adj": {
+   "gloss": "blöd, Idiot"
+  },
+  "implantar|verb": {
+   "gloss": "einführen, einpflanzen"
+  },
+  "implicar|verb": {
+   "gloss": "bedeuten, mit sich bringen"
+  },
+  "importar|verb": {
+   "gloss": "wichtig sein; importieren"
+  },
+  "impreso|adj": {
+   "gloss": "gedruckt"
+  },
+  "incidencia|noun": {
+   "gloss": "Auswirkung, Vorfall"
+  },
+  "incluir|verb": {
+   "gloss": "einschließen, enthalten"
+  },
+  "incremento|noun": {
+   "gloss": "Anstieg, Zunahme"
+  },
+  "independentista|adj/noun": {
+   "gloss": "Unabhängigkeits-, Separatist"
+  },
+  "indicado|adj": {
+   "gloss": "angegeben, geeignet"
+  },
+  "informado|adj": {
+   "gloss": "informiert"
+  },
+  "informal|adj": {
+   "gloss": "informell, locker"
+  },
+  "informático|adj": {
+   "gloss": "Computer-, informatisch"
+  },
+  "iniciado|adj": {
+   "gloss": "begonnen"
+  },
+  "inmobiliario|adj": {
+   "gloss": "Immobilien-"
+  },
+  "inmueble|noun": {
+   "gloss": "Immobilie"
+  },
+  "innovador|adj/noun": {
+   "gloss": "innovativ"
+  },
+  "inspirado|adj": {
+   "gloss": "inspiriert"
+  },
+  "institucional|adj": {
+   "gloss": "institutionell"
+  },
+  "integral|adj": {
+   "gloss": "ganzheitlich, Vollkorn-"
+  },
+  "intendente|noun": {
+   "gloss": "Bürgermeister, Verwalter"
+  },
+  "interferir|verb": {
+   "gloss": "stören, sich einmischen"
+  },
+  "interponer|verb": {
+   "gloss": "einlegen, dazwischenstellen"
+  },
+  "involucrado|adj": {
+   "gloss": "beteiligt"
+  },
+  "involucrar|verb": {
+   "gloss": "verwickeln, einbeziehen"
+  },
+  "inédito|adj": {
+   "gloss": "unveröffentlicht, neu"
+  },
+  "ir|verb": {
+   "gloss": "gehen, fahren"
+  },
+  "izquierda|noun": {
+   "gloss": "Linke, linke Seite"
+  },
+  "izquierdo|adj": {
+   "gloss": "linke"
+  },
+  "joder|verb": {
+   "gloss": "nerven; ficken (vulgär)"
+  },
+  "jodido|adj": {
+   "gloss": "beschissen, verdammt (vulgär)"
+  },
+  "jornada|noun": {
+   "gloss": "Arbeitstag, Tag, Spieltag"
+  },
+  "joven|noun/adj": {
+   "gloss": "jung; Jugendlicher"
+  },
+  "jurado|noun": {
+   "gloss": "Jury, Geschworener"
+  },
+  "justamente|adv": {
+   "gloss": "gerade, genau"
+  },
+  "laboral|adj": {
+   "gloss": "Arbeits-"
+  },
+  "lado|noun": {
+   "gloss": "Seite"
+  },
+  "lanzado|adj": {
+   "gloss": "gestartet; draufgängerisch"
+  },
+  "largar|verb": {
+   "gloss": "loslassen; (largarse) abhauen"
+  },
+  "latino|adj/noun": {
+   "gloss": "lateinamerikanisch, lateinisch"
+  },
+  "la|pron": {
+   "gloss": "sie, es, Sie"
+  },
+  "leve|adj": {
+   "gloss": "leicht, gering"
+  },
+  "le|pron": {
+   "gloss": "ihm, ihr, Ihnen"
+  },
+  "librar|verb": {
+   "gloss": "befreien; (librarse) loswerden"
+  },
+  "licenciado|adj/noun": {
+   "gloss": "Absolvent, Akademiker"
+  },
+  "licencia|noun": {
+   "gloss": "Lizenz, Erlaubnis, Urlaub"
+  },
+  "lidiar|verb": {
+   "gloss": "kämpfen, sich herumschlagen"
+  },
+  "literalmente|adv": {
+   "gloss": "wörtlich, buchstäblich"
+  },
+  "llamado|adj": {
+   "gloss": "genannt, sogenannt"
+  },
+  "llamar|verb": {
+   "gloss": "rufen, anrufen, nennen"
+  },
+  "llegar|verb": {
+   "gloss": "ankommen"
+  },
+  "llevar|verb": {
+   "gloss": "tragen, bringen, mitnehmen"
+  },
+  "localizado|adj": {
+   "gloss": "lokalisiert, gefunden"
+  },
+  "look|noun": {
+   "gloss": "Look, Stil"
+  },
+  "lo|pron": {
+   "gloss": "ihn, es"
+  },
+  "lucro|noun": {
+   "gloss": "Gewinn, Profit"
+  },
+  "luego|adv": {
+   "gloss": "dann, später"
+  },
+  "maestría|noun": {
+   "gloss": "Meisterschaft, Master"
+  },
+  "magistrado|noun": {
+   "gloss": "Richter"
+  },
+  "mal|adv": {
+   "gloss": "schlecht, übel"
+  },
+  "mami|noun": {
+   "gloss": "Mama"
+  },
+  "mandatario|noun": {
+   "gloss": "Staatsoberhaupt"
+  },
+  "manera|noun": {
+   "gloss": "Art, Weise"
+  },
+  "mansión|noun": {
+   "gloss": "Villa"
+  },
+  "mantener|verb": {
+   "gloss": "halten, erhalten, aufrechterhalten"
+  },
+  "matar|verb": {
+   "gloss": "töten"
+  },
+  "mayor|adj": {
+   "gloss": "größer, älter"
+  },
+  "mañana|noun/adv": {
+   "gloss": "morgen; Morgen, Vormittag"
+  },
+  "mediados|noun": {
+   "gloss": "(a mediados de) Mitte"
+  },
+  "mediano|adj": {
+   "gloss": "mittlere, mittelgroß"
+  },
+  "medio|adj/noun": {
+   "gloss": "halb; Mitte, Mittel"
+  },
+  "mediático|adj": {
+   "gloss": "Medien-"
+  },
+  "menos|adv": {
+   "gloss": "weniger, minus"
+  },
+  "mente|noun": {
+   "gloss": "Geist, Verstand"
+  },
+  "menudo|noun": {
+   "gloss": "(a menudo) oft"
+  },
+  "merecer|verb": {
+   "gloss": "verdienen"
+  },
+  "mero|adj": {
+   "gloss": "bloß"
+  },
+  "metido|adj": {
+   "gloss": "verwickelt; neugierig"
+  },
+  "metropolitano|adj": {
+   "gloss": "großstädtisch, Metropol-"
+  },
+  "mezclado|adj": {
+   "gloss": "gemischt"
+  },
+  "me|pron": {
+   "gloss": "mich, mir"
+  },
+  "mierda|noun": {
+   "gloss": "Scheiße (vulgär)"
+  },
+  "migratorio|adj": {
+   "gloss": "Migrations-"
+  },
+  "militante|noun": {
+   "gloss": "Mitglied, Aktivist"
+  },
+  "militar|verb": {
+   "gloss": "aktiv sein, sich engagieren"
+  },
+  "milla|noun": {
+   "gloss": "Meile"
+  },
+  "mirar|verb": {
+   "gloss": "schauen, ansehen"
+  },
+  "misil|noun": {
+   "gloss": "Rakete"
+  },
+  "mismo|det": {
+   "gloss": "selbe, gleich, selbst"
+  },
+  "moción|noun": {
+   "gloss": "Antrag"
+  },
+  "modalidad|noun": {
+   "gloss": "Form, Modus"
+  },
+  "molestia|noun": {
+   "gloss": "Belästigung, Unannehmlichkeit"
+  },
+  "morir|verb": {
+   "gloss": "sterben"
+  },
+  "movilidad|noun": {
+   "gloss": "Mobilität"
+  },
+  "movilizar|verb": {
+   "gloss": "mobilisieren"
+  },
+  "mudar|verb": {
+   "gloss": "umziehen, wechseln"
+  },
+  "municipalidad|noun": {
+   "gloss": "Gemeinde, Stadtverwaltung"
+  },
+  "muralla|noun": {
+   "gloss": "Stadtmauer"
+  },
+  "muy|adv": {
+   "gloss": "sehr"
+  },
+  "más|adv": {
+   "gloss": "mehr, am meisten"
+  },
+  "mínimo|adj": {
+   "gloss": "minimal, geringste"
+  },
+  "mío|pron": {
+   "gloss": "mein, meiner"
+  },
+  "mí|pron": {
+   "gloss": "mich, mir"
+  },
+  "nacido|adj": {
+   "gloss": "geboren"
+  },
+  "naval|adj": {
+   "gloss": "See-, Marine-"
+  },
+  "navegar|verb": {
+   "gloss": "segeln, surfen"
+  },
+  "navideño|adj": {
+   "gloss": "weihnachtlich"
+  },
+  "negativa|noun": {
+   "gloss": "Weigerung, Absage"
+  },
+  "nena|noun": {
+   "gloss": "Kleine, Mädchen"
+  },
+  "ninguno|det": {
+   "gloss": "kein, keiner"
+  },
+  "niño|noun": {
+   "gloss": "Kind, Junge"
+  },
+  "noche|noun": {
+   "gloss": "Nacht, Abend"
+  },
+  "normativa|noun": {
+   "gloss": "Vorschriften"
+  },
+  "obligado|adj": {
+   "gloss": "verpflichtet, gezwungen"
+  },
+  "obstante|adj": {
+   "gloss": "(no obstante) dennoch"
+  },
+  "occidental|adj": {
+   "gloss": "westlich"
+  },
+  "ocurrido|adj": {
+   "gloss": "geschehen"
+  },
+  "oficio|noun": {
+   "gloss": "Beruf, Handwerk"
+  },
+  "oponer|verb": {
+   "gloss": "entgegensetzen; (oponerse) sich widersetzen"
+  },
+  "optar|verb": {
+   "gloss": "sich entscheiden"
+  },
+  "orden|noun": {
+   "gloss": "Ordnung, Befehl"
+  },
+  "oriente|noun": {
+   "gloss": "Osten"
+  },
+  "originar|verb": {
+   "gloss": "verursachen, auslösen"
+  },
+  "ostentar|verb": {
+   "gloss": "zur Schau stellen; innehaben"
+  },
+  "os|pron": {
+   "gloss": "euch"
+  },
+  "otro|det/pron": {
+   "gloss": "anderer, noch ein"
+  },
+  "oye|interj": {
+   "gloss": "hör mal!, hey!"
+  },
+  "pactar|verb": {
+   "gloss": "vereinbaren"
+  },
+  "padre|noun": {
+   "gloss": "Vater"
+  },
+  "pagado|adj": {
+   "gloss": "bezahlt"
+  },
+  "pagar|verb": {
+   "gloss": "bezahlen"
+  },
+  "paga|noun": {
+   "gloss": "Bezahlung, Taschengeld"
+  },
+  "panel|noun": {
+   "gloss": "Panel, Tafel"
+  },
+  "pantalón|noun": {
+   "gloss": "Hose"
+  },
+  "para|prep": {
+   "gloss": "für, um zu"
+  },
+  "parecer|noun": {
+   "gloss": "Meinung"
+  },
+  "parecer|verb": {
+   "gloss": "scheinen, aussehen"
+  },
+  "partido|noun": {
+   "gloss": "Spiel, Partei"
+  },
+  "pasar|verb": {
+   "gloss": "vorbeigehen, passieren, verbringen"
+  },
+  "patrimonio|noun": {
+   "gloss": "Vermögen, Erbe"
+  },
+  "país|noun": {
+   "gloss": "Land"
+  },
+  "pegado|adj": {
+   "gloss": "geklebt, dicht an"
+  },
+  "pendejo|noun": {
+   "gloss": "Idiot (vulgär)"
+  },
+  "pensar|verb": {
+   "gloss": "denken"
+  },
+  "peor|adj": {
+   "gloss": "schlechter, schlimmer"
+  },
+  "perder|verb": {
+   "gloss": "verlieren, verpassen"
+  },
+  "perjuicio|noun": {
+   "gloss": "Schaden, Nachteil"
+  },
+  "pertenencia|noun": {
+   "gloss": "Zugehörigkeit; Besitz"
+  },
+  "pesar|noun": {
+   "gloss": "Kummer; a pesar de: trotz"
+  },
+  "petrolero|adj": {
+   "gloss": "Öl-"
+  },
+  "pibe|noun": {
+   "gloss": "Junge, Kerl"
+  },
+  "pinche|noun": {
+   "gloss": "Küchenhilfe; verdammt (mex.)"
+  },
+  "pinta|noun": {
+   "gloss": "Aussehen"
+  },
+  "planeado|adj": {
+   "gloss": "geplant"
+  },
+  "plenamente|adv": {
+   "gloss": "völlig, voll und ganz"
+  },
+  "podio|noun": {
+   "gloss": "Podium, Siegertreppchen"
+  },
+  "policial|adj": {
+   "gloss": "Polizei-"
+  },
+  "poner|verb": {
+   "gloss": "setzen, stellen, legen"
+  },
+  "porqué|noun/pron": {
+   "gloss": "Grund, Warum"
+  },
+  "portar|verb": {
+   "gloss": "tragen; (portarse) sich benehmen"
+  },
+  "por|prep": {
+   "gloss": "durch, für, wegen"
+  },
+  "posicionar|verb": {
+   "gloss": "positionieren"
+  },
+  "posterior|adj": {
+   "gloss": "spätere, hintere"
+  },
+  "precaución|noun": {
+   "gloss": "Vorsicht"
+  },
+  "predicción|noun": {
+   "gloss": "Vorhersage"
+  },
+  "preferido|adj": {
+   "gloss": "Lieblings-, bevorzugt"
+  },
+  "preguntar|verb": {
+   "gloss": "fragen"
+  },
+  "prender|verb": {
+   "gloss": "anzünden, einschalten"
+  },
+  "preparado|adj": {
+   "gloss": "bereit, vorbereitet"
+  },
+  "presenciar|verb": {
+   "gloss": "miterleben, Zeuge sein"
+  },
+  "presentar|verb": {
+   "gloss": "vorstellen, präsentieren"
+  },
+  "presidir|verb": {
+   "gloss": "vorsitzen, leiten"
+  },
+  "prestación|noun": {
+   "gloss": "Leistung"
+  },
+  "prestado|adj": {
+   "gloss": "geliehen"
+  },
+  "prestigioso|adj": {
+   "gloss": "angesehen"
+  },
+  "previsto|adj": {
+   "gloss": "vorgesehen, geplant"
+  },
+  "primaria|noun": {
+   "gloss": "Grundschule"
+  },
+  "primero|adj": {
+   "gloss": "erste"
+  },
+  "principal|adj": {
+   "gloss": "hauptsächlich, Haupt-"
+  },
+  "privilegiado|adj": {
+   "gloss": "privilegiert"
+  },
+  "procedente|adj": {
+   "gloss": "kommend aus"
+  },
+  "procurar|verb": {
+   "gloss": "versuchen, sich bemühen"
+  },
+  "producido|adj": {
+   "gloss": "hergestellt"
+  },
+  "promotor|noun": {
+   "gloss": "Förderer, Veranstalter"
+  },
+  "prostituta|noun": {
+   "gloss": "Prostituierte"
+  },
+  "protagonizar|verb": {
+   "gloss": "die Hauptrolle spielen"
+  },
+  "proveniente|adj": {
+   "gloss": "stammend aus"
+  },
+  "provincial|adj": {
+   "gloss": "Provinz-"
+  },
+  "provocado|adj": {
+   "gloss": "verursacht"
+  },
+  "pro|noun": {
+   "gloss": "Vorteil; (en pro de) für"
+  },
+  "publicitario|adj": {
+   "gloss": "Werbe-"
+  },
+  "pueblo|noun": {
+   "gloss": "Dorf, Volk"
+  },
+  "puesta|noun": {
+   "gloss": "(puesta de sol) Sonnenuntergang"
+  },
+  "pues|conj": {
+   "gloss": "also, denn"
+  },
+  "pulgada|noun": {
+   "gloss": "Zoll"
+  },
+  "puto|adj/noun": {
+   "gloss": "verdammt (vulgär)"
+  },
+  "pésimo|adj": {
+   "gloss": "miserabel"
+  },
+  "quedar|verb": {
+   "gloss": "bleiben; sich verabreden"
+  },
+  "quejar|verb": {
+   "gloss": "(quejarse) sich beschweren"
+  },
+  "querer|verb": {
+   "gloss": "wollen, lieben, mögen"
+  },
+  "que|conj/pron": {
+   "gloss": "dass, der/die/das, als"
+  },
+  "qué|pron": {
+   "gloss": "was, welche"
+  },
+  "ranking|noun": {
+   "gloss": "Rangliste"
+  },
+  "rastrear|verb": {
+   "gloss": "aufspüren, verfolgen"
+  },
+  "razón|noun": {
+   "gloss": "Grund, Recht, Vernunft"
+  },
+  "realizar|verb": {
+   "gloss": "durchführen, verwirklichen"
+  },
+  "rebajar|verb": {
+   "gloss": "senken, reduzieren"
+  },
+  "rebote|noun": {
+   "gloss": "Abpraller, Rebound"
+  },
+  "recaudación|noun": {
+   "gloss": "Einnahmen"
+  },
+  "recinto|noun": {
+   "gloss": "Gelände, Areal"
+  },
+  "recogido|adj": {
+   "gloss": "abgeholt, gesammelt"
+  },
+  "recopilar|verb": {
+   "gloss": "zusammenstellen, sammeln"
+  },
+  "recordar|verb": {
+   "gloss": "sich erinnern, erinnern an"
+  },
+  "recorrer|verb": {
+   "gloss": "durchqueren, zurücklegen"
+  },
+  "recurrente|adj": {
+   "gloss": "wiederkehrend"
+  },
+  "recurrir|verb": {
+   "gloss": "zurückgreifen; Einspruch erheben"
+  },
+  "redacción|noun": {
+   "gloss": "Redaktion, Aufsatz"
+  },
+  "reducido|adj": {
+   "gloss": "reduziert, gering"
+  },
+  "reemplazo|noun": {
+   "gloss": "Ersatz"
+  },
+  "referente|noun": {
+   "gloss": "Vorbild, Bezugspunkt"
+  },
+  "reglamento|noun": {
+   "gloss": "Vorschrift, Regelwerk"
+  },
+  "reiterar|verb": {
+   "gloss": "wiederholen, bekräftigen"
+  },
+  "relacionar|verb": {
+   "gloss": "verbinden, in Beziehung setzen"
+  },
+  "relevante|adj": {
+   "gloss": "relevant, wichtig"
+  },
+  "remontar|verb": {
+   "gloss": "aufholen; zurückgehen auf"
+  },
+  "rendir|verb": {
+   "gloss": "leisten; (rendirse) aufgeben"
+  },
+  "repasar|verb": {
+   "gloss": "durchgehen, wiederholen"
+  },
+  "residencial|adj": {
+   "gloss": "Wohn-"
+  },
+  "respaldar|verb": {
+   "gloss": "unterstützen"
+  },
+  "retirado|adj": {
+   "gloss": "zurückgezogen, im Ruhestand"
+  },
+  "retorno|noun": {
+   "gloss": "Rückkehr"
+  },
+  "reto|noun": {
+   "gloss": "Herausforderung"
+  },
+  "reunido|adj": {
+   "gloss": "versammelt"
+  },
+  "ridículo|adj": {
+   "gloss": "lächerlich"
+  },
+  "rodaje|noun": {
+   "gloss": "Dreharbeiten"
+  },
+  "saber|verb": {
+   "gloss": "wissen, können"
+  },
+  "sacar|verb": {
+   "gloss": "herausnehmen, herausholen"
+  },
+  "salir|verb": {
+   "gloss": "hinausgehen, ausgehen, abfahren"
+  },
+  "salvo|noun/prep": {
+   "gloss": "außer; sicher"
+  },
+  "sanidad|noun": {
+   "gloss": "Gesundheitswesen"
+  },
+  "sanitario|adj": {
+   "gloss": "Gesundheits-"
+  },
+  "santo|noun": {
+   "gloss": "Heiliger"
+  },
+  "sargento|noun": {
+   "gloss": "Feldwebel"
+  },
+  "secretaría|noun": {
+   "gloss": "Sekretariat"
+  },
+  "secundaria|noun": {
+   "gloss": "Sekundarschule"
+  },
+  "secundario|adj": {
+   "gloss": "zweitrangig, Neben-"
+  },
+  "seguido|adj": {
+   "gloss": "hintereinander; (en seguida) sofort"
+  },
+  "seguimiento|noun": {
+   "gloss": "Verfolgung, Überwachung"
+  },
+  "seguir|verb": {
+   "gloss": "folgen, weitermachen"
+  },
+  "segundo|adj": {
+   "gloss": "zweite"
+  },
+  "seguro|adj": {
+   "gloss": "sicher"
+  },
+  "seleccionado|adj": {
+   "gloss": "ausgewählt"
+  },
+  "sentado|adj": {
+   "gloss": "sitzend"
+  },
+  "sentar|verb": {
+   "gloss": "setzen, hinsetzen"
+  },
+  "separado|adj": {
+   "gloss": "getrennt"
+  },
+  "señor|noun": {
+   "gloss": "Herr"
+  },
+  "señoría|noun": {
+   "gloss": "Euer Ehren"
+  },
+  "sheriff|noun": {
+   "gloss": "Sheriff"
+  },
+  "siempre|adv": {
+   "gloss": "immer"
+  },
+  "simpático|adj": {
+   "gloss": "sympathisch, nett"
+  },
+  "sindical|adj": {
+   "gloss": "Gewerkschafts-"
+  },
+  "siniestro|noun/adj": {
+   "gloss": "Unglück, Schadensfall; unheimlich"
+  },
+  "sirviente|noun": {
+   "gloss": "Diener"
+  },
+  "si|conj": {
+   "gloss": "wenn, ob"
+  },
+  "sobra|noun": {
+   "gloss": "Überschuss; (de sobra) mehr als genug"
+  },
+  "sobreviviente|noun": {
+   "gloss": "Überlebender"
+  },
+  "socorro|noun": {
+   "gloss": "Hilfe"
+  },
+  "sofisticado|adj": {
+   "gloss": "raffiniert, anspruchsvoll"
+  },
+  "solo|adv/adj": {
+   "gloss": "nur; allein"
+  },
+  "sometido|adj": {
+   "gloss": "unterworfen"
+  },
+  "sorprendido|adj": {
+   "gloss": "überrascht"
+  },
+  "sorteo|noun": {
+   "gloss": "Verlosung, Auslosung"
+  },
+  "subsidio|noun": {
+   "gloss": "Zuschuss, Beihilfe"
+  },
+  "sueldo|noun": {
+   "gloss": "Gehalt, Lohn"
+  },
+  "suicida|adj": {
+   "gloss": "selbstmörderisch"
+  },
+  "suministrar|verb": {
+   "gloss": "liefern, versorgen"
+  },
+  "supervisar|verb": {
+   "gloss": "überwachen, beaufsichtigen"
+  },
+  "supremo|adj": {
+   "gloss": "oberste, höchste"
+  },
+  "suprimir|verb": {
+   "gloss": "abschaffen, unterdrücken"
+  },
+  "supuestamente|adv": {
+   "gloss": "angeblich"
+  },
+  "supuesto|noun": {
+   "gloss": "Annahme; por supuesto: natürlich"
+  },
+  "suspensión|noun": {
+   "gloss": "Aussetzung, Sperre"
+  },
+  "su|det": {
+   "gloss": "sein, ihr, Ihr"
+  },
+  "sí|interj/adv": {
+   "gloss": "ja"
+  },
+  "súper|adj/adv": {
+   "gloss": "super, toll"
+  },
+  "tal|noun": {
+   "gloss": "solch, so ein"
+  },
+  "tamaño|noun": {
+   "gloss": "Größe"
+  },
+  "también|adv": {
+   "gloss": "auch"
+  },
+  "tanto|adv/noun": {
+   "gloss": "so viel, so sehr"
+  },
+  "tardar|verb": {
+   "gloss": "brauchen, lange dauern"
+  },
+  "televisivo|adj": {
+   "gloss": "Fernseh-"
+  },
+  "tele|noun": {
+   "gloss": "Fernseher, Fernsehen"
+  },
+  "temática|noun": {
+   "gloss": "Thematik"
+  },
+  "tener|verb": {
+   "gloss": "haben"
+  },
+  "teniente|noun": {
+   "gloss": "Leutnant"
+  },
+  "terminar|verb": {
+   "gloss": "beenden, aufhören"
+  },
+  "tiempo|noun": {
+   "gloss": "Zeit, Wetter"
+  },
+  "tirado|adj": {
+   "gloss": "herumliegend; kinderleicht"
+  },
+  "titulado|adj": {
+   "gloss": "betitelt; Absolvent"
+  },
+  "ti|pron": {
+   "gloss": "dich, dir"
+  },
+  "todo|det/pron": {
+   "gloss": "alle, ganz, alles"
+  },
+  "tomado|adj": {
+   "gloss": "genommen; betrunken"
+  },
+  "tomar|verb": {
+   "gloss": "nehmen, trinken"
+  },
+  "tonelada|noun": {
+   "gloss": "Tonne"
+  },
+  "tontería|noun": {
+   "gloss": "Dummheit, Unsinn"
+  },
+  "top|noun": {
+   "gloss": "Top"
+  },
+  "toque|noun": {
+   "gloss": "Berührung, Note"
+  },
+  "trabajar|verb": {
+   "gloss": "arbeiten"
+  },
+  "tramo|noun": {
+   "gloss": "Abschnitt, Strecke"
+  },
+  "trastorno|noun": {
+   "gloss": "Störung"
+  },
+  "tratar|verb": {
+   "gloss": "behandeln; versuchen"
+  },
+  "través|noun": {
+   "gloss": "(a través de) durch"
+  },
+  "truco|noun": {
+   "gloss": "Trick"
+  },
+  "tuyo|pron": {
+   "gloss": "dein, deiner"
+  },
+  "ubicar|verb": {
+   "gloss": "platzieren; (ubicarse) liegen"
+  },
+  "universitario|adj": {
+   "gloss": "Universitäts-"
+  },
+  "uno|pron": {
+   "gloss": "einer, man"
+  },
+  "un|art": {
+   "gloss": "ein, eine"
+  },
+  "usado|adj": {
+   "gloss": "gebraucht"
+  },
+  "usar|verb": {
+   "gloss": "benutzen, verwenden"
+  },
+  "usted|pron": {
+   "gloss": "Sie"
+  },
+  "utilidad|noun": {
+   "gloss": "Nutzen, Gewinn"
+  },
+  "valenciano|adj/noun": {
+   "gloss": "valencianisch"
+  },
+  "valoración|noun": {
+   "gloss": "Bewertung"
+  },
+  "vano|noun": {
+   "gloss": "(en vano) vergeblich"
+  },
+  "varón|noun": {
+   "gloss": "Mann, Junge"
+  },
+  "vaya|interj": {
+   "gloss": "na so was!, wow!"
+  },
+  "veras|noun": {
+   "gloss": "(de veras) wirklich"
+  },
+  "ver|verb": {
+   "gloss": "sehen"
+  },
+  "vestuario|noun": {
+   "gloss": "Garderobe, Umkleide"
+  },
+  "vigente|adj": {
+   "gloss": "gültig, geltend"
+  },
+  "vigor|noun": {
+   "gloss": "Kraft; (en vigor) in Kraft"
+  },
+  "villano|noun": {
+   "gloss": "Bösewicht"
+  },
+  "virgen|noun": {
+   "gloss": "Jungfrau"
+  },
+  "vistazo|noun": {
+   "gloss": "Blick"
+  },
+  "visto|adj": {
+   "gloss": "gesehen; (por lo visto) offenbar"
+  },
+  "viudo|noun": {
+   "gloss": "Witwer"
+  },
+  "volver|verb": {
+   "gloss": "zurückkommen, wieder tun"
+  },
+  "whisky|noun": {
+   "gloss": "Whisky"
+  },
+  "ya|adv": {
+   "gloss": "schon, bereits"
+  },
+  "ánimo|noun": {
+   "gloss": "Stimmung, Mut"
+  }
  }
 }

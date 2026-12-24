@@ -1,16 +1,25 @@
 {
-  "format": "fremd.usage/1",
+  "format": "fremd.usage/2",
   "id": "it.radio-meteo",
   "language": "it",
   "kind": "audio",
   "genre": "radio",
   "title": "Il meteo di domani",
-  "summary": "Rain in the north, changeable in the centre, sunshine in the south.",
+  "summary": {
+    "en": "Rain in the north, changeable in the centre, sunshine in the south.",
+    "de": "Regen im Norden, wechselhaft in der Mitte, Sonne im Süden."
+  },
   "level": "A2",
   "minutes": 2,
   "source": {
-    "name": "Fremd sample broadcast",
-    "license": "Written for Fremd, read by a system voice"
+    "name": {
+      "en": "Fremd sample broadcast",
+      "de": "Fremd-Beispielsendung"
+    },
+    "license": {
+      "en": "Written for Fremd, read by a system voice",
+      "de": "Für Fremd geschrieben, von einer Systemstimme gelesen"
+    }
   },
   "media": {
     "src": "usage-it-radio-meteo.m4a",
@@ -20,35 +29,50 @@
     {
       "speaker": "Annunciatrice",
       "text": "Buongiorno e benvenuti. Ecco le previsioni del tempo per domani.",
-      "translation": "Good morning and welcome. Here’s the weather forecast for tomorrow.",
+      "translation": {
+        "en": "Good morning and welcome. Here’s the weather forecast for tomorrow.",
+        "de": "Guten Morgen und herzlich willkommen. Hier ist die Wettervorhersage für morgen."
+      },
       "start": 0.35,
       "end": 4.21
     },
     {
       "speaker": "Annunciatrice",
       "text": "Al Nord il cielo sarà coperto, con pioggia su Milano e Torino fin dal mattino. Sulle Alpi è prevista neve sopra i mille metri.",
-      "translation": "In the North the sky will be overcast, with rain over Milan and Turin from the morning. Snow is expected in the Alps above a thousand metres.",
+      "translation": {
+        "en": "In the North the sky will be overcast, with rain over Milan and Turin from the morning. Snow is expected in the Alps above a thousand metres.",
+        "de": "Im Norden ist der Himmel bedeckt, über Mailand und Turin regnet es schon ab dem Morgen. In den Alpen wird oberhalb von tausend Metern Schnee erwartet."
+      },
       "start": 4.66,
       "end": 11.87
     },
     {
       "speaker": "Annunciatrice",
       "text": "Al Centro, tempo variabile: a Roma qualche nuvola al mattino, ma nel pomeriggio tornerà il sole. Temperature massime intorno ai quindici gradi.",
-      "translation": "In the Centre, changeable weather: a few clouds over Rome in the morning, but the sun will return in the afternoon. Highs around fifteen degrees.",
+      "translation": {
+        "en": "In the Centre, changeable weather: a few clouds over Rome in the morning, but the sun will return in the afternoon. Highs around fifteen degrees.",
+        "de": "In der Mitte wechselhaftes Wetter: morgens einige Wolken über Rom, am Nachmittag kommt aber die Sonne zurück. Höchstwerte um fünfzehn Grad."
+      },
       "start": 12.32,
       "end": 21.05
     },
     {
       "speaker": "Annunciatrice",
       "text": "Al Sud e sulle isole sarà una bella giornata, soleggiata e mite, con punte di diciotto gradi a Palermo. Il mare sarà poco mosso.",
-      "translation": "In the South and on the islands it will be a lovely day, sunny and mild, with highs of eighteen degrees in Palermo. The sea will be slightly choppy.",
+      "translation": {
+        "en": "In the South and on the islands it will be a lovely day, sunny and mild, with highs of eighteen degrees in Palermo. The sea will be slightly choppy.",
+        "de": "Im Süden und auf den Inseln wird es ein herrlicher Tag, sonnig und mild, mit Höchstwerten von achtzehn Grad in Palermo. Das Meer ist leicht bewegt."
+      },
       "start": 21.5,
       "end": 29.17
     },
     {
       "speaker": "Annunciatrice",
       "text": "Buona giornata a tutti!",
-      "translation": "Have a good day, everyone!",
+      "translation": {
+        "en": "Have a good day, everyone!",
+        "de": "Einen schönen Tag allerseits!"
+      },
       "start": 29.62,
       "end": 31.11
     }
@@ -56,31 +80,52 @@
   "glossary": [
     {
       "term": "le previsioni",
-      "meaning": "forecast"
+      "meaning": {
+        "en": "forecast",
+        "de": "Vorhersage"
+      }
     },
     {
       "term": "coperto",
-      "meaning": "overcast"
+      "meaning": {
+        "en": "overcast",
+        "de": "bedeckt"
+      }
     },
     {
       "term": "la pioggia",
-      "meaning": "rain"
+      "meaning": {
+        "en": "rain",
+        "de": "Regen"
+      }
     },
     {
       "term": "la neve",
-      "meaning": "snow"
+      "meaning": {
+        "en": "snow",
+        "de": "Schnee"
+      }
     },
     {
       "term": "soleggiato",
-      "meaning": "sunny"
+      "meaning": {
+        "en": "sunny",
+        "de": "sonnig"
+      }
     },
     {
       "term": "mite",
-      "meaning": "mild"
+      "meaning": {
+        "en": "mild",
+        "de": "mild"
+      }
     },
     {
       "term": "mosso",
-      "meaning": "choppy (of the sea)"
+      "meaning": {
+        "en": "choppy (of the sea)",
+        "de": "bewegt (vom Meer)"
+      }
     }
   ],
   "quiz": [
@@ -108,7 +153,10 @@
       "type": "truefalse",
       "statement": "A Roma ci sarà il sole tutto il giorno.",
       "answer": false,
-      "explanation": "A few clouds in the morning; the sun returns in the afternoon."
+      "explanation": {
+        "en": "A few clouds in the morning; the sun returns in the afternoon.",
+        "de": "Morgens einige Wolken, am Nachmittag kommt die Sonne zurück."
+      }
     },
     {
       "type": "choice",

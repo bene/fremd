@@ -16,6 +16,7 @@ struct ContentView: View {
     @Environment(ContentLibrary.self) private var library
     @AppStorage(SettingsKey.language) private var language: Language = .es
     @AppStorage(SettingsKey.onboarded) private var onboarded = false
+    @AppStorage(SettingsKey.nativeLanguage) private var native: NativeLanguage = .systemDefault
     @State private var tab: AppTab = DebugLaunch.initialTab
 
     var body: some View {
@@ -39,6 +40,9 @@ struct ContentView: View {
                     }
                 }
                 .tint(Theme.tint)
+                // Content text is read in the native language when a view draws it, so a
+                // change of language redraws every screen.
+                .id(native)
                 .transition(.opacity)
             } else {
                 OnboardingView {

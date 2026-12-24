@@ -64,6 +64,7 @@ addresses, are dropped before counting. The patterns are `CREDIT_RE` in each `la
 | `check_list.py` | list-wide sanity checks |
 | `debug_forms.py` | shows how given forms are tagged and counted |
 | `extract_glosses.py` | pulls English translations, noun gender, pronunciation and examples for the list from Wiktionary |
+| `extract_glosses_de.py` | pulls German translations and examples for the list from German Wiktionary |
 
 To find out why a word ranks where it does, run `debug_forms.py` on its forms:
 
@@ -99,12 +100,35 @@ other words, and archaic, rare, slang or vulgar senses unless nothing else is le
 gloss on a flash card comes from the first senses, trimmed to about 40 characters. Where it still
 reads wrong, set it by hand with the `glosses` key of the overrides file.
 
-The app's decks are built from the CSV and this file by `../../ios/Scripts/build_word_decks.py`.
+### German
+
+`extract_glosses_de.py` writes `top-5000-glosses-de.json` next to each CSV. It reads kaikki.org's
+raw extract of German Wiktionary (`raw-wiktextract-data.jsonl.gz`, about 310 MB, from
+<https://kaikki.org/dewiktionary/rawdata.html>), and the English glosses made above:
+
+```sh
+curl -fsSL -o ~/word-freq-work/dewiktionary.jsonl.gz \
+  https://kaikki.org/dewiktionary/raw-wiktextract-data.jsonl.gz
+python3 -I extract_glosses_de.py es ~/word-freq-work/dewiktionary.jsonl.gz \
+  ../spanish/top-5000-words.csv ../spanish/top-5000-glosses.json \
+  ../spanish/top-5000-glosses-de.json overrides/es.json
+```
+
+One run takes about 15 seconds. A German gloss comes from the word's own entry in German
+Wiktionary where there is one. Otherwise it comes from the translation tables of German entries,
+where a row only counts if its English translation matches the word's English gloss, so a verb
+like *pasar* isn't glossed with every German verb it can translate. The script's docstring lists
+the remaining steps. German Wiktionary covers fewer of these words than English Wiktionary does,
+so 480 to 700 glosses per language are written by hand in the `glosses_de` key of the overrides
+file, which also corrects wrong ones.
+
+The app's decks are built from the CSV and both files by `../../ios/Scripts/build_word_decks.py`.
 
 ## Overrides
 
 Each `overrides/<code>.json` has the same keys. After editing one, rerun `build.sh`. Only the last
-steps run again. After editing `glosses`, rerun `extract_glosses.py` instead.
+steps run again. After editing `glosses`, rerun `extract_glosses.py` instead, and after editing
+`glosses_de`, rerun `extract_glosses_de.py`.
 
 | key | what it does | example |
 | --- | --- | --- |
@@ -126,6 +150,7 @@ steps run again. After editing `glosses`, rerun `extract_glosses.py` instead.
 | `dispersion_cap` | how many times its frequency in the other estimates a source may count a word | `8, 8, 3` |
 | `min_share`, `min_share_function_words` | readings rarer than this share of a form are treated as tagging noise | `0.03`, `0.005` |
 | `glosses` | fields of `top-5000-glosses.json` set by hand, by `word\|pos`; only `extract_glosses.py` reads it | `"su\|det": {"gloss": "his, her, its, their, your (formal)"}` |
+| `glosses_de` | the same for `top-5000-glosses-de.json`; only `extract_glosses_de.py` reads it | `"su\|det": {"gloss": "sein, ihr, Ihr"}` |
 
 ## Adding a language
 

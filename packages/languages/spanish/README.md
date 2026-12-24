@@ -40,6 +40,11 @@ every word in the list. Entries are keyed by `word|pos`, as in the CSV:
 Every word has a gloss, 2,723 of the Spanish nouns have a gender, and 1,022 words have an
 example. The pipeline README explains how the file is made and corrected.
 
+[`top-5000-glosses-de.json`](top-5000-glosses-de.json) does the same in German, from German
+Wiktionary: `gloss`, `senses` and `example` as above (*ser*: `"sein"`), and `via`, which
+says where the gloss came from. Every word has a German gloss. 693 of them were written or
+corrected by hand, and 153 words have an example with a German translation.
+
 ## What counts as one word
 
 - **Only verbs are split off from other parts of speech.** *poder* "can" (#21) and *el poder*

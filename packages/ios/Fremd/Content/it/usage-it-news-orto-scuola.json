@@ -1,60 +1,99 @@
 {
-  "format": "fremd.usage/1",
+  "format": "fremd.usage/2",
   "id": "it.news-orto-scuola",
   "language": "it",
   "kind": "text",
   "genre": "news",
   "title": "Un orto a scuola",
-  "summary": "At a primary school, children grow the vegetables they’ll eat at lunch.",
+  "summary": {
+    "en": "At a primary school, children grow the vegetables they’ll eat at lunch.",
+    "de": "An einer Grundschule bauen Kinder das Gemüse an, das sie mittags essen."
+  },
   "level": "A2",
   "minutes": 3,
   "published": "2026-12-17",
   "source": {
-    "name": "Fremd sample article",
-    "license": "Written for Fremd"
+    "name": {
+      "en": "Fremd sample article",
+      "de": "Fremd-Beispielartikel"
+    },
+    "license": {
+      "en": "Written for Fremd",
+      "de": "Für Fremd geschrieben"
+    }
   },
   "segments": [
     {
       "text": "Alla scuola elementare di Montefiore, dietro la palestra, c’è un nuovo orto. Lo curano gli alunni insieme agli insegnanti e ad alcuni nonni del paese.",
-      "translation": "At the primary school in Montefiore, behind the gym, there’s a new vegetable garden. The pupils look after it together with their teachers and some of the village’s grandparents."
+      "translation": {
+        "en": "At the primary school in Montefiore, behind the gym, there’s a new vegetable garden. The pupils look after it together with their teachers and some of the village’s grandparents.",
+        "de": "An der Grundschule von Montefiore gibt es hinter der Turnhalle einen neuen Gemüsegarten. Die Kinder pflegen ihn zusammen mit ihren Lehrkräften und einigen Großeltern aus dem Dorf."
+      }
     },
     {
       "text": "Ogni classe ha la sua parte: i più piccoli piantano insalata e fragole, i più grandi pomodori, zucchine e basilico. Due volte alla settimana i bambini innaffiano le piante e tolgono le erbacce.",
-      "translation": "Each class has its own patch: the youngest plant lettuce and strawberries, the oldest tomatoes, courgettes and basil. Twice a week the children water the plants and pull up the weeds."
+      "translation": {
+        "en": "Each class has its own patch: the youngest plant lettuce and strawberries, the oldest tomatoes, courgettes and basil. Twice a week the children water the plants and pull up the weeds.",
+        "de": "Jede Klasse hat ihr eigenes Beet: Die Jüngsten pflanzen Salat und Erdbeeren, die Ältesten Tomaten, Zucchini und Basilikum. Zweimal pro Woche gießen die Kinder die Pflanzen und ziehen das Unkraut heraus."
+      }
     },
     {
       "text": "«All’inizio molti non volevano mangiare le verdure», racconta la maestra Elena. «Adesso, se le hanno coltivate loro, le assaggiano tutti.»",
-      "translation": "“At first, a lot of them didn’t want to eat vegetables,” says their teacher, Elena. “Now, if they grew them themselves, everyone tries them.”"
+      "translation": {
+        "en": "“At first, a lot of them didn’t want to eat vegetables,” says their teacher, Elena. “Now, if they grew them themselves, everyone tries them.”",
+        "de": "„Am Anfang wollten viele kein Gemüse essen“, erzählt ihre Lehrerin Elena. „Jetzt, wo sie es selbst angebaut haben, probieren es alle.“"
+      }
     },
     {
       "text": "In primavera la mensa della scuola userà le verdure dell’orto per preparare il pranzo. Il comune vuole portare il progetto anche in altre due scuole.",
-      "translation": "In spring the school canteen will use vegetables from the garden to make lunch. The town council wants to bring the project to two more schools."
+      "translation": {
+        "en": "In spring the school canteen will use vegetables from the garden to make lunch. The town council wants to bring the project to two more schools.",
+        "de": "Im Frühling wird die Schulmensa Gemüse aus dem Garten für das Mittagessen verwenden. Die Gemeinde möchte das Projekt auf zwei weitere Schulen ausweiten."
+      }
     }
   ],
   "glossary": [
     {
       "term": "l’orto",
-      "meaning": "vegetable garden"
+      "meaning": {
+        "en": "vegetable garden",
+        "de": "Gemüsegarten"
+      }
     },
     {
       "term": "l’alunno",
-      "meaning": "pupil"
+      "meaning": {
+        "en": "pupil",
+        "de": "Schüler"
+      }
     },
     {
       "term": "innaffiare",
-      "meaning": "to water"
+      "meaning": {
+        "en": "to water",
+        "de": "gießen"
+      }
     },
     {
       "term": "le erbacce",
-      "meaning": "weeds"
+      "meaning": {
+        "en": "weeds",
+        "de": "Unkraut"
+      }
     },
     {
       "term": "assaggiare",
-      "meaning": "to taste, to try"
+      "meaning": {
+        "en": "to taste, to try",
+        "de": "probieren, kosten"
+      }
     },
     {
       "term": "la mensa",
-      "meaning": "canteen"
+      "meaning": {
+        "en": "canteen",
+        "de": "Mensa, Kantine"
+      }
     }
   ],
   "quiz": [
@@ -87,7 +126,10 @@
       "type": "truefalse",
       "statement": "La mensa usa già le verdure dell’orto.",
       "answer": false,
-      "explanation": "That starts in spring: *in primavera… userà*."
+      "explanation": {
+        "en": "That starts in spring: *in primavera… userà*.",
+        "de": "Das beginnt erst im Frühling: *in primavera… userà*."
+      }
     }
   ]
 }

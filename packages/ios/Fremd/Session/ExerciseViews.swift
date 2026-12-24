@@ -211,10 +211,12 @@ struct ExampleRow: View {
                     MarkdownText(example.text)
                         .font(.body.weight(.semibold))
                         .foregroundStyle(Theme.ink)
-                    Text(example.translation)
-                        .font(.subheadline)
-                        .foregroundStyle(Theme.inkSoft)
-                        .fixedSize(horizontal: false, vertical: true)
+                    if !example.translation.isEmpty {
+                        Text(example.translation)
+                            .font(.subheadline)
+                            .foregroundStyle(Theme.inkSoft)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                 }
                 Spacer(minLength: 8)
                 Image(systemName: "speaker.wave.2.fill")
@@ -337,7 +339,7 @@ private struct ChoiceView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
             VStack(alignment: .leading, spacing: 8) {
-                ExerciseHeading(text: choice.prompt.contains("___") ? "Fill the gap" : "Choose the answer")
+                ExerciseHeading(text: choice.prompt.contains("___") ? String(localized: "Fill the gap") : String(localized: "Choose the answer"))
                 blankText(choice.prompt, fill: model.selected.map { choice.options[$0] }, color: accent)
                     .font(.title2.weight(.semibold))
                     .foregroundStyle(Theme.ink)
@@ -449,7 +451,7 @@ private struct ClozeView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
             VStack(alignment: .leading, spacing: 8) {
-                ExerciseHeading(text: "Type the missing word")
+                ExerciseHeading(text: String(localized: "Type the missing word"))
                 sentence
                     .font(.title2.weight(.semibold))
                     .foregroundStyle(Theme.ink)
@@ -565,7 +567,7 @@ private struct OrderView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
             VStack(alignment: .leading, spacing: 8) {
-                ExerciseHeading(text: "Build the sentence")
+                ExerciseHeading(text: String(localized: "Build the sentence"))
                 MarkdownText(order.prompt)
                     .font(.title2.weight(.semibold))
                     .foregroundStyle(Theme.ink)
@@ -643,8 +645,8 @@ private struct MatchView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
             VStack(alignment: .leading, spacing: 8) {
-                ExerciseHeading(text: "Match the pairs")
-                MarkdownText(match.prompt ?? "Connect each word with its partner.")
+                ExerciseHeading(text: String(localized: "Match the pairs"))
+                MarkdownText(match.prompt ?? String(localized: "Connect each word with its partner."))
                     .font(.title2.weight(.semibold))
                     .foregroundStyle(Theme.ink)
                     .fixedSize(horizontal: false, vertical: true)
@@ -714,7 +716,7 @@ private struct TrueFalseView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
             VStack(alignment: .leading, spacing: 8) {
-                ExerciseHeading(text: "True or false?")
+                ExerciseHeading(text: String(localized: "True or false?"))
                 MarkdownText(item.statement)
                     .font(.title2.weight(.semibold))
                     .foregroundStyle(Theme.ink)
@@ -722,7 +724,7 @@ private struct TrueFalseView: View {
             }
             HStack(spacing: 10) {
                 ForEach([0, 1], id: \.self) { index in
-                    OptionButton(text: index == 0 ? "True" : "False", state: state(index)) {
+                    OptionButton(text: index == 0 ? String(localized: "True") : String(localized: "False"), state: state(index)) {
                         model.selected = index
                     }
                     .disabled(revealed)
@@ -810,9 +812,9 @@ struct FeedbackPanel: View {
 
     private var title: String {
         switch result {
-        case .correct: ["Correct", "Right", "Well done", "Exactly"].randomElement()!
-        case .almost: "Almost"
-        case .wrong: "Not quite"
+        case .correct: [String(localized: "Correct"), String(localized: "Right"), String(localized: "Well done"), String(localized: "Exactly")].randomElement()!
+        case .almost: String(localized: "Almost")
+        case .wrong: String(localized: "Not quite")
         }
     }
 

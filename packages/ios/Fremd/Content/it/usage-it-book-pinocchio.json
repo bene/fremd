@@ -1,61 +1,97 @@
 {
-  "format": "fremd.usage/1",
+  "format": "fremd.usage/2",
   "id": "it.book-pinocchio",
   "language": "it",
   "kind": "text",
   "genre": "book",
   "title": "C’era una volta un pezzo di legno",
-  "summary": "The famous opening of Pinocchio: not a king, but a piece of wood.",
+  "summary": {
+    "en": "The famous opening of Pinocchio: not a king, but a piece of wood.",
+    "de": "Der berühmte Anfang von Pinocchio: kein König, sondern ein Stück Holz."
+  },
   "level": "B1",
   "minutes": 3,
   "source": {
     "name": "Le avventure di Pinocchio",
     "author": "Carlo Collodi",
     "year": 1883,
-    "license": "Public domain"
+    "license": {
+      "en": "Public domain",
+      "de": "Gemeinfrei"
+    }
   },
   "segments": [
     {
       "text": "C’era una volta… — Un re! — diranno subito i miei piccoli lettori. No, ragazzi, avete sbagliato. C’era una volta un pezzo di legno.",
-      "translation": "Once upon a time there was… “A king!” my little readers will say at once. No, children, you’re wrong. Once upon a time there was a piece of wood."
+      "translation": {
+        "en": "Once upon a time there was… “A king!” my little readers will say at once. No, children, you’re wrong. Once upon a time there was a piece of wood.",
+        "de": "Es war einmal … „Ein König!“, werden meine kleinen Leser gleich sagen. Nein, Kinder, ihr habt euch geirrt. Es war einmal ein Stück Holz."
+      }
     },
     {
       "text": "Non era un legno di lusso, ma un semplice pezzo da catasta, di quelli che d’inverno si mettono nelle stufe e nei caminetti per accendere il fuoco e per riscaldare le stanze.",
-      "translation": "It wasn’t fine wood, just a plain piece from the woodpile, the kind you put in stoves and fireplaces in winter to light the fire and warm the rooms."
+      "translation": {
+        "en": "It wasn’t fine wood, just a plain piece from the woodpile, the kind you put in stoves and fireplaces in winter to light the fire and warm the rooms.",
+        "de": "Es war kein edles Holz, sondern ein einfaches Stück vom Holzstapel, wie man es im Winter in Öfen und Kamine legt, um Feuer zu machen und die Zimmer zu heizen."
+      }
     },
     {
       "text": "Non so come andasse, ma il fatto gli è che un bel giorno questo pezzo di legno capitò nella bottega di un vecchio falegname, il quale aveva nome mastr’Antonio, se non che tutti lo chiamavano maestro Ciliegia, per via della punta del suo naso, che era sempre lustra e paonazza, come una ciliegia matura.",
-      "translation": "I don’t know how it happened, but the fact is that one fine day this piece of wood turned up in the workshop of an old carpenter called Master Antonio, though everyone called him Master Cherry because of the tip of his nose, which was always shiny and purple, like a ripe cherry."
+      "translation": {
+        "en": "I don’t know how it happened, but the fact is that one fine day this piece of wood turned up in the workshop of an old carpenter called Master Antonio, though everyone called him Master Cherry because of the tip of his nose, which was always shiny and purple, like a ripe cherry.",
+        "de": "Ich weiß nicht, wie es geschah, aber Tatsache ist, dass dieses Stück Holz eines schönen Tages in der Werkstatt eines alten Schreiners namens Meister Antonio landete. Alle nannten ihn aber Meister Kirsche, wegen seiner Nasenspitze, die immer glänzend und violett war wie eine reife Kirsche."
+      }
     }
   ],
   "glossary": [
     {
       "term": "c’era una volta",
-      "meaning": "once upon a time"
+      "meaning": {
+        "en": "once upon a time",
+        "de": "es war einmal"
+      }
     },
     {
       "term": "il legno",
-      "meaning": "wood"
+      "meaning": {
+        "en": "wood",
+        "de": "Holz"
+      }
     },
     {
       "term": "la stufa",
-      "meaning": "stove"
+      "meaning": {
+        "en": "stove",
+        "de": "Ofen"
+      }
     },
     {
       "term": "riscaldare",
-      "meaning": "to warm up"
+      "meaning": {
+        "en": "to warm up",
+        "de": "aufwärmen, heizen"
+      }
     },
     {
       "term": "la bottega",
-      "meaning": "workshop"
+      "meaning": {
+        "en": "workshop",
+        "de": "Werkstatt"
+      }
     },
     {
       "term": "il falegname",
-      "meaning": "carpenter"
+      "meaning": {
+        "en": "carpenter",
+        "de": "Schreiner, Tischler"
+      }
     },
     {
       "term": "la ciliegia",
-      "meaning": "cherry"
+      "meaning": {
+        "en": "cherry",
+        "de": "Kirsche"
+      }
     }
   ],
   "quiz": [
@@ -73,7 +109,10 @@
       "type": "truefalse",
       "statement": "Il legno era molto prezioso.",
       "answer": false,
-      "explanation": "*Non era un legno di lusso*: it was a plain piece from the woodpile."
+      "explanation": {
+        "en": "*Non era un legno di lusso*: it was a plain piece from the woodpile.",
+        "de": "*Non era un legno di lusso*: Es war ein einfaches Stück vom Holzstapel."
+      }
     },
     {
       "type": "choice",

@@ -14,6 +14,25 @@ learner's words cover.
 The app runs on iPhone, iPad, Mac and Vision Pro. It is written in SwiftUI and stores everything
 on the device with SwiftData.
 
+## Native language
+
+The app works for learners who speak English or German.
+
+- **Interface**: English and German, from the String Catalog `Fremd/Localizable.xcstrings`. It
+  follows the system language, or the app's own language in the system settings.
+- **Content**: Settings › Language › *I speak* picks the language for translations, explanations
+  and quiz questions. It starts out as the device's language. Content files carry text for each
+  native language, and fall back to English where a translation is missing (see FORMAT.md).
+
+Word cards stay in one language: a German card shows German translations and meanings only. If a
+card's example sentence has no German translation, the sentence is shown alone. All 5,000 words
+per language have a German gloss.
+
+To add a string to the interface, write it in SwiftUI as usual, or as `String(localized:)` when
+it is passed around as a `String`, then add its German translation to the String Catalog in Xcode.
+To try the German interface, launch with `-AppleLanguages "(de)"`, and add `-nativeLanguage de` to
+switch the content.
+
 ## Running
 
 Open `Fremd.xcodeproj` in Xcode 27.3 or later and run the `Fremd` scheme. The deployment target
@@ -29,6 +48,7 @@ Debug builds accept these launch arguments, which can be set in the scheme or pa
 | `-onboarding` | show onboarding again |
 | `-screen words\|grammar\|usage\|progress` | open on that tab |
 | `-screen review\|lesson\|reader\|listen` | open a session straight away |
+| `-screen settings` | open Settings |
 | `-lesson N` | with `-screen lesson`, open the Nth lesson, counted from 0 |
 | `-step N` | open a lesson or quiz at step N |
 | `-reveal` | open review with the first card's answer showing |
@@ -90,9 +110,9 @@ exercise types are tagged, so new content types can ship without breaking older 
 
 | content | per language | made by |
 | --- | --- | --- |
-| word deck | 5,000 words with translations, gender, pronunciation and some examples | `Scripts/build_word_decks.py`, from `../languages/` |
-| grammar | 3 to 4 sample lessons (A1–A2) | written by hand |
-| usage | a news article, a book excerpt, a radio report and a podcast clip | written by hand, audio by `Scripts/make_audio.py` |
+| word deck | 5,000 words with English and German translations, gender, pronunciation and some examples | `Scripts/build_word_decks.py`, from `../languages/` |
+| grammar | 3 to 4 sample lessons (A1–A2), explained in English and German | written by hand |
+| usage | a news article, a book excerpt, a radio report and a podcast clip, with English and German translations | written by hand, audio by `Scripts/make_audio.py` |
 
 To rebuild the decks after the frequency lists or glosses change, run this from this folder:
 
@@ -100,7 +120,8 @@ To rebuild the decks after the frequency lists or glosses change, run this from 
 python3 -I Scripts/build_word_decks.py
 ```
 
-The translations come from English Wiktionary. The pipeline that extracts them is described in
+The English translations come from English Wiktionary and the German ones from German
+Wiktionary. The pipeline that extracts them is described in
 [`../languages/pipeline/README.md`](../languages/pipeline/README.md).
 
 ## Design
@@ -113,8 +134,8 @@ Headings use expanded black SF.
 
 ## Licenses and credits
 
-- The word lists and translations are CC BY-SA 4.0, built on wordfreq, OpenSubtitles and
-  Wiktionary. Settings › Sources shows the credit line.
+- The word lists and translations are CC BY-SA 4.0, built on wordfreq, OpenSubtitles and the
+  English and German Wiktionary. Settings › Sources shows the credit line.
 - The excerpts from *Don Quijote* (Cervantes), *Le Tour du monde en quatre-vingts jours* (Verne)
   and *Le avventure di Pinocchio* (Collodi) are in the public domain.
 - The news articles, radio reports and podcasts were written for Fremd. Their audio is read by

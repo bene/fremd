@@ -163,7 +163,7 @@ struct ReviewSessionView: View {
 
     private var subtitle: String? {
         guard let queue, !queue.isEmpty else { return nil }
-        return "\(queue.items.count) to go"
+        return String(localized: "\(queue.items.count) to go")
     }
 
     @ViewBuilder
@@ -365,8 +365,8 @@ struct RatingBar: View {
 
     private func hint(_ rating: FSRS.Rating) -> String {
         switch preview[rating] {
-        case .inSession?: "Shows the card again in a moment"
-        case let .days(d)?: "Next review in \(d) \(d == 1 ? "day" : "days")"
+        case .inSession?: String(localized: "Shows the card again in a moment")
+        case let .days(d)?: String(localized: "Next review in \(d) days")
         case nil: ""
         }
     }
@@ -400,12 +400,12 @@ private struct ReviewSummary: View {
                     if queue.reviewed > 0 || !queue.knownKeys.isEmpty {
                         Grid(alignment: .leading, horizontalSpacing: 16, verticalSpacing: 18) {
                             GridRow {
-                                stat("\(queue.reviewed)", "Answers")
-                                stat(Fmt.percent(queue.accuracy), "Recalled")
+                                stat("\(queue.reviewed)", String(localized: "Answers"))
+                                stat(Fmt.percent(queue.accuracy), String(localized: "Recalled"))
                             }
                             GridRow {
-                                stat("\(queue.learnedKeys.count)", "New words")
-                                stat("\(queue.knownKeys.count)", "Already known")
+                                stat("\(queue.learnedKeys.count)", String(localized: "New words"))
+                                stat("\(queue.knownKeys.count)", String(localized: "Already known"))
                             }
                         }
                         .card()

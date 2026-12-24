@@ -1,47 +1,83 @@
 {
-  "format": "fremd.grammar/1",
+  "format": "fremd.grammar/2",
   "id": "it.articles-gender",
   "language": "it",
-  "title": "Articles: il, lo, la, l’",
-  "summary": "Gender, and the article that depends on how the next word begins.",
+  "title": {
+    "en": "Articles: il, lo, la, l’",
+    "de": "Artikel: il, lo, la, l’"
+  },
+  "summary": {
+    "en": "Gender, and the article that depends on how the next word begins.",
+    "de": "Das Geschlecht und der Artikel, der davon abhängt, wie das nächste Wort beginnt."
+  },
   "level": "A1",
-  "unit": "First steps",
+  "unit": {
+    "en": "First steps",
+    "de": "Erste Schritte"
+  },
   "order": 1,
   "minutes": 6,
   "steps": [
     {
       "type": "explain",
-      "title": "Masculine and feminine",
-      "body": "Italian nouns are **masculine** (often ending in **-o**) or **feminine** (often **-a**). Nouns in **-e** can be either. The article depends on the gender and on how the noun begins.",
+      "title": {
+        "en": "Masculine and feminine",
+        "de": "Männlich und weiblich"
+      },
+      "body": {
+        "en": "Italian nouns are **masculine** (often ending in **-o**) or **feminine** (often **-a**). Nouns in **-e** can be either. The article depends on the gender and on how the noun begins.",
+        "de": "Italienische Nomen sind **männlich** (oft auf **-o**) oder **weiblich** (oft auf **-a**). Nomen auf **-e** können beides sein. Der Artikel hängt vom Geschlecht ab und davon, wie das Nomen beginnt."
+      },
       "table": {
         "columns": [
           "",
-          "the",
-          "a"
+          {
+            "en": "the",
+            "de": "der/die/das"
+          },
+          {
+            "en": "a",
+            "de": "ein/eine"
+          }
         ],
         "rows": [
           [
-            "masculine",
+            {
+              "en": "masculine",
+              "de": "männlich"
+            },
             "il libro",
             "un libro"
           ],
           [
-            "masc. + s + consonant, z, gn, ps",
+            {
+              "en": "masc. + s + consonant, z, gn, ps",
+              "de": "männl. + s + Konsonant, z, gn, ps"
+            },
             "lo studente",
             "uno studente"
           ],
           [
-            "masc. + vowel",
+            {
+              "en": "masc. + vowel",
+              "de": "männl. + Vokal"
+            },
             "l’amico",
             "un amico"
           ],
           [
-            "feminine",
+            {
+              "en": "feminine",
+              "de": "weiblich"
+            },
             "la casa",
             "una casa"
           ],
           [
-            "fem. + vowel",
+            {
+              "en": "fem. + vowel",
+              "de": "weibl. + Vokal"
+            },
             "l’isola",
             "un’isola"
           ]
@@ -51,47 +87,74 @@
     {
       "type": "choice",
       "prompt": "___ ragazzo è simpatico.",
-      "translation": "The boy is nice.",
+      "translation": {
+        "en": "The boy is nice.",
+        "de": "Der Junge ist nett."
+      },
       "options": [
         "Il",
         "Lo",
         "La"
       ],
       "answer": 0,
-      "explanation": "*Ragazzo* is masculine and starts with a plain consonant: **il ragazzo**."
+      "explanation": {
+        "en": "*Ragazzo* is masculine and starts with a plain consonant: **il ragazzo**.",
+        "de": "*Ragazzo* ist männlich und beginnt mit einem einfachen Konsonanten: **il ragazzo**."
+      }
     },
     {
       "type": "choice",
       "prompt": "___ zaino è pesante.",
-      "translation": "The backpack is heavy.",
+      "translation": {
+        "en": "The backpack is heavy.",
+        "de": "Der Rucksack ist schwer."
+      },
       "options": [
         "Il",
         "Lo",
         "L’"
       ],
       "answer": 1,
-      "explanation": "Masculine nouns starting with **z** take **lo**."
+      "explanation": {
+        "en": "Masculine nouns starting with **z** take **lo**.",
+        "de": "Männliche Nomen, die mit **z** beginnen, bekommen **lo**."
+      }
     },
     {
       "type": "choice",
       "prompt": "Ho ___ idea!",
-      "translation": "I have an idea!",
+      "translation": {
+        "en": "I have an idea!",
+        "de": "Ich habe eine Idee!"
+      },
       "options": [
         "un",
         "una",
         "un’"
       ],
       "answer": 2,
-      "explanation": "*Idea* is feminine and starts with a vowel: **un’idea**. The apostrophe appears only with feminine nouns."
+      "explanation": {
+        "en": "*Idea* is feminine and starts with a vowel: **un’idea**. The apostrophe appears only with feminine nouns.",
+        "de": "*Idea* ist weiblich und beginnt mit einem Vokal: **un’idea**. Der Apostroph steht nur bei weiblichen Nomen."
+      }
     },
     {
       "type": "explain",
-      "title": "Plurals change too",
-      "body": "In the plural, **-o** becomes **-i** and **-a** becomes **-e**, and the articles change with them.",
+      "title": {
+        "en": "Plurals change too",
+        "de": "Auch der Plural ändert sich"
+      },
+      "body": {
+        "en": "In the plural, **-o** becomes **-i** and **-a** becomes **-e**, and the articles change with them.",
+        "de": "Im Plural wird **-o** zu **-i** und **-a** zu **-e**, und die Artikel ändern sich mit."
+      },
       "table": {
         "columns": [
           "Singular",
-          "Plural"
+          {
+            "en": "Plural",
+            "de": "Plural"
+          }
         ],
         "rows": [
           [
@@ -120,7 +183,10 @@
     },
     {
       "type": "match",
-      "prompt": "Match each noun with its article.",
+      "prompt": {
+        "en": "Match each noun with its article.",
+        "de": "Ordne jedem Nomen seinen Artikel zu."
+      },
       "pairs": [
         [
           "treno",
@@ -144,12 +210,21 @@
       "type": "cloze",
       "text": "[Gli] studenti sono in classe.",
       "hint": "i / gli / le",
-      "translation": "The students are in class.",
-      "explanation": "*Lo studente* becomes **gli studenti** in the plural."
+      "translation": {
+        "en": "The students are in class.",
+        "de": "Die Studenten sind im Unterricht."
+      },
+      "explanation": {
+        "en": "*Lo studente* becomes **gli studenti** in the plural.",
+        "de": "*Lo studente* wird im Plural zu **gli studenti**."
+      }
     },
     {
       "type": "order",
-      "prompt": "The house is very beautiful.",
+      "prompt": {
+        "en": "The house is very beautiful.",
+        "de": "Das Haus ist sehr schön."
+      },
       "answer": "La casa è molto bella.",
       "distractors": [
         "Il"
@@ -157,9 +232,15 @@
     },
     {
       "type": "truefalse",
-      "statement": "*Lo zio* (the uncle) is correct.",
+      "statement": {
+        "en": "*Lo zio* (the uncle) is correct.",
+        "de": "*Lo zio* (der Onkel) ist richtig."
+      },
       "answer": true,
-      "explanation": "Masculine nouns beginning with **z** take **lo**: *lo zio, lo zucchero*."
+      "explanation": {
+        "en": "Masculine nouns beginning with **z** take **lo**: *lo zio, lo zucchero*.",
+        "de": "Männliche Nomen, die mit **z** beginnen, bekommen **lo**: *lo zio, lo zucchero*."
+      }
     }
   ]
 }

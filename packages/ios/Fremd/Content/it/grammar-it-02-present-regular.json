@@ -1,18 +1,33 @@
 {
-  "format": "fremd.grammar/1",
+  "format": "fremd.grammar/2",
   "id": "it.present-regular",
   "language": "it",
-  "title": "Present tense: -are, -ere, -ire",
-  "summary": "Three verb families, plus the -isc- verbs.",
+  "title": {
+    "en": "Present tense: -are, -ere, -ire",
+    "de": "Präsens: -are, -ere, -ire"
+  },
+  "summary": {
+    "en": "Three verb families, plus the -isc- verbs.",
+    "de": "Drei Verbfamilien und dazu die Verben mit -isc-."
+  },
   "level": "A1",
-  "unit": "First steps",
+  "unit": {
+    "en": "First steps",
+    "de": "Erste Schritte"
+  },
   "order": 2,
   "minutes": 6,
   "steps": [
     {
       "type": "explain",
-      "title": "Three verb families",
-      "body": "Italian verbs end in **-are**, **-ere** or **-ire**. Drop the ending and add the one for the person.",
+      "title": {
+        "en": "Three verb families",
+        "de": "Drei Verbfamilien"
+      },
+      "body": {
+        "en": "Italian verbs end in **-are**, **-ere** or **-ire**. Drop the ending and add the one for the person.",
+        "de": "Italienische Verben enden auf **-are**, **-ere** oder **-ire**. Nimm die Endung weg und hänge die Endung für die Person an."
+      },
       "table": {
         "columns": [
           "",
@@ -59,36 +74,57 @@
           ]
         ]
       },
-      "tip": "The subject pronoun is usually left out: *Parlo italiano* means “I speak Italian”."
+      "tip": {
+        "en": "The subject pronoun is usually left out: *Parlo italiano* means “I speak Italian”.",
+        "de": "Das Subjektpronomen fällt meist weg: *Parlo italiano* heißt „Ich spreche Italienisch“."
+      }
     },
     {
       "type": "cloze",
       "text": "Io [parlo] con Marco.",
       "hint": "parlare",
-      "translation": "I’m talking to Marco."
+      "translation": {
+        "en": "I’m talking to Marco.",
+        "de": "Ich spreche mit Marco."
+      }
     },
     {
       "type": "choice",
       "prompt": "Noi ___ un caffè.",
-      "translation": "We’re having a coffee.",
+      "translation": {
+        "en": "We’re having a coffee.",
+        "de": "Wir trinken einen Kaffee."
+      },
       "options": [
         "prendiamo",
         "prendete",
         "prendono"
       ],
       "answer": 0,
-      "explanation": "With *noi*, every family ends in **-iamo**."
+      "explanation": {
+        "en": "With *noi*, every family ends in **-iamo**.",
+        "de": "Mit *noi* endet jede Familie auf **-iamo**."
+      }
     },
     {
       "type": "cloze",
       "text": "Tu [dormi] molto.",
       "hint": "dormire",
-      "translation": "You sleep a lot."
+      "translation": {
+        "en": "You sleep a lot.",
+        "de": "Du schläfst viel."
+      }
     },
     {
       "type": "explain",
-      "title": "Some -ire verbs add -isc-",
-      "body": "Many -ire verbs, like **capire** and **finire**, add **-isc-** in every form except *noi* and *voi*.",
+      "title": {
+        "en": "Some -ire verbs add -isc-",
+        "de": "Manche Verben auf -ire fügen -isc- ein"
+      },
+      "body": {
+        "en": "Many -ire verbs, like **capire** and **finire**, add **-isc-** in every form except *noi* and *voi*.",
+        "de": "Viele Verben auf -ire, etwa **capire** und **finire**, fügen in allen Formen außer *noi* und *voi* **-isc-** ein."
+      },
       "table": {
         "columns": [
           "",
@@ -124,17 +160,26 @@
       "examples": [
         {
           "text": "Capisco l’italiano.",
-          "translation": "I understand Italian."
+          "translation": {
+            "en": "I understand Italian.",
+            "de": "Ich verstehe Italienisch."
+          }
         },
         {
           "text": "Il film finisce alle dieci.",
-          "translation": "The film ends at ten."
+          "translation": {
+            "en": "The film ends at ten.",
+            "de": "Der Film endet um zehn."
+          }
         }
       ]
     },
     {
       "type": "match",
-      "prompt": "Match each subject with its form of scrivere.",
+      "prompt": {
+        "en": "Match each subject with its form of scrivere.",
+        "de": "Ordne jedem Subjekt seine Form von scrivere zu."
+      },
       "pairs": [
         [
           "io",
@@ -157,7 +202,10 @@
     {
       "type": "choice",
       "prompt": "Loro ___ in centro.",
-      "translation": "They live in the centre.",
+      "translation": {
+        "en": "They live in the centre.",
+        "de": "Sie wohnen im Zentrum."
+      },
       "options": [
         "abitano",
         "abitate",
@@ -167,7 +215,10 @@
     },
     {
       "type": "order",
-      "prompt": "Do you understand the question?",
+      "prompt": {
+        "en": "Do you understand the question?",
+        "de": "Verstehst du die Frage?"
+      },
       "answer": "Capisci la domanda?",
       "distractors": [
         "capite"
@@ -177,7 +228,10 @@
       "type": "cloze",
       "text": "Voi [leggete] il giornale?",
       "hint": "leggere",
-      "translation": "Do you all read the newspaper?"
+      "translation": {
+        "en": "Do you all read the newspaper?",
+        "de": "Lest ihr die Zeitung?"
+      }
     }
   ]
 }

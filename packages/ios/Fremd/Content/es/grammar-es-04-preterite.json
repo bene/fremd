@@ -1,18 +1,33 @@
 {
-  "format": "fremd.grammar/1",
+  "format": "fremd.grammar/2",
   "id": "es.preterite",
   "language": "es",
-  "title": "The preterite: what happened",
-  "summary": "Talk about finished actions: yesterday, last week, in 2019.",
+  "title": {
+    "en": "The preterite: what happened",
+    "de": "Das Preterito indefinido: was geschah"
+  },
+  "summary": {
+    "en": "Talk about finished actions: yesterday, last week, in 2019.",
+    "de": "Über abgeschlossene Handlungen sprechen: gestern, letzte Woche, 2019."
+  },
   "level": "A2",
-  "unit": "Talking about the past",
+  "unit": {
+    "en": "Talking about the past",
+    "de": "Über die Vergangenheit sprechen"
+  },
   "order": 4,
   "minutes": 7,
   "steps": [
     {
       "type": "explain",
-      "title": "Finished actions",
-      "body": "The **pretérito indefinido** tells what happened at a definite moment in the past: *ayer, el lunes, en 2019*. Regular verbs take these endings.",
+      "title": {
+        "en": "Finished actions",
+        "de": "Abgeschlossene Handlungen"
+      },
+      "body": {
+        "en": "The **pretérito indefinido** tells what happened at a definite moment in the past: *ayer, el lunes, en 2019*. Regular verbs take these endings.",
+        "de": "Das **pretérito indefinido** sagt, was zu einem bestimmten Zeitpunkt in der Vergangenheit geschah: *ayer, el lunes, en 2019*. Regelmäßige Verben bekommen diese Endungen."
+      },
       "table": {
         "columns": [
           "",
@@ -59,18 +74,27 @@
           ]
         ]
       },
-      "tip": "The accent matters: *hablo* is “I speak”, *habló* is “he spoke”."
+      "tip": {
+        "en": "The accent matters: *hablo* is “I speak”, *habló* is “he spoke”.",
+        "de": "Der Akzent zählt: *hablo* heißt „ich spreche“, *habló* heißt „er sprach“."
+      }
     },
     {
       "type": "cloze",
       "text": "Ayer [hablé] con mi madre.",
       "hint": "hablar (yo)",
-      "translation": "Yesterday I spoke with my mother."
+      "translation": {
+        "en": "Yesterday I spoke with my mother.",
+        "de": "Gestern habe ich mit meiner Mutter gesprochen."
+      }
     },
     {
       "type": "choice",
       "prompt": "El lunes ellos ___ en un restaurante.",
-      "translation": "On Monday they ate in a restaurant.",
+      "translation": {
+        "en": "On Monday they ate in a restaurant.",
+        "de": "Am Montag haben sie in einem Restaurant gegessen."
+      },
       "options": [
         "comen",
         "comieron",
@@ -82,12 +106,21 @@
       "type": "cloze",
       "text": "¿[Viviste] en Londres?",
       "hint": "vivir (tú)",
-      "translation": "Did you live in London?"
+      "translation": {
+        "en": "Did you live in London?",
+        "de": "Hast du in London gewohnt?"
+      }
     },
     {
       "type": "explain",
-      "title": "Three irregulars you'll need",
-      "body": "**Ir** and **ser** share the same forms in the preterite; the context tells them apart. **Hacer** changes its stem.",
+      "title": {
+        "en": "Three irregulars you'll need",
+        "de": "Drei unregelmäßige Verben, die du brauchst"
+      },
+      "body": {
+        "en": "**Ir** and **ser** share the same forms in the preterite; the context tells them apart. **Hacer** changes its stem.",
+        "de": "**Ir** und **ser** haben im Preterito dieselben Formen; der Zusammenhang zeigt, welches gemeint ist. **Hacer** ändert seinen Stamm."
+      },
       "table": {
         "columns": [
           "",
@@ -130,33 +163,51 @@
       "examples": [
         {
           "text": "Fuimos a la playa.",
-          "translation": "We went to the beach."
+          "translation": {
+            "en": "We went to the beach.",
+            "de": "Wir sind an den Strand gefahren."
+          }
         },
         {
           "text": "Fue un día increíble.",
-          "translation": "It was an amazing day."
+          "translation": {
+            "en": "It was an amazing day.",
+            "de": "Es war ein fantastischer Tag."
+          }
         },
         {
           "text": "¿Qué hiciste el fin de semana?",
-          "translation": "What did you do at the weekend?"
+          "translation": {
+            "en": "What did you do at the weekend?",
+            "de": "Was hast du am Wochenende gemacht?"
+          }
         }
       ]
     },
     {
       "type": "choice",
       "prompt": "El año pasado ___ a Italia.",
-      "translation": "Last year I went to Italy.",
+      "translation": {
+        "en": "Last year I went to Italy.",
+        "de": "Letztes Jahr bin ich nach Italien gefahren."
+      },
       "options": [
         "fui",
         "fue",
         "voy"
       ],
       "answer": 0,
-      "explanation": "*Ir*, first person: **fui**."
+      "explanation": {
+        "en": "*Ir*, first person: **fui**.",
+        "de": "*Ir*, erste Person: **fui**."
+      }
     },
     {
       "type": "match",
-      "prompt": "Match each subject with its form of hacer.",
+      "prompt": {
+        "en": "Match each subject with its form of hacer.",
+        "de": "Ordne jedem Subjekt seine Form von hacer zu."
+      },
       "pairs": [
         [
           "yo",
@@ -178,7 +229,10 @@
     },
     {
       "type": "order",
-      "prompt": "Last night we watched a film.",
+      "prompt": {
+        "en": "Last night we watched a film.",
+        "de": "Gestern Abend haben wir einen Film gesehen."
+      },
       "answer": "Anoche vimos una película.",
       "distractors": [
         "vemos"
@@ -186,9 +240,15 @@
     },
     {
       "type": "truefalse",
-      "statement": "*Comió* means “I ate”.",
+      "statement": {
+        "en": "*Comió* means “I ate”.",
+        "de": "*Comió* heißt „ich aß“."
+      },
       "answer": false,
-      "explanation": "*Comió* is “he, she or you (formal) ate”. “I ate” is **comí**."
+      "explanation": {
+        "en": "*Comió* is “he, she or you (formal) ate”. “I ate” is **comí**.",
+        "de": "*Comió* heißt „er, sie oder Sie (höflich) aß“. „Ich aß“ ist **comí**."
+      }
     }
   ]
 }

@@ -1,60 +1,99 @@
 {
-  "format": "fremd.usage/1",
+  "format": "fremd.usage/2",
   "id": "es.news-domingos-sin-coches",
   "language": "es",
   "kind": "text",
   "genre": "news",
   "title": "Domingos sin coches",
-  "summary": "A city closes its centre to cars on Sundays. Not everyone is happy about it.",
+  "summary": {
+    "en": "A city closes its centre to cars on Sundays. Not everyone is happy about it.",
+    "de": "Eine Stadt sperrt sonntags ihr Zentrum für Autos. Nicht alle sind darüber glücklich."
+  },
   "level": "A2",
   "minutes": 3,
   "published": "2026-12-18",
   "source": {
-    "name": "Fremd sample article",
-    "license": "Written for Fremd"
+    "name": {
+      "en": "Fremd sample article",
+      "de": "Fremd-Beispielartikel"
+    },
+    "license": {
+      "en": "Written for Fremd",
+      "de": "Für Fremd geschrieben"
+    }
   },
   "segments": [
     {
       "text": "Desde este mes, el centro de Puerto Claro está cerrado a los coches todos los domingos, de nueve de la mañana a nueve de la noche. El ayuntamiento quiere reducir el ruido y la contaminación, y dar más espacio a los peatones y a las bicicletas.",
-      "translation": "Since this month, the centre of Puerto Claro has been closed to cars every Sunday, from nine in the morning to nine at night. The city council wants to cut noise and pollution and give more space to pedestrians and bicycles."
+      "translation": {
+        "en": "Since this month, the centre of Puerto Claro has been closed to cars every Sunday, from nine in the morning to nine at night. The city council wants to cut noise and pollution and give more space to pedestrians and bicycles.",
+        "de": "Seit diesem Monat ist das Zentrum von Puerto Claro jeden Sonntag von neun Uhr morgens bis neun Uhr abends für Autos gesperrt. Die Stadtverwaltung will Lärm und Abgase verringern und Fußgängern und Radfahrern mehr Platz geben."
+      }
     },
     {
       "text": "El primer domingo, miles de personas pasearon por las calles principales. Hubo mercados, música en las plazas y actividades para niños. «Es la primera vez que mis hijos montan en bici por aquí sin miedo», explica Marta, una vecina del barrio antiguo.",
-      "translation": "On the first Sunday, thousands of people strolled through the main streets. There were markets, music in the squares and activities for children. “It's the first time my kids have ridden their bikes here without being scared,” says Marta, who lives in the old quarter."
+      "translation": {
+        "en": "On the first Sunday, thousands of people strolled through the main streets. There were markets, music in the squares and activities for children. “It's the first time my kids have ridden their bikes here without being scared,” says Marta, who lives in the old quarter.",
+        "de": "Am ersten Sonntag schlenderten Tausende Menschen durch die Hauptstraßen. Es gab Märkte, Musik auf den Plätzen und Aktivitäten für Kinder. „Es ist das erste Mal, dass meine Kinder hier ohne Angst Fahrrad fahren“, sagt Marta, die in der Altstadt wohnt."
+      }
     },
     {
       "text": "Pero no todos están contentos. Algunos comerciantes dicen que venden menos porque sus clientes no pueden aparcar cerca. El ayuntamiento responde que los autobuses son gratis los domingos y que va a abrir dos aparcamientos nuevos en las afueras.",
-      "translation": "But not everyone is happy. Some shopkeepers say they're selling less because their customers can't park nearby. The council replies that buses are free on Sundays and that it will open two new car parks on the outskirts."
+      "translation": {
+        "en": "But not everyone is happy. Some shopkeepers say they're selling less because their customers can't park nearby. The council replies that buses are free on Sundays and that it will open two new car parks on the outskirts.",
+        "de": "Doch nicht alle sind zufrieden. Einige Ladenbesitzer sagen, sie verkaufen weniger, weil ihre Kunden in der Nähe nicht parken können. Die Stadt antwortet, dass die Busse sonntags kostenlos sind und dass sie am Stadtrand zwei neue Parkplätze eröffnen wird."
+      }
     },
     {
       "text": "La medida es una prueba de seis meses. En junio, los vecinos van a votar si quieren continuar.",
-      "translation": "The measure is a six-month trial. In June, residents will vote on whether to keep it."
+      "translation": {
+        "en": "The measure is a six-month trial. In June, residents will vote on whether to keep it.",
+        "de": "Die Maßnahme ist ein sechsmonatiger Versuch. Im Juni stimmen die Anwohner darüber ab, ob sie bleibt."
+      }
     }
   ],
   "glossary": [
     {
       "term": "el ayuntamiento",
-      "meaning": "city council"
+      "meaning": {
+        "en": "city council",
+        "de": "Stadtverwaltung"
+      }
     },
     {
       "term": "el peatón",
-      "meaning": "pedestrian"
+      "meaning": {
+        "en": "pedestrian",
+        "de": "Fußgänger"
+      }
     },
     {
       "term": "el comerciante",
-      "meaning": "shopkeeper"
+      "meaning": {
+        "en": "shopkeeper",
+        "de": "Ladenbesitzer"
+      }
     },
     {
       "term": "aparcar",
-      "meaning": "to park"
+      "meaning": {
+        "en": "to park",
+        "de": "parken"
+      }
     },
     {
       "term": "las afueras",
-      "meaning": "the outskirts"
+      "meaning": {
+        "en": "the outskirts",
+        "de": "der Stadtrand"
+      }
     },
     {
       "term": "la medida",
-      "meaning": "measure"
+      "meaning": {
+        "en": "measure",
+        "de": "Maßnahme"
+      }
     }
   ],
   "quiz": [
@@ -67,7 +106,10 @@
         "Los fines de semana"
       ],
       "answer": 1,
-      "explanation": "«…cerrado a los coches **todos los domingos**»."
+      "explanation": {
+        "en": "«…cerrado a los coches **todos los domingos**».",
+        "de": "„…für Autos gesperrt, **jeden Sonntag**“."
+      }
     },
     {
       "type": "truefalse",
@@ -88,15 +130,27 @@
       "type": "truefalse",
       "statement": "La medida ya es definitiva.",
       "answer": false,
-      "explanation": "It's a six-month trial (*una prueba de seis meses*), and residents vote in June."
+      "explanation": {
+        "en": "It's a six-month trial (*una prueba de seis meses*), and residents vote in June.",
+        "de": "Es ist ein sechsmonatiger Versuch (*una prueba de seis meses*), und im Juni stimmen die Anwohner ab."
+      }
     },
     {
       "type": "choice",
       "prompt": "¿Qué significa «sin miedo»?",
       "options": [
-        "without fear",
-        "without money",
-        "with friends"
+        {
+          "en": "without fear",
+          "de": "ohne Angst"
+        },
+        {
+          "en": "without money",
+          "de": "ohne Geld"
+        },
+        {
+          "en": "with friends",
+          "de": "mit Freunden"
+        }
       ],
       "answer": 0
     }

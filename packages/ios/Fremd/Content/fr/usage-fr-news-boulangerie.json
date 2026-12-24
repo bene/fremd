@@ -1,60 +1,99 @@
 {
-  "format": "fremd.usage/1",
+  "format": "fremd.usage/2",
   "id": "fr.news-boulangerie",
   "language": "fr",
   "kind": "text",
   "genre": "news",
   "title": "La boulangerie qui ne jette plus rien",
-  "summary": "A baker finds a second life for yesterday’s bread.",
+  "summary": {
+    "en": "A baker finds a second life for yesterday’s bread.",
+    "de": "Eine Bäckerin findet für das Brot von gestern ein zweites Leben."
+  },
   "level": "B1",
   "minutes": 3,
   "published": "2026-12-16",
   "source": {
-    "name": "Fremd sample article",
-    "license": "Written for Fremd"
+    "name": {
+      "en": "Fremd sample article",
+      "de": "Fremd-Beispielartikel"
+    },
+    "license": {
+      "en": "Written for Fremd",
+      "de": "Für Fremd geschrieben"
+    }
   },
   "segments": [
     {
       "text": "À Bellerive, petite ville de quatre mille habitants, la boulangerie de Sophie Martin ne jette plus un seul morceau de pain. Depuis septembre, tout ce qui n’est pas vendu le soir trouve une deuxième vie.",
-      "translation": "In Bellerive, a small town of four thousand people, Sophie Martin’s bakery no longer throws away a single piece of bread. Since September, everything left unsold in the evening gets a second life."
+      "translation": {
+        "en": "In Bellerive, a small town of four thousand people, Sophie Martin’s bakery no longer throws away a single piece of bread. Since September, everything left unsold in the evening gets a second life.",
+        "de": "In Bellerive, einer Kleinstadt mit viertausend Einwohnern, wirft die Bäckerei von Sophie Martin kein einziges Stück Brot mehr weg. Seit September bekommt alles, was abends übrig bleibt, ein zweites Leben."
+      }
     },
     {
       "text": "Le matin, les baguettes de la veille deviennent du pain perdu, vendu à moitié prix. Le reste part chaque soir à l’épicerie solidaire du quartier, qui le distribue gratuitement.",
-      "translation": "In the morning, the previous day’s baguettes become French toast, sold at half price. The rest goes every evening to the neighbourhood’s community grocery, which hands it out for free."
+      "translation": {
+        "en": "In the morning, the previous day’s baguettes become French toast, sold at half price. The rest goes every evening to the neighbourhood’s community grocery, which hands it out for free.",
+        "de": "Morgens werden die Baguettes vom Vortag zu Arme Ritter, die zum halben Preis verkauft werden. Der Rest geht jeden Abend an den Sozialladen des Viertels, der ihn kostenlos verteilt."
+      }
     },
     {
       "text": "« Avant, je jetais presque dix kilos de pain par semaine. Ça me faisait mal au cœur », raconte la boulangère. Ses clients ont tout de suite adoré l’idée, et certains viennent maintenant exprès pour le pain perdu.",
-      "translation": "“Before, I threw away almost ten kilos of bread a week. It broke my heart,” the baker says. Her customers loved the idea straight away, and some now come specially for the French toast."
+      "translation": {
+        "en": "“Before, I threw away almost ten kilos of bread a week. It broke my heart,” the baker says. Her customers loved the idea straight away, and some now come specially for the French toast.",
+        "de": "„Früher habe ich fast zehn Kilo Brot pro Woche weggeworfen. Das hat mir das Herz gebrochen“, sagt die Bäckerin. Ihre Kundschaft war von der Idee sofort begeistert, und manche kommen jetzt extra wegen der Armen Ritter."
+      }
     },
     {
       "text": "D’autres commerçants de la ville veulent suivre l’exemple : le marchand de fruits et légumes prépare déjà des soupes avec les légumes un peu abîmés.",
-      "translation": "Other shopkeepers in town want to follow her lead: the greengrocer is already making soups from slightly bruised vegetables."
+      "translation": {
+        "en": "Other shopkeepers in town want to follow her lead: the greengrocer is already making soups from slightly bruised vegetables.",
+        "de": "Andere Geschäftsleute im Ort wollen es ihr nachmachen: Der Obst- und Gemüsehändler kocht schon Suppen aus leicht angeschlagenem Gemüse."
+      }
     }
   ],
   "glossary": [
     {
       "term": "jeter",
-      "meaning": "to throw away"
+      "meaning": {
+        "en": "to throw away",
+        "de": "wegwerfen"
+      }
     },
     {
       "term": "la veille",
-      "meaning": "the day before"
+      "meaning": {
+        "en": "the day before",
+        "de": "der Vortag"
+      }
     },
     {
       "term": "le pain perdu",
-      "meaning": "French toast"
+      "meaning": {
+        "en": "French toast",
+        "de": "Arme Ritter"
+      }
     },
     {
       "term": "à moitié prix",
-      "meaning": "at half price"
+      "meaning": {
+        "en": "at half price",
+        "de": "zum halben Preis"
+      }
     },
     {
       "term": "exprès",
-      "meaning": "on purpose, specially"
+      "meaning": {
+        "en": "on purpose, specially",
+        "de": "extra, eigens"
+      }
     },
     {
       "term": "abîmé",
-      "meaning": "damaged, bruised"
+      "meaning": {
+        "en": "damaged, bruised",
+        "de": "beschädigt, angeschlagen"
+      }
     }
   ],
   "quiz": [
@@ -72,7 +111,10 @@
       "type": "truefalse",
       "statement": "L’épicerie solidaire vend le pain à moitié prix.",
       "answer": false,
-      "explanation": "The community grocery gives it away (*gratuitement*); it’s the French toast that’s half price."
+      "explanation": {
+        "en": "The community grocery gives it away (*gratuitement*); it’s the French toast that’s half price.",
+        "de": "Der Sozialladen verschenkt es (*gratuitement*); die Armen Ritter kosten den halben Preis."
+      }
     },
     {
       "type": "choice",

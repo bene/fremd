@@ -1,73 +1,118 @@
 {
-  "format": "fremd.usage/1",
+  "format": "fremd.usage/2",
   "id": "es.book-quijote",
   "language": "es",
   "kind": "text",
   "genre": "book",
   "title": "En un lugar de la Mancha",
-  "summary": "The opening of Don Quijote: a country gentleman, his meals and his household.",
+  "summary": {
+    "en": "The opening of Don Quijote: a country gentleman, his meals and his household.",
+    "de": "Der Anfang des Don Quijote: ein Landedelmann, seine Mahlzeiten und sein Haushalt."
+  },
   "level": "C1",
   "minutes": 4,
   "source": {
     "name": "Don Quijote de la Mancha",
     "author": "Miguel de Cervantes",
     "year": 1605,
-    "license": "Public domain, modern spelling"
+    "license": {
+      "en": "Public domain, modern spelling",
+      "de": "Gemeinfrei, moderne Schreibung"
+    }
   },
   "segments": [
     {
       "text": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor.",
-      "translation": "In a village of La Mancha, whose name I do not care to remember, there lived not long ago a gentleman of the kind who keep a lance in the rack, an old shield, a skinny nag and a racing greyhound."
+      "translation": {
+        "en": "In a village of La Mancha, whose name I do not care to remember, there lived not long ago a gentleman of the kind who keep a lance in the rack, an old shield, a skinny nag and a racing greyhound.",
+        "de": "In einem Dorf der Mancha, an dessen Namen ich mich nicht erinnern will, lebte vor nicht langer Zeit ein Edelmann von jener Sorte, die eine Lanze im Ständer, einen alten Schild, einen dürren Klepper und einen Windhund für die Jagd halten."
+      }
     },
     {
       "text": "Una olla de algo más vaca que carnero, salpicón las más noches, duelos y quebrantos los sábados, lentejas los viernes, algún palomino de añadidura los domingos, consumían las tres partes de su hacienda.",
-      "translation": "A stew with more beef than mutton, cold minced meat most nights, eggs and bacon on Saturdays, lentils on Fridays and a young pigeon as a treat on Sundays used up three quarters of his income."
+      "translation": {
+        "en": "A stew with more beef than mutton, cold minced meat most nights, eggs and bacon on Saturdays, lentils on Fridays and a young pigeon as a treat on Sundays used up three quarters of his income.",
+        "de": "Ein Eintopf mit mehr Rind als Hammel, an den meisten Abenden kaltes Hackfleisch, samstags Eier mit Speck, freitags Linsen und sonntags als Leckerbissen ein junges Täubchen verzehrten drei Viertel seiner Einkünfte."
+      }
     },
     {
       "text": "El resto de ella concluían sayo de velarte, calzas de velludo para las fiestas, con sus pantuflos de lo mismo, y los días de entresemana se honraba con su vellorí de lo más fino.",
-      "translation": "The rest went on a coat of fine cloth and velvet breeches for holidays, with slippers to match, and on weekdays he did himself proud in his best homespun."
+      "translation": {
+        "en": "The rest went on a coat of fine cloth and velvet breeches for holidays, with slippers to match, and on weekdays he did himself proud in his best homespun.",
+        "de": "Der Rest ging für einen Rock aus feinem Tuch und Samthosen für die Feiertage drauf, mit passenden Pantoffeln, und an Werktagen machte er in seinem besten selbstgewebten Tuch eine gute Figur."
+      }
     },
     {
       "text": "Tenía en su casa una ama que pasaba de los cuarenta, y una sobrina que no llegaba a los veinte, y un mozo de campo y plaza, que así ensillaba el rocín como tomaba la podadera.",
-      "translation": "In his house lived a housekeeper past forty, a niece not yet twenty, and a lad for the field and the market, who saddled the nag as readily as he wielded the pruning hook."
+      "translation": {
+        "en": "In his house lived a housekeeper past forty, a niece not yet twenty, and a lad for the field and the market, who saddled the nag as readily as he wielded the pruning hook.",
+        "de": "In seinem Haus lebten eine Haushälterin über vierzig, eine Nichte, die noch keine zwanzig war, und ein Knecht für Feld und Markt, der den Klepper ebenso gut sattelte, wie er die Gartenschere führte."
+      }
     },
     {
       "text": "Frisaba la edad de nuestro hidalgo con los cincuenta años; era de complexión recia, seco de carnes, enjuto de rostro, gran madrugador y amigo de la caza.",
-      "translation": "Our gentleman was getting on for fifty; he was of sturdy build, lean of body, gaunt of face, a great early riser and fond of hunting."
+      "translation": {
+        "en": "Our gentleman was getting on for fifty; he was of sturdy build, lean of body, gaunt of face, a great early riser and fond of hunting.",
+        "de": "Unser Edelmann ging auf die fünfzig zu; er war von kräftigem Wuchs, hager am Leib, schmal im Gesicht, ein großer Frühaufsteher und ein Freund der Jagd."
+      }
     }
   ],
   "glossary": [
     {
       "term": "el hidalgo",
-      "meaning": "minor nobleman, gentleman"
+      "meaning": {
+        "en": "minor nobleman, gentleman",
+        "de": "niederer Adliger, Edelmann"
+      }
     },
     {
       "term": "el rocín",
-      "meaning": "nag, old horse"
+      "meaning": {
+        "en": "nag, old horse",
+        "de": "Klepper, alter Gaul"
+      }
     },
     {
       "term": "el galgo",
-      "meaning": "greyhound"
+      "meaning": {
+        "en": "greyhound",
+        "de": "Windhund"
+      }
     },
     {
       "term": "la olla",
-      "meaning": "stew, pot"
+      "meaning": {
+        "en": "stew, pot",
+        "de": "Eintopf, Topf"
+      }
     },
     {
       "term": "las lentejas",
-      "meaning": "lentils"
+      "meaning": {
+        "en": "lentils",
+        "de": "Linsen"
+      }
     },
     {
       "term": "la sobrina",
-      "meaning": "niece"
+      "meaning": {
+        "en": "niece",
+        "de": "Nichte"
+      }
     },
     {
       "term": "madrugador",
-      "meaning": "early riser"
+      "meaning": {
+        "en": "early riser",
+        "de": "Frühaufsteher"
+      }
     },
     {
       "term": "la caza",
-      "meaning": "hunting"
+      "meaning": {
+        "en": "hunting",
+        "de": "Jagd"
+      }
     }
   ],
   "quiz": [
@@ -96,7 +141,10 @@
       "type": "truefalse",
       "statement": "En la casa vive una sobrina de unos treinta años.",
       "answer": false,
-      "explanation": "The niece *no llegaba a los veinte*: she wasn't yet twenty."
+      "explanation": {
+        "en": "The niece *no llegaba a los veinte*: she wasn't yet twenty.",
+        "de": "Die Nichte *no llegaba a los veinte*: Sie war noch keine zwanzig."
+      }
     },
     {
       "type": "choice",
@@ -112,7 +160,10 @@
       "type": "truefalse",
       "statement": "Al hidalgo le gusta levantarse temprano.",
       "answer": true,
-      "explanation": "He's a *gran madrugador*: a great early riser."
+      "explanation": {
+        "en": "He's a *gran madrugador*: a great early riser.",
+        "de": "Er ist ein *gran madrugador*: ein großer Frühaufsteher."
+      }
     }
   ]
 }

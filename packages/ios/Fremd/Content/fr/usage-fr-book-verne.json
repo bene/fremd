@@ -1,65 +1,104 @@
 {
-  "format": "fremd.usage/1",
+  "format": "fremd.usage/2",
   "id": "fr.book-verne",
   "language": "fr",
   "kind": "text",
   "genre": "book",
   "title": "Phileas Fogg, gentleman énigmatique",
-  "summary": "The opening of Around the World in Eighty Days: who is Phileas Fogg?",
+  "summary": {
+    "en": "The opening of Around the World in Eighty Days: who is Phileas Fogg?",
+    "de": "Der Anfang von „In achtzig Tagen um die Welt“: Wer ist Phileas Fogg?"
+  },
   "level": "C1",
   "minutes": 4,
   "source": {
     "name": "Le Tour du monde en quatre-vingts jours",
     "author": "Jules Verne",
     "year": 1872,
-    "license": "Public domain"
+    "license": {
+      "en": "Public domain",
+      "de": "Gemeinfrei"
+    }
   },
   "segments": [
     {
       "text": "En l’année 1872, la maison portant le numéro 7 de Saville-row, Burlington Gardens — maison dans laquelle Sheridan mourut en 1814 —, était habitée par Phileas Fogg, esq., l’un des membres les plus singuliers et les plus remarqués du Reform-Club de Londres, bien qu’il semblât prendre à tâche de ne rien faire qui pût attirer l’attention.",
-      "translation": "In the year 1872, the house at number 7 Saville Row, Burlington Gardens — the house in which Sheridan died in 1814 — was home to Phileas Fogg, Esq., one of the most peculiar and most noticed members of the Reform Club in London, although he seemed to make a point of doing nothing that might attract attention."
+      "translation": {
+        "en": "In the year 1872, the house at number 7 Saville Row, Burlington Gardens — the house in which Sheridan died in 1814 — was home to Phileas Fogg, Esq., one of the most peculiar and most noticed members of the Reform Club in London, although he seemed to make a point of doing nothing that might attract attention.",
+        "de": "Im Jahr 1872 wohnte im Haus Nummer 7 der Saville Row, Burlington Gardens – dem Haus, in dem Sheridan 1814 starb – Phileas Fogg, Esq., eines der eigentümlichsten und auffälligsten Mitglieder des Reform Club in London, obwohl er peinlich darauf bedacht schien, nichts zu tun, was Aufsehen erregen könnte."
+      }
     },
     {
       "text": "À l’un des plus grands orateurs qui honorent l’Angleterre, succédait donc ce Phileas Fogg, personnage énigmatique, dont on ne savait rien, sinon que c’était un fort galant homme et l’un des plus beaux gentlemen de la haute société anglaise.",
-      "translation": "So one of the greatest orators to honour England was followed by this Phileas Fogg, an enigmatic figure of whom nothing was known except that he was a most courteous man and one of the finest gentlemen of English high society."
+      "translation": {
+        "en": "So one of the greatest orators to honour England was followed by this Phileas Fogg, an enigmatic figure of whom nothing was known except that he was a most courteous man and one of the finest gentlemen of English high society.",
+        "de": "So folgte auf einen der größten Redner, die England Ehre machten, dieser Phileas Fogg, eine rätselhafte Gestalt, von der man nichts wusste, außer dass er ein äußerst höflicher Mann und einer der feinsten Gentlemen der englischen Oberschicht war."
+      }
     },
     {
       "text": "On disait qu’il ressemblait à Byron — par la tête, car il était irréprochable quant aux pieds —, mais un Byron à moustaches et à favoris, un Byron impassible, qui aurait vécu mille ans sans vieillir.",
-      "translation": "People said he looked like Byron — in the head, for he was faultless as to the feet — but a Byron with a moustache and sideburns, an impassive Byron who could have lived a thousand years without ageing."
+      "translation": {
+        "en": "People said he looked like Byron — in the head, for he was faultless as to the feet — but a Byron with a moustache and sideburns, an impassive Byron who could have lived a thousand years without ageing.",
+        "de": "Man sagte, er sehe Byron ähnlich – am Kopf, denn an den Füßen war er tadellos –, aber ein Byron mit Schnurrbart und Koteletten, ein unerschütterlicher Byron, der tausend Jahre hätte leben können, ohne zu altern."
+      }
     },
     {
       "text": "Anglais, à coup sûr, Phileas Fogg n’était peut-être pas Londonner. On ne l’avait jamais vu ni à la Bourse, ni à la Banque, ni dans aucun des comptoirs de la Cité.",
-      "translation": "English he certainly was, but perhaps not a Londoner. He had never been seen at the Stock Exchange, nor at the Bank, nor in any of the counting houses of the City."
+      "translation": {
+        "en": "English he certainly was, but perhaps not a Londoner. He had never been seen at the Stock Exchange, nor at the Bank, nor in any of the counting houses of the City.",
+        "de": "Engländer war er gewiss, aber vielleicht kein Londoner. Man hatte ihn nie an der Börse gesehen, nicht in der Bank und in keinem der Kontore der City."
+      }
     }
   ],
   "glossary": [
     {
       "term": "habité",
-      "meaning": "lived in"
+      "meaning": {
+        "en": "lived in",
+        "de": "wohnte in"
+      }
     },
     {
       "term": "singulier",
-      "meaning": "peculiar, odd"
+      "meaning": {
+        "en": "peculiar, odd",
+        "de": "eigentümlich, seltsam"
+      }
     },
     {
       "term": "attirer l’attention",
-      "meaning": "to attract attention"
+      "meaning": {
+        "en": "to attract attention",
+        "de": "Aufsehen erregen"
+      }
     },
     {
       "term": "énigmatique",
-      "meaning": "mysterious"
+      "meaning": {
+        "en": "mysterious",
+        "de": "rätselhaft"
+      }
     },
     {
       "term": "ressembler à",
-      "meaning": "to look like"
+      "meaning": {
+        "en": "to look like",
+        "de": "ähnlich sehen"
+      }
     },
     {
       "term": "vieillir",
-      "meaning": "to grow old"
+      "meaning": {
+        "en": "to grow old",
+        "de": "altern"
+      }
     },
     {
       "term": "la Bourse",
-      "meaning": "stock exchange"
+      "meaning": {
+        "en": "stock exchange",
+        "de": "Börse"
+      }
     }
   ],
   "quiz": [
@@ -77,7 +116,10 @@
       "type": "truefalse",
       "statement": "Phileas Fogg aime attirer l’attention.",
       "answer": false,
-      "explanation": "He seemed to make a point of doing nothing that might attract attention."
+      "explanation": {
+        "en": "He seemed to make a point of doing nothing that might attract attention.",
+        "de": "Er schien peinlich darauf bedacht, nichts zu tun, was Aufsehen erregen könnte."
+      }
     },
     {
       "type": "choice",
@@ -98,7 +140,10 @@
         "Qu’il travaillait à la Banque"
       ],
       "answer": 0,
-      "explanation": "*dont on ne savait rien, sinon que…*: nothing was known except that he was a gentleman."
+      "explanation": {
+        "en": "*dont on ne savait rien, sinon que…*: nothing was known except that he was a gentleman.",
+        "de": "*dont on ne savait rien, sinon que…*: Man wusste nichts über ihn, außer dass er ein Gentleman war."
+      }
     }
   ]
 }

@@ -21,10 +21,10 @@ nonisolated struct FSRS: Sendable {
 
         var title: String {
             switch self {
-            case .again: "Again"
-            case .hard: "Hard"
-            case .good: "Good"
-            case .easy: "Easy"
+            case .again: String(localized: "Again")
+            case .hard: String(localized: "Hard")
+            case .good: String(localized: "Good")
+            case .easy: String(localized: "Easy")
             }
         }
     }
@@ -177,11 +177,12 @@ extension FSRS.Next {
     /// "Now", "1d", "12d", "3mo"
     var label: String {
         switch self {
-        case .inSession: return "Soon"
+        case .inSession: return String(localized: "Soon")
         case let .days(d):
-            if d < 30 { return "\(d)d" }
-            if d < 365 { return "\(Int((Double(d) / 30).rounded()))mo" }
-            return String(format: "%.1fy", Double(d) / 365)
+            if d < 30 { return String(localized: "\(d)d", comment: "Days until the next review, abbreviated") }
+            if d < 365 { return String(localized: "\(Int((Double(d) / 30).rounded()))mo", comment: "Months until the next review, abbreviated") }
+            let years = (Double(d) / 365).formatted(.number.precision(.fractionLength(1)))
+            return String(localized: "\(years)y", comment: "Years until the next review, abbreviated")
         }
     }
 }

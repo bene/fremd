@@ -16,7 +16,6 @@ final class ContentLibrary {
     private(set) var deck: [WordEntry] = []
     private(set) var grammar: [GrammarSession] = []
     private(set) var usage: [UsageItem] = []
-    private(set) var credit: String = ""
     private(set) var isLoaded = false
     private(set) var problems: [String] = []
 
@@ -47,7 +46,6 @@ final class ContentLibrary {
             let loaded = await Task.detached(priority: .userInitiated) { Loader.load(language) }.value
             guard !Task.isCancelled, language == self.language else { return }
             deck = loaded.deck?.words ?? []
-            credit = loaded.deck?.credit ?? ""
             grammar = loaded.grammar
             usage = loaded.usage
             problems = loaded.problems

@@ -30,7 +30,7 @@ struct ProgressScreen: View {
 
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 28) {
-                    ScreenHeader(title: "Progress", subtitle: subtitle(language: language, logs: myLogs))
+                    ScreenHeader(title: String(localized: "Progress"), subtitle: subtitle(language: language, logs: myLogs))
 
                     StreakCard(days: days, logs: logs)
 
@@ -39,12 +39,12 @@ struct ProgressScreen: View {
                     MinutesChart(logs: logs)
 
                     VStack(alignment: .leading, spacing: 12) {
-                        SectionTitle(title: "Vocabulary", detail: "\(Fmt.percent(stats.coverage)) coverage")
+                        SectionTitle(title: String(localized: "Vocabulary"), detail: String(localized: "\(Fmt.percent(stats.coverage)) coverage"))
                         VocabularyCard(cards: myCards, stats: stats)
                     }
 
                     VStack(alignment: .leading, spacing: 12) {
-                        SectionTitle(title: "Lessons and reading")
+                        SectionTitle(title: String(localized: "Lessons and reading"))
                         resultsCard(language: language)
                     }
                 }
@@ -58,8 +58,8 @@ struct ProgressScreen: View {
     }
 
     private func subtitle(language: Language, logs: [PracticeLog]) -> String {
-        guard let first = logs.first?.startedAt else { return "Your \(language.name) at a glance" }
-        return "Learning \(language.name) since \(first.formatted(.dateTime.day().month(.wide)))"
+        guard let first = logs.first?.startedAt else { return String(localized: "Your \(language.name) at a glance") }
+        return String(localized: "Learning \(language.name) since \(first.formatted(.dateTime.day().month(.wide)))")
     }
 
     private func resultsCard(language: Language) -> some View {
@@ -72,13 +72,13 @@ struct ProgressScreen: View {
 
         return VStack(spacing: 0) {
             resultRow(color: Theme.grammar, symbol: Part.grammar.symbol,
-                      title: "\(lessonBest.count) of \(library.grammar.count) lessons done",
-                      detail: lessonAverage.map { "Best scores average \(Fmt.percent($0))" } ?? "Start with the first lesson in Grammar",
+                      title: String(localized: "\(lessonBest.count) of \(library.grammar.count) lessons done"),
+                      detail: lessonAverage.map { String(localized: "Best scores average \(Fmt.percent($0))") } ?? String(localized: "Start with the first lesson in Grammar"),
                       fraction: library.grammar.isEmpty ? 0 : Double(lessonBest.count) / Double(library.grammar.count))
             Divider().overlay(Theme.line).padding(.leading, 62)
             resultRow(color: Theme.usage, symbol: "book.closed",
-                      title: "\(readCount) \(readCount == 1 ? "text" : "texts") read, \(heardCount) \(heardCount == 1 ? "clip" : "clips") heard",
-                      detail: quizAverage.map { "Quizzes average \(Fmt.percent($0))" } ?? "Quizzes follow every text and clip",
+                      title: String(localized: "\(readCount) texts read") + ", " + String(localized: "\(heardCount) clips heard"),
+                      detail: quizAverage.map { String(localized: "Quizzes average \(Fmt.percent($0))") } ?? String(localized: "Quizzes follow every text and clip"),
                       fraction: library.usage.isEmpty ? 0 : Double(readCount + heardCount) / Double(library.usage.count))
         }
         .background(Theme.surface, in: .rect(cornerRadius: 20, style: .continuous))
@@ -126,7 +126,7 @@ private struct StreakCard: View {
                         Text("\(current)")
                             .font(.stamp(size: 52))
                             .foregroundStyle(Theme.onInk)
-                        Text(current == 1 ? "day streak" : "day streak")
+                        Text(current == 1 ? "day streak" : "days in a row")
                             .font(.headline)
                             .foregroundStyle(Theme.onInk.opacity(0.75))
                     }
@@ -149,8 +149,8 @@ private struct StreakCard: View {
                 .frame(height: 7 * 14 + 6 * 3)
 
             HStack(spacing: 14) {
-                legend(Theme.plateYellow, "All goals met")
-                legend(Theme.onInk.opacity(0.3), "Practiced")
+                legend(Theme.plateYellow, String(localized: "All goals met"))
+                legend(Theme.onInk.opacity(0.3), String(localized: "Practiced"))
             }
             .font(.caption)
             .foregroundStyle(Theme.onInk.opacity(0.6))
@@ -239,16 +239,16 @@ private struct WeekOverview: View {
         let newLast = lastReviews.filter(\.wasNew).count
 
         VStack(alignment: .leading, spacing: 12) {
-            SectionTitle(title: "Last 7 days", detail: "vs. the week before")
+            SectionTitle(title: String(localized: "Last 7 days"), detail: String(localized: "vs. the week before"))
             Grid(alignment: .leading, horizontalSpacing: 16, verticalSpacing: 20) {
                 GridRow {
-                    tile("\(Int(thisMinutes))", "Minutes", change: thisMinutes - lastMinutes, hasPrevious: lastMinutes > 0) { "\(Int($0))" }
-                    tile("\(thisReviews.count)", "Cards answered", change: Double(thisReviews.count - lastReviews.count), hasPrevious: !lastReviews.isEmpty) { "\(Int($0))" }
+                    tile("\(Int(thisMinutes))", String(localized: "Minutes"), change: thisMinutes - lastMinutes, hasPrevious: lastMinutes > 0) { "\(Int($0))" }
+                    tile("\(thisReviews.count)", String(localized: "Cards answered"), change: Double(thisReviews.count - lastReviews.count), hasPrevious: !lastReviews.isEmpty) { "\(Int($0))" }
                 }
                 GridRow {
-                    tile("\(newThis)", "New words", change: Double(newThis - newLast), hasPrevious: newLast > 0) { "\(Int($0))" }
-                    tile(thisReviews.isEmpty ? "–" : Fmt.percent(recall(thisReviews)), "Recalled",
-                         change: (recall(thisReviews) - recall(lastReviews)) * 100, hasPrevious: !lastReviews.isEmpty && !thisReviews.isEmpty) { "\(Int($0)) pts" }
+                    tile("\(newThis)", String(localized: "New words"), change: Double(newThis - newLast), hasPrevious: newLast > 0) { "\(Int($0))" }
+                    tile(thisReviews.isEmpty ? "–" : Fmt.percent(recall(thisReviews)), String(localized: "Recalled"),
+                         change: (recall(thisReviews) - recall(lastReviews)) * 100, hasPrevious: !lastReviews.isEmpty && !thisReviews.isEmpty) { String(localized: "\(Int($0)) pts") }
                 }
             }
             .card()

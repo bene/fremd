@@ -81,10 +81,10 @@ struct TodayView: View {
     private func subtitle(now: Date, progress: DayProgress, doneToday: Bool) -> String {
         let date = now.formatted(.dateTime.day().month(.wide))
         let lead = "\(date) · \(library.language.name)"
-        if doneToday { return "\(lead) · every goal met" }
-        if progress.totalSeconds < 30 { return "\(lead) · ready when you are" }
+        if doneToday { return "\(lead) · " + String(localized: "every goal met") }
+        if progress.totalSeconds < 30 { return "\(lead) · " + String(localized: "ready when you are") }
         let left = progress.activeParts.reduce(0) { $0 + progress.remaining($1) }
-        return "\(lead) · \(Fmt.minutes(left)) to go"
+        return "\(lead) · " + String(localized: "\(Fmt.minutes(left)) to go")
     }
 
     // MARK: Main action
@@ -107,9 +107,9 @@ struct TodayView: View {
 
     private func verb(_ part: Part) -> String {
         switch part {
-        case .words: "Practice words"
-        case .grammar: "Continue grammar"
-        case .usage: nextUsage()?.isAudio == true ? "Listen" : "Read"
+        case .words: String(localized: "Practice words")
+        case .grammar: String(localized: "Continue grammar")
+        case .usage: nextUsage()?.isAudio == true ? String(localized: "Listen") : String(localized: "Read")
         }
     }
 
@@ -139,7 +139,7 @@ struct TodayView: View {
 
     private func partsList(_ progress: DayProgress) -> some View {
         VStack(alignment: .leading, spacing: 12) {
-            SectionTitle(title: "Today's practice")
+            SectionTitle(title: String(localized: "Today's practice"))
             VStack(spacing: 0) {
                 ForEach(Array(Part.allCases.enumerated()), id: \.element) { index, part in
                     Button {
@@ -163,13 +163,13 @@ struct TodayView: View {
         case .words:
             let mine = cards.filter { $0.language == library.language.rawValue }
             let stats = DeckStats(cards: mine, library: library, newPerDay: newPerDay)
-            if stats.sessionSize == 0 { return "All caught up · learn more anytime" }
-            return [stats.due > 0 ? "\(stats.due) due" : nil, stats.newAvailable > 0 ? "\(stats.newAvailable) new" : nil]
+            if stats.sessionSize == 0 { return String(localized: "All caught up · learn more anytime") }
+            return [stats.due > 0 ? String(localized: "\(stats.due) due") : nil, stats.newAvailable > 0 ? String(localized: "\(stats.newAvailable) new") : nil]
                 .compactMap { $0 }.joined(separator: " · ")
         case .grammar:
-            return nextLesson().map { "Next: \($0.title)" } ?? "No lessons yet"
+            return nextLesson().map { String(localized: "Next: \($0.title)") } ?? String(localized: "No lessons yet")
         case .usage:
-            return nextUsage().map { "\($0.genreName): \($0.title)" } ?? "Nothing to read yet"
+            return nextUsage().map { "\($0.genreName): \($0.title)" } ?? String(localized: "Nothing to read yet")
         }
     }
 
@@ -186,6 +186,7 @@ struct TodayView: View {
                 if pick >= 0 { session = .lesson(lessons[pick]) }
             case "reader": if let item = library.usage.first(where: { !$0.isAudio }) { session = .usage(item) }
             case "listen": if let item = library.usage.first(where: \.isAudio) { session = .usage(item) }
+            case "settings": showSettings = true
             default: break
             }
         }
@@ -279,7 +280,7 @@ struct StreakBadge: View {
         .background(Theme.onInk.opacity(0.08), in: .rect(cornerRadius: 16, style: .continuous))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Streak")
-        .accessibilityValue("\(streak) \(streak == 1 ? "day" : "days")\(lit ? ", today done" : "")")
+        .accessibilityValue(String(localized: "\(streak) days") + (lit ? String(localized: ", today done") : ""))
     }
 }
 
@@ -315,7 +316,7 @@ private struct PartRow: View {
         .padding(.vertical, 12)
         .contentShape(.rect)
         .accessibilityElement(children: .combine)
-        .accessibilityHint("Starts \(part.title.lowercased()) practice")
+        .accessibilityHint("Starts \(part.title) practice")
     }
 }
 
@@ -334,7 +335,7 @@ struct WeekStrip: View {
         let days = (0..<7).compactMap { cal.date(byAdding: .day, value: $0, to: start) }
 
         VStack(alignment: .leading, spacing: 12) {
-            SectionTitle(title: "This week", detail: "\(days.filter { streakDays.contains(Day.key($0)) }.count) of 7 days")
+            SectionTitle(title: String(localized: "This week"), detail: String(localized: "\(days.filter { streakDays.contains(Day.key($0)) }.count) of 7 days"))
             HStack(alignment: .bottom, spacing: 0) {
                 ForEach(days, id: \.self) { day in
                     let key = Day.key(day)

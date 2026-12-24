@@ -1,23 +1,41 @@
 {
-  "format": "fremd.grammar/1",
+  "format": "fremd.grammar/2",
   "id": "fr.passe-compose",
   "language": "fr",
-  "title": "Passé composé: avoir or être",
-  "summary": "Say what happened, and pick the right helper verb.",
+  "title": {
+    "en": "Passé composé: avoir or être",
+    "de": "Passé composé: avoir oder être"
+  },
+  "summary": {
+    "en": "Say what happened, and pick the right helper verb.",
+    "de": "Sag, was passiert ist, und wähle das richtige Hilfsverb."
+  },
   "level": "A2",
-  "unit": "Talking about the past",
+  "unit": {
+    "en": "Talking about the past",
+    "de": "Über die Vergangenheit sprechen"
+  },
   "order": 3,
   "minutes": 7,
   "steps": [
     {
       "type": "explain",
-      "title": "Talking about what happened",
-      "body": "The **passé composé** tells what happened. It has two parts: **avoir** (or *être*) in the present, plus the past participle. For -er verbs the participle ends in **-é**.",
+      "title": {
+        "en": "Talking about what happened",
+        "de": "Erzählen, was passiert ist"
+      },
+      "body": {
+        "en": "The **passé composé** tells what happened. It has two parts: **avoir** (or *être*) in the present, plus the past participle. For -er verbs the participle ends in **-é**.",
+        "de": "Das **passé composé** erzählt, was passiert ist. Es hat zwei Teile: **avoir** (oder *être*) im Präsens und das Partizip. Bei Verben auf -er endet das Partizip auf **-é**."
+      },
       "table": {
         "columns": [
           "",
           "avoir",
-          "participle"
+          {
+            "en": "participle",
+            "de": "Partizip"
+          }
         ],
         "rows": [
           [
@@ -32,7 +50,10 @@
           ],
           [
             "il / elle",
-            "a",
+            {
+              "en": "a",
+              "de": "ein/eine"
+            },
             "mangé"
           ],
           [
@@ -56,11 +77,17 @@
       "examples": [
         {
           "text": "J’ai mangé une crêpe.",
-          "translation": "I ate a crêpe."
+          "translation": {
+            "en": "I ate a crêpe.",
+            "de": "Ich habe eine Crêpe gegessen."
+          }
         },
         {
           "text": "Nous avons regardé un film.",
-          "translation": "We watched a film."
+          "translation": {
+            "en": "We watched a film.",
+            "de": "Wir haben einen Film gesehen."
+          }
         }
       ]
     },
@@ -68,14 +95,23 @@
       "type": "cloze",
       "text": "Hier, j’[ai] travaillé tard.",
       "hint": "avoir",
-      "translation": "Yesterday I worked late."
+      "translation": {
+        "en": "Yesterday I worked late.",
+        "de": "Gestern habe ich lange gearbeitet."
+      }
     },
     {
       "type": "choice",
       "prompt": "Elle ___ acheté du pain.",
-      "translation": "She bought some bread.",
+      "translation": {
+        "en": "She bought some bread.",
+        "de": "Sie hat Brot gekauft."
+      },
       "options": [
-        "a",
+        {
+          "en": "a",
+          "de": "ein/eine"
+        },
         "est",
         "as"
       ],
@@ -83,13 +119,22 @@
     },
     {
       "type": "explain",
-      "title": "Verbs of movement take être",
-      "body": "A small group of verbs, mostly about coming and going, use **être**: *aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber*. With *être*, the participle agrees with the subject like an adjective.",
+      "title": {
+        "en": "Verbs of movement take être",
+        "de": "Verben der Bewegung nehmen être"
+      },
+      "body": {
+        "en": "A small group of verbs, mostly about coming and going, use **être**: *aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber*. With *être*, the participle agrees with the subject like an adjective.",
+        "de": "Eine kleine Gruppe von Verben, meist des Kommens und Gehens, bildet das passé composé mit **être**: *aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber*. Mit *être* richtet sich das Partizip wie ein Adjektiv nach dem Subjekt."
+      },
       "table": {
         "columns": [
           "",
           "être",
-          "participle"
+          {
+            "en": "participle",
+            "de": "Partizip"
+          }
         ],
         "rows": [
           [
@@ -128,51 +173,78 @@
       "examples": [
         {
           "text": "Elle est arrivée à huit heures.",
-          "translation": "She arrived at eight o’clock."
+          "translation": {
+            "en": "She arrived at eight o’clock.",
+            "de": "Sie ist um acht Uhr angekommen."
+          }
         },
         {
           "text": "Ils sont partis tôt.",
-          "translation": "They left early."
+          "translation": {
+            "en": "They left early.",
+            "de": "Sie sind früh gegangen."
+          }
         }
       ]
     },
     {
       "type": "choice",
       "prompt": "Nous ___ allés au cinéma.",
-      "translation": "We went to the cinema.",
+      "translation": {
+        "en": "We went to the cinema.",
+        "de": "Wir sind ins Kino gegangen."
+      },
       "options": [
         "avons",
         "sommes"
       ],
       "answer": 1,
-      "explanation": "*Aller* takes **être**."
+      "explanation": {
+        "en": "*Aller* takes **être**.",
+        "de": "*Aller* bildet das passé composé mit **être**."
+      }
     },
     {
       "type": "choice",
       "prompt": "Tu ___ fini tes devoirs ?",
-      "translation": "Have you finished your homework?",
+      "translation": {
+        "en": "Have you finished your homework?",
+        "de": "Hast du deine Hausaufgaben fertig?"
+      },
       "options": [
         "as",
         "es"
       ],
       "answer": 0,
-      "explanation": "*Finir* takes **avoir**: *tu as fini*."
+      "explanation": {
+        "en": "*Finir* takes **avoir**: *tu as fini*.",
+        "de": "*Finir* bildet das passé composé mit **avoir**: *tu as fini*."
+      }
     },
     {
       "type": "choice",
       "prompt": "Marie est ___ en retard.",
-      "translation": "Marie arrived late.",
+      "translation": {
+        "en": "Marie arrived late.",
+        "de": "Marie ist zu spät gekommen."
+      },
       "options": [
         "arrivé",
         "arrivée",
         "arrivés"
       ],
       "answer": 1,
-      "explanation": "With *être*, the participle agrees: Marie is feminine, so **arrivée**."
+      "explanation": {
+        "en": "With *être*, the participle agrees: Marie is feminine, so **arrivée**.",
+        "de": "Mit *être* wird das Partizip angeglichen: Marie ist weiblich, also **arrivée**."
+      }
     },
     {
       "type": "order",
-      "prompt": "They went to the beach.",
+      "prompt": {
+        "en": "They went to the beach.",
+        "de": "Sie sind an den Strand gefahren."
+      },
       "answer": "Ils sont allés à la plage.",
       "distractors": [
         "ont"
@@ -180,9 +252,15 @@
     },
     {
       "type": "truefalse",
-      "statement": "*J’ai allé* is correct French.",
+      "statement": {
+        "en": "*J’ai allé* is correct French.",
+        "de": "*J’ai allé* ist korrektes Französisch."
+      },
       "answer": false,
-      "explanation": "*Aller* takes être: **je suis allé(e)**."
+      "explanation": {
+        "en": "*Aller* takes être: **je suis allé(e)**.",
+        "de": "*Aller* bildet das passé composé mit être: **je suis allé(e)**."
+      }
     }
   ]
 }

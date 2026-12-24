@@ -1,16 +1,25 @@
 {
-  "format": "fremd.usage/1",
+  "format": "fremd.usage/2",
   "id": "es.podcast-series",
   "language": "es",
   "kind": "audio",
   "genre": "podcast",
   "title": "Aprender idiomas con series",
-  "summary": "Two friends talk about learning a language by watching TV series.",
+  "summary": {
+    "en": "Two friends talk about learning a language by watching TV series.",
+    "de": "Zwei Freunde sprechen darüber, wie man mit Serien eine Sprache lernt."
+  },
   "level": "B1",
   "minutes": 2,
   "source": {
-    "name": "Fremd sample podcast",
-    "license": "Written for Fremd, read by system voices"
+    "name": {
+      "en": "Fremd sample podcast",
+      "de": "Fremd-Beispielpodcast"
+    },
+    "license": {
+      "en": "Written for Fremd, read by system voices",
+      "de": "Für Fremd geschrieben, von Systemstimmen gelesen"
+    }
   },
   "media": {
     "src": "usage-es-podcast-series.m4a",
@@ -20,63 +29,90 @@
     {
       "speaker": "Lucía",
       "text": "Hola, Javi. Oye, tú aprendiste inglés viendo series, ¿verdad?",
-      "translation": "Hi, Javi. Hey, you learned English by watching series, right?",
+      "translation": {
+        "en": "Hi, Javi. Hey, you learned English by watching series, right?",
+        "de": "Hallo, Javi. Sag mal, du hast doch Englisch mit Serien gelernt, oder?"
+      },
       "start": 0.35,
       "end": 4.12
     },
     {
       "speaker": "Javi",
       "text": "Sí, bueno, en parte. Al principio las veía con subtítulos en español, pero no aprendía casi nada.",
-      "translation": "Yes, well, partly. At first I watched them with Spanish subtitles, but I hardly learned anything.",
+      "translation": {
+        "en": "Yes, well, partly. At first I watched them with Spanish subtitles, but I hardly learned anything.",
+        "de": "Ja, na ja, teilweise. Am Anfang habe ich sie mit spanischen Untertiteln geschaut, aber kaum etwas gelernt."
+      },
       "start": 4.82,
       "end": 11.52
     },
     {
       "speaker": "Lucía",
       "text": "¿Y qué cambiaste?",
-      "translation": "So what did you change?",
+      "translation": {
+        "en": "So what did you change?",
+        "de": "Und was hast du dann geändert?"
+      },
       "start": 12.22,
       "end": 13.28
     },
     {
       "speaker": "Javi",
       "text": "Puse los subtítulos en inglés. Era más difícil, pero así escuchaba y leía las mismas palabras a la vez.",
-      "translation": "I switched the subtitles to English. It was harder, but that way I heard and read the same words at the same time.",
+      "translation": {
+        "en": "I switched the subtitles to English. It was harder, but that way I heard and read the same words at the same time.",
+        "de": "Ich habe die Untertitel auf Englisch umgestellt. Das war schwerer, aber so habe ich dieselben Wörter gleichzeitig gehört und gelesen."
+      },
       "start": 13.98,
       "end": 20.43
     },
     {
       "speaker": "Lucía",
       "text": "Yo lo intenté con una serie francesa y me perdí en cinco minutos. ¡Hablaban rapidísimo!",
-      "translation": "I tried it with a French series and got lost within five minutes. They talked so fast!",
+      "translation": {
+        "en": "I tried it with a French series and got lost within five minutes. They talked so fast!",
+        "de": "Ich habe es mit einer französischen Serie versucht und war nach fünf Minuten raus. Die haben so schnell gesprochen!"
+      },
       "start": 21.13,
       "end": 25.81
     },
     {
       "speaker": "Javi",
       "text": "Claro, hay que elegir bien. Mi consejo es empezar con una comedia, porque los episodios son cortos y la gente habla de la vida diaria.",
-      "translation": "Sure, you have to choose well. My advice is to start with a comedy, because the episodes are short and people talk about everyday life.",
+      "translation": {
+        "en": "Sure, you have to choose well. My advice is to start with a comedy, because the episodes are short and people talk about everyday life.",
+        "de": "Klar, man muss gut auswählen. Mein Tipp: Fang mit einer Comedy an, weil die Folgen kurz sind und es um den Alltag geht."
+      },
       "start": 26.51,
       "end": 34.26
     },
     {
       "speaker": "Lucía",
       "text": "¿Y si no entiendo una palabra?",
-      "translation": "And if I don't understand a word?",
+      "translation": {
+        "en": "And if I don't understand a word?",
+        "de": "Und wenn ich ein Wort nicht verstehe?"
+      },
       "start": 34.96,
       "end": 36.47
     },
     {
       "speaker": "Javi",
       "text": "Si se repite mucho, la buscas. Si no, sigues viendo. Lo importante es no parar cada diez segundos.",
-      "translation": "If it keeps coming up, you look it up. If not, you keep watching. The main thing is not to stop every ten seconds.",
+      "translation": {
+        "en": "If it keeps coming up, you look it up. If not, you keep watching. The main thing is not to stop every ten seconds.",
+        "de": "Wenn es immer wieder vorkommt, schlägst du es nach. Wenn nicht, schaust du weiter. Hauptsache, du hältst nicht alle zehn Sekunden an."
+      },
       "start": 37.17,
       "end": 44.08
     },
     {
       "speaker": "Lucía",
       "text": "Vale. Esta noche pruebo con una comedia.",
-      "translation": "OK. Tonight I'll try a comedy.",
+      "translation": {
+        "en": "OK. Tonight I'll try a comedy.",
+        "de": "Okay. Heute Abend probiere ich eine Comedy."
+      },
       "start": 44.78,
       "end": 47.21
     }
@@ -84,27 +120,45 @@
   "glossary": [
     {
       "term": "los subtítulos",
-      "meaning": "subtitles"
+      "meaning": {
+        "en": "subtitles",
+        "de": "Untertitel"
+      }
     },
     {
       "term": "a la vez",
-      "meaning": "at the same time"
+      "meaning": {
+        "en": "at the same time",
+        "de": "gleichzeitig"
+      }
     },
     {
       "term": "perderse",
-      "meaning": "to get lost"
+      "meaning": {
+        "en": "to get lost",
+        "de": "sich verlieren, nicht mehr mitkommen"
+      }
     },
     {
       "term": "el consejo",
-      "meaning": "advice"
+      "meaning": {
+        "en": "advice",
+        "de": "Rat, Tipp"
+      }
     },
     {
       "term": "la vida diaria",
-      "meaning": "everyday life"
+      "meaning": {
+        "en": "everyday life",
+        "de": "Alltag"
+      }
     },
     {
       "term": "repetirse",
-      "meaning": "to come up again"
+      "meaning": {
+        "en": "to come up again",
+        "de": "wieder vorkommen"
+      }
     }
   ],
   "quiz": [
@@ -122,7 +176,10 @@
       "type": "truefalse",
       "statement": "Lucía entendió bien la serie francesa.",
       "answer": false,
-      "explanation": "She got lost within five minutes (*me perdí en cinco minutos*)."
+      "explanation": {
+        "en": "She got lost within five minutes (*me perdí en cinco minutos*).",
+        "de": "Nach fünf Minuten kam sie nicht mehr mit (*me perdí en cinco minutos*)."
+      }
     },
     {
       "type": "choice",

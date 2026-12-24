@@ -30,7 +30,7 @@ struct UsageView: View {
 
             ScrollView {
                 VStack(alignment: .leading, spacing: 24) {
-                    ScreenHeader(title: "Usage", subtitle: "Real language: read or listen, then a short quiz")
+                    ScreenHeader(title: String(localized: "Usage"), subtitle: String(localized: "Real language: read or listen, then a short quiz"))
 
                     if let next {
                         FeaturedUsageCard(item: next) { session = .usage(next) }
@@ -38,9 +38,9 @@ struct UsageView: View {
 
                     PillPicker(selection: $filter, options: Filter.allCases) {
                         switch $0 {
-                        case .all: "All"
-                        case .read: "Read"
-                        case .listen: "Listen"
+                        case .all: String(localized: "All")
+                        case .read: String(localized: "Read")
+                        case .listen: String(localized: "Listen")
                         }
                     }
 
@@ -77,11 +77,11 @@ struct UsageResults {
 extension UsageItem {
     var genreName: String {
         switch genre {
-        case "news": "News"
-        case "book": "Book"
-        case "radio": "Radio"
-        case "podcast": "Podcast"
-        case "dialogue": "Conversation"
+        case "news": String(localized: "News")
+        case "book": String(localized: "Book")
+        case "radio": String(localized: "Radio")
+        case "podcast": String(localized: "Podcast")
+        case "dialogue": String(localized: "Conversation")
         default: genre.capitalized
         }
     }
@@ -99,7 +99,7 @@ extension UsageItem {
 
     var lengthLabel: String {
         if let media, isAudio { return Fmt.clock(media.duration) }
-        return "\(minutes) min read"
+        return String(localized: "\(minutes) min read")
     }
 
     var sourceLine: String {
@@ -299,13 +299,13 @@ struct UsageSessionView: View {
                 .transition(.move(edge: .trailing).combined(with: .opacity))
             case .done:
                 ResultView(
-                    title: "Quiz done",
+                    title: String(localized: "Quiz done"),
                     subtitle: item.title,
                     score: flow.score,
-                    detail: "\(flow.correctCount) of \(flow.exerciseCount) right on the first try",
+                    detail: String(localized: "\(flow.correctCount) of \(flow.exerciseCount) right on the first try"),
                     accent: Theme.usage,
                     clock: clock,
-                    again: item.isAudio ? "Listen again" : "Read again",
+                    again: item.isAudio ? String(localized: "Listen again") : String(localized: "Read again"),
                     onAgain: {
                         flow = StepFlow(steps: item.quiz)
                         withAnimation(.snappy) { phase = .consume }
@@ -498,7 +498,7 @@ private struct GlossaryCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            SectionTitle(title: "Key words")
+            SectionTitle(title: String(localized: "Key words"))
             VStack(spacing: 0) {
                 ForEach(Array(items.enumerated()), id: \.offset) { index, item in
                     HStack(alignment: .firstTextBaseline) {
@@ -566,7 +566,7 @@ private struct ListenView: View {
 
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        SectionTitle(title: "Transcript")
+                        SectionTitle(title: String(localized: "Transcript"))
                         Button(showTranscript ? "Hide" : "Show") {
                             withAnimation(.snappy) { showTranscript.toggle() }
                         }

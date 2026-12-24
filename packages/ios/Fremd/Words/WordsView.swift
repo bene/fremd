@@ -94,10 +94,10 @@ enum WordFilter: String, CaseIterable, Hashable {
 
     var title: String {
         switch self {
-        case .all: "All"
-        case .learning: "Learning"
-        case .known: "Known"
-        case .new: "New"
+        case .all: String(localized: "All")
+        case .learning: String(localized: "Learning")
+        case .known: String(localized: "Known")
+        case .new: String(localized: "New")
         }
     }
 }
@@ -120,7 +120,7 @@ private struct WordsContent: View {
         let stats = DeckStats(cards: cards, library: library, newPerDay: newPerDay)
         ScrollView {
             VStack(alignment: .leading, spacing: 28) {
-                ScreenHeader(title: "Words", subtitle: "The \(Fmt.number(library.deck.count)) most common \(language.name) words")
+                ScreenHeader(title: String(localized: "Words"), subtitle: String(localized: "The \(Fmt.number(library.deck.count)) most common \(language.name) words"))
 
                 CoverageCard(stats: stats, language: language)
 
@@ -142,12 +142,12 @@ private struct WordsContent: View {
                 }
 
                 VStack(alignment: .leading, spacing: 12) {
-                    SectionTitle(title: "Browse")
+                    SectionTitle(title: String(localized: "Browse"))
                     VStack(spacing: 0) {
                         ForEach(Array(WordFilter.allCases.enumerated()), id: \.element) { index, filter in
                             NavigationLink(value: filter) {
                                 HStack {
-                                    Text(filter == .all ? "All words" : filter.title)
+                                    Text(filter == .all ? String(localized: "All words") : filter.title)
                                         .font(.body.weight(.semibold))
                                         .foregroundStyle(Theme.ink)
                                     Spacer()
@@ -180,9 +180,9 @@ private struct WordsContent: View {
 
     private func startTitle(_ stats: DeckStats) -> String {
         switch (stats.due, stats.newAvailable) {
-        case (0, let n): "Learn \(n) new \(n == 1 ? "word" : "words")"
-        case (let d, 0): "Review \(d) \(d == 1 ? "card" : "cards")"
-        case (let d, let n): "Review \(d) · \(n) new"
+        case (0, let n): String(localized: "Learn \(n) new words")
+        case (let d, 0): String(localized: "Review \(d) cards")
+        case (let d, let n): String(localized: "Review \(d) · \(n) new")
         }
     }
 
@@ -208,6 +208,7 @@ private struct CoverageCard: View {
                     .font(.stamp(size: 52))
                     .foregroundStyle(Theme.onInk)
                     .contentTransition(.numericText())
+                    .fixedSize()
                 Text("of everyday \(language.name)")
                     .font(.headline)
                     .foregroundStyle(Theme.onInk.opacity(0.75))
@@ -243,7 +244,7 @@ private struct CoverageCard: View {
         .background(Theme.inkCard, in: .rect(cornerRadius: 26, style: .continuous))
     }
 
-    private func stat(_ value: Int, _ label: String, _ color: Color) -> some View {
+    private func stat(_ value: Int, _ label: LocalizedStringKey, _ color: Color) -> some View {
         VStack(alignment: .leading, spacing: 2) {
             Text(Fmt.number(value))
                 .font(.stamp(.title3, .heavy))
@@ -292,8 +293,8 @@ private struct BandsCard: View {
                 .accessibilityValue("\(band.known) known, \(band.learning) learning")
             }
             HStack(spacing: 14) {
-                legend(Theme.words, "Known")
-                legend(Theme.words.opacity(0.35), "Learning")
+                legend(Theme.words, String(localized: "Known"))
+                legend(Theme.words.opacity(0.35), String(localized: "Learning"))
             }
             .font(.caption)
             .foregroundStyle(Theme.inkSoft)
@@ -410,7 +411,7 @@ struct WordListView: View {
             .padding(.bottom, 32)
         }
         .screenBackground()
-        .navigationTitle(filter == .all ? "All words" : filter.title)
+        .navigationTitle(filter == .all ? String(localized: "All words") : filter.title)
         .inlineNavigationTitle()
         .searchable(text: $search, prompt: "Word or meaning")
         .sheet(item: $selected) { entry in

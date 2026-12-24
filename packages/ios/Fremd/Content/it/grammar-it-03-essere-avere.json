@@ -1,18 +1,33 @@
 {
-  "format": "fremd.grammar/1",
+  "format": "fremd.grammar/2",
   "id": "it.essere-avere",
   "language": "it",
-  "title": "Essere and avere",
-  "summary": "To be and to have, and why Italians “have” hunger.",
+  "title": {
+    "en": "Essere and avere",
+    "de": "Essere und avere"
+  },
+  "summary": {
+    "en": "To be and to have, and why Italians “have” hunger.",
+    "de": "Sein und haben, und warum man auf Italienisch sein Alter „hat“."
+  },
   "level": "A1",
-  "unit": "First steps",
+  "unit": {
+    "en": "First steps",
+    "de": "Erste Schritte"
+  },
   "order": 3,
   "minutes": 5,
   "steps": [
     {
       "type": "explain",
-      "title": "The two most important verbs",
-      "body": "**Essere** (to be) and **avere** (to have) are irregular and everywhere. Learn them first.",
+      "title": {
+        "en": "The two most important verbs",
+        "de": "Die zwei wichtigsten Verben"
+      },
+      "body": {
+        "en": "**Essere** (to be) and **avere** (to have) are irregular and everywhere. Learn them first.",
+        "de": "**Essere** (sein) und **avere** (haben) sind unregelmäßig und stecken überall. Lerne sie zuerst."
+      },
       "table": {
         "columns": [
           "",
@@ -52,12 +67,18 @@
           ]
         ]
       },
-      "tip": "The *h* in *ho, hai, ha, hanno* is silent. It tells them apart from *o* (or), *ai* (to the), *a* (to) and *anno* (year)."
+      "tip": {
+        "en": "The *h* in *ho, hai, ha, hanno* is silent. It tells them apart from *o* (or), *ai* (to the), *a* (to) and *anno* (year).",
+        "de": "Das *h* in *ho, hai, ha, hanno* ist stumm. Es unterscheidet sie von *o* (oder), *ai* (zu den), *a* (zu) und *anno* (Jahr)."
+      }
     },
     {
       "type": "choice",
       "prompt": "Io ___ italiano.",
-      "translation": "I’m Italian.",
+      "translation": {
+        "en": "I’m Italian.",
+        "de": "Ich bin Italiener."
+      },
       "options": [
         "sono",
         "ho",
@@ -68,7 +89,10 @@
     {
       "type": "choice",
       "prompt": "Lei ___ due fratelli.",
-      "translation": "She has two brothers.",
+      "translation": {
+        "en": "She has two brothers.",
+        "de": "Sie hat zwei Brüder."
+      },
       "options": [
         "è",
         "ha",
@@ -78,24 +102,42 @@
     },
     {
       "type": "explain",
-      "title": "Where English says “be”, Italian says “have”",
-      "body": "Many physical feelings, and age, use **avere**.",
+      "title": {
+        "en": "Where English says “be”, Italian says “have”",
+        "de": "Wo Deutsch oft „sein“ sagt, sagt Italienisch „haben“"
+      },
+      "body": {
+        "en": "Many physical feelings, and age, use **avere**.",
+        "de": "Viele körperliche Empfindungen und das Alter stehen mit **avere**."
+      },
       "examples": [
         {
           "text": "Ho fame.",
-          "translation": "I’m hungry. (literally: I have hunger)"
+          "translation": {
+            "en": "I’m hungry. (literally: I have hunger)",
+            "de": "Ich habe Hunger."
+          }
         },
         {
           "text": "Hai sete?",
-          "translation": "Are you thirsty?"
+          "translation": {
+            "en": "Are you thirsty?",
+            "de": "Hast du Durst?"
+          }
         },
         {
           "text": "Abbiamo freddo.",
-          "translation": "We’re cold."
+          "translation": {
+            "en": "We’re cold.",
+            "de": "Uns ist kalt."
+          }
         },
         {
           "text": "Quanti anni hai?",
-          "translation": "How old are you?"
+          "translation": {
+            "en": "How old are you?",
+            "de": "Wie alt bist du?"
+          }
         }
       ]
     },
@@ -103,34 +145,55 @@
       "type": "cloze",
       "text": "Mio fratello [ha] trent’anni.",
       "hint": "avere",
-      "translation": "My brother is thirty.",
-      "explanation": "Age uses **avere**: *ha trent’anni*."
+      "translation": {
+        "en": "My brother is thirty.",
+        "de": "Mein Bruder ist dreißig."
+      },
+      "explanation": {
+        "en": "Age uses **avere**: *ha trent’anni*.",
+        "de": "Beim Alter steht **avere**: *ha trent’anni*."
+      }
     },
     {
       "type": "choice",
       "prompt": "Noi ___ stanchi.",
-      "translation": "We’re tired.",
+      "translation": {
+        "en": "We’re tired.",
+        "de": "Wir sind müde."
+      },
       "options": [
         "siamo",
         "abbiamo"
       ],
       "answer": 0,
-      "explanation": "*Stanco* is an adjective, so it takes **essere**."
+      "explanation": {
+        "en": "*Stanco* is an adjective, so it takes **essere**.",
+        "de": "*Stanco* ist ein Adjektiv, also steht es mit **essere**."
+      }
     },
     {
       "type": "choice",
       "prompt": "Voi ___ sonno?",
-      "translation": "Are you all sleepy?",
+      "translation": {
+        "en": "Are you all sleepy?",
+        "de": "Seid ihr schläfrig?"
+      },
       "options": [
         "siete",
         "avete"
       ],
       "answer": 1,
-      "explanation": "Sleepiness uses avere: **avere sonno**."
+      "explanation": {
+        "en": "Sleepiness uses avere: **avere sonno**.",
+        "de": "Schläfrigkeit steht mit avere: **avere sonno**."
+      }
     },
     {
       "type": "match",
-      "prompt": "Match each subject with the right form.",
+      "prompt": {
+        "en": "Match each subject with the right form.",
+        "de": "Ordne jedem Subjekt die richtige Form zu."
+      },
       "pairs": [
         [
           "io",
@@ -152,7 +215,10 @@
     },
     {
       "type": "order",
-      "prompt": "My sister is very hungry.",
+      "prompt": {
+        "en": "My sister is very hungry.",
+        "de": "Meine Schwester hat großen Hunger."
+      },
       "answer": "Mia sorella ha molta fame.",
       "distractors": [
         "è"
