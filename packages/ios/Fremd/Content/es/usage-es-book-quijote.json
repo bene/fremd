@@ -1,0 +1,118 @@
+{
+  "format": "fremd.usage/1",
+  "id": "es.book-quijote",
+  "language": "es",
+  "kind": "text",
+  "genre": "book",
+  "title": "En un lugar de la Mancha",
+  "summary": "The opening of Don Quijote: a country gentleman, his meals and his household.",
+  "level": "C1",
+  "minutes": 4,
+  "source": {
+    "name": "Don Quijote de la Mancha",
+    "author": "Miguel de Cervantes",
+    "year": 1605,
+    "license": "Public domain, modern spelling"
+  },
+  "segments": [
+    {
+      "text": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor.",
+      "translation": "In a village of La Mancha, whose name I do not care to remember, there lived not long ago a gentleman of the kind who keep a lance in the rack, an old shield, a skinny nag and a racing greyhound."
+    },
+    {
+      "text": "Una olla de algo más vaca que carnero, salpicón las más noches, duelos y quebrantos los sábados, lentejas los viernes, algún palomino de añadidura los domingos, consumían las tres partes de su hacienda.",
+      "translation": "A stew with more beef than mutton, cold minced meat most nights, eggs and bacon on Saturdays, lentils on Fridays and a young pigeon as a treat on Sundays used up three quarters of his income."
+    },
+    {
+      "text": "El resto de ella concluían sayo de velarte, calzas de velludo para las fiestas, con sus pantuflos de lo mismo, y los días de entresemana se honraba con su vellorí de lo más fino.",
+      "translation": "The rest went on a coat of fine cloth and velvet breeches for holidays, with slippers to match, and on weekdays he did himself proud in his best homespun."
+    },
+    {
+      "text": "Tenía en su casa una ama que pasaba de los cuarenta, y una sobrina que no llegaba a los veinte, y un mozo de campo y plaza, que así ensillaba el rocín como tomaba la podadera.",
+      "translation": "In his house lived a housekeeper past forty, a niece not yet twenty, and a lad for the field and the market, who saddled the nag as readily as he wielded the pruning hook."
+    },
+    {
+      "text": "Frisaba la edad de nuestro hidalgo con los cincuenta años; era de complexión recia, seco de carnes, enjuto de rostro, gran madrugador y amigo de la caza.",
+      "translation": "Our gentleman was getting on for fifty; he was of sturdy build, lean of body, gaunt of face, a great early riser and fond of hunting."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "el hidalgo",
+      "meaning": "minor nobleman, gentleman"
+    },
+    {
+      "term": "el rocín",
+      "meaning": "nag, old horse"
+    },
+    {
+      "term": "el galgo",
+      "meaning": "greyhound"
+    },
+    {
+      "term": "la olla",
+      "meaning": "stew, pot"
+    },
+    {
+      "term": "las lentejas",
+      "meaning": "lentils"
+    },
+    {
+      "term": "la sobrina",
+      "meaning": "niece"
+    },
+    {
+      "term": "madrugador",
+      "meaning": "early riser"
+    },
+    {
+      "term": "la caza",
+      "meaning": "hunting"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "¿Dice el narrador el nombre del lugar?",
+      "options": [
+        "Sí, es Toledo",
+        "No, no quiere acordarse",
+        "No lo sabe"
+      ],
+      "answer": 1,
+      "explanation": "«de cuyo nombre **no quiero acordarme**»"
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Qué come el hidalgo los viernes?",
+      "options": [
+        "Lentejas",
+        "Un palomino",
+        "Salpicón"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "statement": "En la casa vive una sobrina de unos treinta años.",
+      "answer": false,
+      "explanation": "The niece *no llegaba a los veinte*: she wasn't yet twenty."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuántos años tiene, más o menos, el hidalgo?",
+      "options": [
+        "Unos cuarenta",
+        "Unos cincuenta",
+        "Unos veinte"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "truefalse",
+      "statement": "Al hidalgo le gusta levantarse temprano.",
+      "answer": true,
+      "explanation": "He's a *gran madrugador*: a great early riser."
+    }
+  ]
+}

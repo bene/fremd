@@ -1,0 +1,467 @@
+{
+ "min_share": 0.03,
+ "min_share_function_words": 0.005,
+ "source_weights": {
+  "subs": 0.5,
+  "news": 0.25,
+  "wiki": 0.25
+ },
+ "dispersion_cap": {
+  "subs": 8,
+  "news": 8,
+  "wiki": 3
+ },
+ "normalize": {
+  "e'": "è",
+  "perchè": "perché",
+  "poichè": "poiché",
+  "nè": "né",
+  "sè": "sé",
+  "affinchè": "affinché",
+  "benchè": "benché",
+  "finchè": "finché",
+  "purchè": "purché",
+  "sant'": "santo",
+  "mezz'": "mezzo",
+  "bell'": "bello",
+  "grand'": "grande",
+  "buon'": "buono",
+  "senz'": "senza",
+  "dev'": "deve",
+  "qualcos'": "qualcosa",
+  "pò": "po'",
+  "pero": "però",
+  "piu": "più",
+  "gia": "già",
+  "cosi": "così",
+  "puo": "può",
+  "perche": "perché",
+  "fin": "fino",
+  "signor": "signore",
+  "eta": "età",
+  "citta": "città"
+ },
+ "abbreviations": {
+  "sig": "signore",
+  "sigg": "signore",
+  "dott": "dottore",
+  "prof": "professore",
+  "avv": "avvocato",
+  "ing": "ingegnere",
+  "dr": "dottore"
+ },
+ "interjection_stoplist": [
+  "oh",
+  "ah",
+  "eh",
+  "uh",
+  "uhm",
+  "ehm",
+  "mm",
+  "mmm",
+  "mmmm",
+  "hmm",
+  "hm",
+  "mh",
+  "mhm",
+  "ehi",
+  "hey",
+  "ehy",
+  "ok",
+  "okay",
+  "wow",
+  "ops",
+  "oops",
+  "haha",
+  "ahah",
+  "ahahah",
+  "ahahahah",
+  "ih",
+  "ohh",
+  "ooh",
+  "oooh",
+  "ahh",
+  "aah",
+  "bla",
+  "yeah",
+  "yay",
+  "psst",
+  "pst",
+  "sh",
+  "shh",
+  "ssh",
+  "puah",
+  "bleah",
+  "ahaha",
+  "ahahaha"
+ ],
+ "propn_keep": [
+  "dio"
+ ],
+ "feminine_keep_separate": [
+  "puttana",
+  "pecora",
+  "prostituta",
+  "signorina",
+  "cittadina",
+  "marina"
+ ],
+ "nominal_infinitives": [
+  "essere",
+  "avere",
+  "potere",
+  "dovere",
+  "piacere",
+  "parere",
+  "sapere",
+  "dispiacere",
+  "volere",
+  "avvenire",
+  "divenire"
+ ],
+ "verb_form": {},
+ "form_lemma": {
+  "ore": [
+   "ora",
+   "other",
+   "noun"
+  ],
+  "vai": [
+   "andare",
+   "verb",
+   "verb"
+  ],
+  "incinta": [
+   "incinta",
+   "other",
+   "adj"
+  ],
+  "incinte": [
+   "incinta",
+   "other",
+   "adj"
+  ],
+  "do": [
+   "dare",
+   "verb",
+   "verb"
+  ]
+ },
+ "merge_lemmas": {
+  "incinto": "incinta",
+  "orecchia": "orecchio",
+  "zia": "zio",
+  "principessa": "principe",
+  "compagna": "compagno",
+  "stronza": "stronzo",
+  "ricca": "ricco",
+  "santa": "santo",
+  "porca": "porco",
+  "fiorentina": "fiorentino",
+  "puttano": "puttana",
+  "pecoro": "pecora",
+  "prostituto": "prostituta",
+  "signorino": "signorina",
+  "san": "santo",
+  "bel": "bello",
+  "figo": "fico"
+ },
+ "exclude_forms": [
+  "am",
+  "and",
+  "baby",
+  "cd",
+  "com",
+  "dvd",
+  "et",
+  "etc",
+  "facebook",
+  "for",
+  "google",
+  "hey",
+  "html",
+  "http",
+  "https",
+  "instagram",
+  "iphone",
+  "is",
+  "it",
+  "km",
+  "lol",
+  "my",
+  "of",
+  "oh",
+  "ok",
+  "okay",
+  "pc",
+  "pm",
+  "that",
+  "the",
+  "this",
+  "to",
+  "tv",
+  "twitter",
+  "vs",
+  "what",
+  "whatsapp",
+  "with",
+  "www",
+  "xd",
+  "yeah",
+  "yes",
+  "you",
+  "your",
+  "youtube",
+  "de",
+  "anti",
+  "ante",
+  "como",
+  "ia",
+  "be",
+  "bi",
+  "are",
+  "can",
+  "rai",
+  "ca",
+  "sub",
+  "play",
+  "line",
+  "tommy",
+  "adam",
+  "martin",
+  "el",
+  "xi",
+  "red",
+  "van",
+  "rio"
+ ],
+ "exclude_lemmas": [
+  "rose"
+ ],
+ "labels": {
+  "il": "art",
+  "un": "art",
+  "grazie": "interj",
+  "beh": "interj",
+  "porco": "noun/adj",
+  "addio": "interj/noun",
+  "buonanotte": "interj",
+  "manco": "adv",
+  "accaduto": "noun"
+ },
+ "normalize_subs": {
+  "faro": "farò",
+  "papa": "papà",
+  "meta": "metà",
+  "be": "beh"
+ },
+ "share": {
+  "sei": [
+   "num",
+   {
+    "subs": 0.055
+   }
+  ],
+  "era": [
+   "noun",
+   {
+    "subs": 0.0019,
+    "news": 0.012,
+    "wiki": 0.0086
+   }
+  ],
+  "essere": [
+   "noun",
+   {
+    "subs": 0.0098,
+    "news": 0.0073,
+    "wiki": 0.012
+   }
+  ]
+ },
+ "glosses": {
+  "di|prep": {
+   "gloss": "of, from"
+  },
+  "a|prep": {
+   "gloss": "to, at, in"
+  },
+  "un|art": {
+   "gloss": "a, an"
+  },
+  "non|adv": {
+   "gloss": "not"
+  },
+  "da|prep": {
+   "gloss": "from, by, since, at (someone's place)"
+  },
+  "questo|det/pron": {
+   "gloss": "this"
+  },
+  "mi|pron": {
+   "gloss": "me, to me, myself"
+  },
+  "più|adv": {
+   "gloss": "more, most"
+  },
+  "lo|pron": {
+   "gloss": "him, it"
+  },
+  "quello|pron/det": {
+   "gloss": "that, that one"
+  },
+  "dire|verb": {
+   "gloss": "to say, to tell"
+  },
+  "ti|pron": {
+   "gloss": "you, to you, yourself"
+  },
+  "dovere|verb": {
+   "gloss": "to have to, must, to owe"
+  },
+  "andare|verb": {
+   "gloss": "to go"
+  },
+  "passare|verb": {
+   "gloss": "to pass, to spend (time), to stop by"
+  },
+  "signore|noun": {
+   "gloss": "sir, gentleman, Mr., lord"
+  },
+  "succedere|verb": {
+   "gloss": "to happen, to succeed"
+  },
+  "caso|noun": {
+   "gloss": "case, chance"
+  },
+  "tipo|noun": {
+   "gloss": "type, kind, guy"
+  },
+  "dio|noun": {
+   "gloss": "god"
+  },
+  "comune|noun/adj": {
+   "gloss": "town, municipality; common"
+  },
+  "buono|adj": {
+   "gloss": "good"
+  },
+  "vi|pron": {
+   "gloss": "you, to you, yourselves"
+  },
+  "ne|pron": {
+   "gloss": "of it, of them, some"
+  },
+  "tra|prep": {
+   "gloss": "between, among, in (time)"
+  },
+  "uomo|noun": {
+   "gloss": "man"
+  },
+  "persona|noun": {
+   "gloss": "person"
+  },
+  "volta|noun": {
+   "gloss": "time (occasion)"
+  },
+  "casa|noun": {
+   "gloss": "house, home"
+  },
+  "mano|noun": {
+   "gloss": "hand"
+  },
+  "proprio|adv/adj": {
+   "gloss": "really, just; own"
+  },
+  "vita|noun": {
+   "gloss": "life"
+  },
+  "gesù|interj": {
+   "gloss": "Jesus!"
+  },
+  "spiacere|verb": {
+   "gloss": "to be sorry, to regret"
+  },
+  "incinta|adj": {
+   "gloss": "pregnant"
+  },
+  "dna|noun": {
+   "gloss": "DNA"
+  },
+  "sms|noun": {
+   "gloss": "text message"
+  },
+  "rom|noun": {
+   "gloss": "Roma (people)"
+  },
+  "bisogno|noun": {
+   "gloss": "need"
+  },
+  "oltre|adv": {
+   "gloss": "beyond, more than"
+  },
+  "secondo|adj/prep": {
+   "gloss": "second; according to"
+  },
+  "alcuno|det": {
+   "gloss": "some, any"
+  },
+  "quanto|pron/adv": {
+   "gloss": "how much, how many"
+  },
+  "stare|verb": {
+   "gloss": "to stay, to be"
+  },
+  "piacere|verb": {
+   "gloss": "to please (mi piace: I like)"
+  },
+  "essere|verb": {
+   "gloss": "to be"
+  },
+  "si|pron": {
+   "gloss": "oneself, himself, herself (reflexive)"
+  },
+  "come|prep": {
+   "gloss": "like, as, how"
+  },
+  "ci|pron": {
+   "gloss": "us, ourselves; there"
+  },
+  "venire|verb": {
+   "gloss": "to come"
+  },
+  "parte|noun": {
+   "gloss": "part, side"
+  },
+  "fare|verb": {
+   "gloss": "to do, to make"
+  },
+  "uno|pron": {
+   "gloss": "one, someone"
+  },
+  "che|pron/conj": {
+   "gloss": "that, which, who, what"
+  },
+  "su|prep": {
+   "gloss": "on, about"
+  },
+  "molto|adv/det": {
+   "gloss": "very, much, a lot"
+  },
+  "fine|noun": {
+   "gloss": "end, aim"
+  },
+  "male|adv/noun": {
+   "gloss": "badly; evil, pain"
+  },
+  "mai|adv": {
+   "gloss": "never, ever"
+  },
+  "via|noun/adv": {
+   "gloss": "street, way; away"
+  },
+  "ora|adv/noun": {
+   "gloss": "now; hour"
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+  "format": "fremd.usage/1",
+  "id": "it.radio-meteo",
+  "language": "it",
+  "kind": "audio",
+  "genre": "radio",
+  "title": "Il meteo di domani",
+  "summary": "Rain in the north, changeable in the centre, sunshine in the south.",
+  "level": "A2",
+  "minutes": 2,
+  "source": {
+    "name": "Fremd sample broadcast",
+    "license": "Written for Fremd, read by a system voice"
+  },
+  "media": {
+    "src": "usage-it-radio-meteo.m4a",
+    "duration": 31.71
+  },
+  "segments": [
+    {
+      "speaker": "Annunciatrice",
+      "text": "Buongiorno e benvenuti. Ecco le previsioni del tempo per domani.",
+      "translation": "Good morning and welcome. Here’s the weather forecast for tomorrow.",
+      "start": 0.35,
+      "end": 4.21
+    },
+    {
+      "speaker": "Annunciatrice",
+      "text": "Al Nord il cielo sarà coperto, con pioggia su Milano e Torino fin dal mattino. Sulle Alpi è prevista neve sopra i mille metri.",
+      "translation": "In the North the sky will be overcast, with rain over Milan and Turin from the morning. Snow is expected in the Alps above a thousand metres.",
+      "start": 4.66,
+      "end": 11.87
+    },
+    {
+      "speaker": "Annunciatrice",
+      "text": "Al Centro, tempo variabile: a Roma qualche nuvola al mattino, ma nel pomeriggio tornerà il sole. Temperature massime intorno ai quindici gradi.",
+      "translation": "In the Centre, changeable weather: a few clouds over Rome in the morning, but the sun will return in the afternoon. Highs around fifteen degrees.",
+      "start": 12.32,
+      "end": 21.05
+    },
+    {
+      "speaker": "Annunciatrice",
+      "text": "Al Sud e sulle isole sarà una bella giornata, soleggiata e mite, con punte di diciotto gradi a Palermo. Il mare sarà poco mosso.",
+      "translation": "In the South and on the islands it will be a lovely day, sunny and mild, with highs of eighteen degrees in Palermo. The sea will be slightly choppy.",
+      "start": 21.5,
+      "end": 29.17
+    },
+    {
+      "speaker": "Annunciatrice",
+      "text": "Buona giornata a tutti!",
+      "translation": "Have a good day, everyone!",
+      "start": 29.62,
+      "end": 31.11
+    }
+  ],
+  "glossary": [
+    {
+      "term": "le previsioni",
+      "meaning": "forecast"
+    },
+    {
+      "term": "coperto",
+      "meaning": "overcast"
+    },
+    {
+      "term": "la pioggia",
+      "meaning": "rain"
+    },
+    {
+      "term": "la neve",
+      "meaning": "snow"
+    },
+    {
+      "term": "soleggiato",
+      "meaning": "sunny"
+    },
+    {
+      "term": "mite",
+      "meaning": "mild"
+    },
+    {
+      "term": "mosso",
+      "meaning": "choppy (of the sea)"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "Che tempo fa domani a Milano?",
+      "options": [
+        "Piove",
+        "C’è il sole",
+        "Nevica"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "prompt": "Dove è prevista la neve?",
+      "options": [
+        "A Roma",
+        "Sulle Alpi",
+        "A Palermo"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "truefalse",
+      "statement": "A Roma ci sarà il sole tutto il giorno.",
+      "answer": false,
+      "explanation": "A few clouds in the morning; the sun returns in the afternoon."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quanti gradi ci saranno a Palermo?",
+      "options": [
+        "Quindici",
+        "Diciotto",
+        "Mille"
+      ],
+      "answer": 1
+    }
+  ]
+}

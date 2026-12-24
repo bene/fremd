@@ -1,0 +1,151 @@
+{
+  "format": "fremd.grammar/1",
+  "id": "fr.articles-gender",
+  "language": "fr",
+  "title": "Articles and gender",
+  "summary": "Le, la, l’ and les: learn every noun with its article.",
+  "level": "A1",
+  "unit": "First steps",
+  "order": 1,
+  "minutes": 5,
+  "steps": [
+    {
+      "type": "explain",
+      "title": "Le, la, les",
+      "body": "French nouns are **masculine** or **feminine**, and the article shows which, so learn each noun with its article. Before a vowel or a silent *h*, *le* and *la* become **l’**.",
+      "table": {
+        "columns": [
+          "",
+          "Masculine",
+          "Feminine",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "the",
+            "le livre",
+            "la maison",
+            "les livres"
+          ],
+          [
+            "a / some",
+            "un livre",
+            "une maison",
+            "des livres"
+          ],
+          [
+            "before a vowel",
+            "l’ami",
+            "l’école",
+            "les amis"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Le chat dort sur la chaise.",
+          "translation": "The cat is sleeping on the chair."
+        },
+        {
+          "text": "J’ai un frère et une sœur.",
+          "translation": "I have a brother and a sister."
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "___ voiture est rouge.",
+      "translation": "The car is red.",
+      "options": [
+        "Le",
+        "La",
+        "L’"
+      ],
+      "answer": 1,
+      "explanation": "*Voiture* is feminine: **la voiture**."
+    },
+    {
+      "type": "choice",
+      "prompt": "J’habite dans ___ appartement.",
+      "translation": "I live in a flat.",
+      "options": [
+        "un",
+        "une",
+        "des"
+      ],
+      "answer": 0,
+      "explanation": "*Appartement* is masculine: **un appartement**."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ hôtel est près de la gare.",
+      "translation": "The hotel is near the station.",
+      "options": [
+        "Le",
+        "La",
+        "L’"
+      ],
+      "answer": 2,
+      "explanation": "*Hôtel* starts with a silent h, so the article becomes **l’**."
+    },
+    {
+      "type": "explain",
+      "title": "Clues in the ending",
+      "body": "Endings give good hints, though not guarantees.",
+      "examples": [
+        {
+          "text": "la nation, la liberté",
+          "translation": "-tion and -té are usually feminine"
+        },
+        {
+          "text": "le fromage, le moment",
+          "translation": "-age and -ment are usually masculine"
+        }
+      ],
+      "tip": "Two common surprises: *la plage* (beach) and *la page* (page) are feminine despite -age."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each noun with its article.",
+      "pairs": [
+        [
+          "fromage",
+          "le"
+        ],
+        [
+          "question",
+          "la"
+        ],
+        [
+          "enfants",
+          "les"
+        ],
+        [
+          "école",
+          "l’"
+        ]
+      ]
+    },
+    {
+      "type": "cloze",
+      "text": "Il y a [des] fleurs dans le jardin.",
+      "hint": "un / une / des",
+      "translation": "There are flowers in the garden.",
+      "explanation": "The plural of *un* and *une* is **des**."
+    },
+    {
+      "type": "order",
+      "prompt": "The girl is reading a book.",
+      "answer": "La fille lit un livre.",
+      "distractors": [
+        "une"
+      ]
+    },
+    {
+      "type": "truefalse",
+      "statement": "*Plage* is masculine because it ends in -age.",
+      "answer": false,
+      "explanation": "It's an exception: **la plage**."
+    }
+  ]
+}

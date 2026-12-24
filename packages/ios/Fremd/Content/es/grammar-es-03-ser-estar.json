@@ -1,0 +1,170 @@
+{
+  "format": "fremd.grammar/1",
+  "id": "es.ser-estar",
+  "language": "es",
+  "title": "Ser and estar",
+  "summary": "Two verbs for “to be”: what something is, and how or where it is.",
+  "level": "A1",
+  "unit": "First steps",
+  "order": 3,
+  "minutes": 6,
+  "steps": [
+    {
+      "type": "explain",
+      "title": "Two verbs for “to be”",
+      "body": "Spanish splits *to be* in two. **Ser** describes what something *is*: identity, origin, profession, time. **Estar** describes how or where something *is*: location, feelings, temporary states.",
+      "table": {
+        "columns": [
+          "",
+          "ser",
+          "estar"
+        ],
+        "rows": [
+          [
+            "yo",
+            "soy",
+            "estoy"
+          ],
+          [
+            "tú",
+            "eres",
+            "estás"
+          ],
+          [
+            "él / ella / usted",
+            "es",
+            "está"
+          ],
+          [
+            "nosotros",
+            "somos",
+            "estamos"
+          ],
+          [
+            "vosotros",
+            "sois",
+            "estáis"
+          ],
+          [
+            "ellos / ustedes",
+            "son",
+            "están"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "explain",
+      "title": "Which one?",
+      "examples": [
+        {
+          "text": "Soy profesora.",
+          "translation": "I'm a teacher. (profession: ser)"
+        },
+        {
+          "text": "Somos de México.",
+          "translation": "We're from Mexico. (origin: ser)"
+        },
+        {
+          "text": "Estoy cansado.",
+          "translation": "I'm tired. (state: estar)"
+        },
+        {
+          "text": "El banco está en la plaza.",
+          "translation": "The bank is on the square. (location: estar)"
+        }
+      ],
+      "tip": "Location takes **estar**, except for events: *La fiesta es en mi casa* means the party takes place at my house."
+    },
+    {
+      "type": "choice",
+      "prompt": "Mi hermana ___ médica.",
+      "translation": "My sister is a doctor.",
+      "options": [
+        "es",
+        "está"
+      ],
+      "answer": 0,
+      "explanation": "Professions take **ser**."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Dónde ___ las llaves?",
+      "translation": "Where are the keys?",
+      "options": [
+        "son",
+        "están"
+      ],
+      "answer": 1,
+      "explanation": "Location takes **estar**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Hoy ___ muy contenta.",
+      "translation": "Today I'm very happy.",
+      "options": [
+        "soy",
+        "estoy"
+      ],
+      "answer": 1,
+      "explanation": "A feeling right now takes **estar**."
+    },
+    {
+      "type": "cloze",
+      "text": "Nosotros [somos] de Argentina.",
+      "hint": "ser",
+      "translation": "We're from Argentina.",
+      "explanation": "Origin takes **ser**: *somos de…*"
+    },
+    {
+      "type": "cloze",
+      "text": "La sopa [está] fría.",
+      "hint": "estar",
+      "translation": "The soup is cold.",
+      "explanation": "A temporary state takes **estar**."
+    },
+    {
+      "type": "explain",
+      "title": "Same adjective, new meaning",
+      "body": "Some adjectives change their meaning with the verb.",
+      "examples": [
+        {
+          "text": "Juan es aburrido.",
+          "translation": "Juan is boring."
+        },
+        {
+          "text": "Juan está aburrido.",
+          "translation": "Juan is bored."
+        },
+        {
+          "text": "La manzana es verde.",
+          "translation": "It's a green apple."
+        },
+        {
+          "text": "La manzana está verde.",
+          "translation": "The apple isn't ripe yet."
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Él ___ aburrido porque la película es lenta.",
+      "translation": "He's bored because the film is slow.",
+      "options": [
+        "es",
+        "está"
+      ],
+      "answer": 1,
+      "explanation": "Being bored is a state: **está aburrido**. *Es aburrido* would mean he's a boring person."
+    },
+    {
+      "type": "order",
+      "prompt": "The museum is closed today.",
+      "answer": "El museo está cerrado hoy.",
+      "distractors": [
+        "es"
+      ],
+      "explanation": "*Cerrado* is a state that changes, so it takes **estar**."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "format": "fremd.usage/1",
+  "id": "it.book-pinocchio",
+  "language": "it",
+  "kind": "text",
+  "genre": "book",
+  "title": "C’era una volta un pezzo di legno",
+  "summary": "The famous opening of Pinocchio: not a king, but a piece of wood.",
+  "level": "B1",
+  "minutes": 3,
+  "source": {
+    "name": "Le avventure di Pinocchio",
+    "author": "Carlo Collodi",
+    "year": 1883,
+    "license": "Public domain"
+  },
+  "segments": [
+    {
+      "text": "C’era una volta… — Un re! — diranno subito i miei piccoli lettori. No, ragazzi, avete sbagliato. C’era una volta un pezzo di legno.",
+      "translation": "Once upon a time there was… “A king!” my little readers will say at once. No, children, you’re wrong. Once upon a time there was a piece of wood."
+    },
+    {
+      "text": "Non era un legno di lusso, ma un semplice pezzo da catasta, di quelli che d’inverno si mettono nelle stufe e nei caminetti per accendere il fuoco e per riscaldare le stanze.",
+      "translation": "It wasn’t fine wood, just a plain piece from the woodpile, the kind you put in stoves and fireplaces in winter to light the fire and warm the rooms."
+    },
+    {
+      "text": "Non so come andasse, ma il fatto gli è che un bel giorno questo pezzo di legno capitò nella bottega di un vecchio falegname, il quale aveva nome mastr’Antonio, se non che tutti lo chiamavano maestro Ciliegia, per via della punta del suo naso, che era sempre lustra e paonazza, come una ciliegia matura.",
+      "translation": "I don’t know how it happened, but the fact is that one fine day this piece of wood turned up in the workshop of an old carpenter called Master Antonio, though everyone called him Master Cherry because of the tip of his nose, which was always shiny and purple, like a ripe cherry."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "c’era una volta",
+      "meaning": "once upon a time"
+    },
+    {
+      "term": "il legno",
+      "meaning": "wood"
+    },
+    {
+      "term": "la stufa",
+      "meaning": "stove"
+    },
+    {
+      "term": "riscaldare",
+      "meaning": "to warm up"
+    },
+    {
+      "term": "la bottega",
+      "meaning": "workshop"
+    },
+    {
+      "term": "il falegname",
+      "meaning": "carpenter"
+    },
+    {
+      "term": "la ciliegia",
+      "meaning": "cherry"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "Che cosa c’era una volta?",
+      "options": [
+        "Un re",
+        "Un pezzo di legno",
+        "Un falegname"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "truefalse",
+      "statement": "Il legno era molto prezioso.",
+      "answer": false,
+      "explanation": "*Non era un legno di lusso*: it was a plain piece from the woodpile."
+    },
+    {
+      "type": "choice",
+      "prompt": "Perché chiamavano mastr’Antonio «maestro Ciliegia»?",
+      "options": [
+        "Perché mangiava ciliegie",
+        "Per il colore del suo naso",
+        "Perché aveva un ciliegio"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "prompt": "Che lavoro fa mastr’Antonio?",
+      "options": [
+        "Il falegname",
+        "Il fornaio",
+        "Il maestro di scuola"
+      ],
+      "answer": 0
+    }
+  ]
+}

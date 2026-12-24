@@ -1,0 +1,194 @@
+{
+  "format": "fremd.grammar/1",
+  "id": "es.preterite",
+  "language": "es",
+  "title": "The preterite: what happened",
+  "summary": "Talk about finished actions: yesterday, last week, in 2019.",
+  "level": "A2",
+  "unit": "Talking about the past",
+  "order": 4,
+  "minutes": 7,
+  "steps": [
+    {
+      "type": "explain",
+      "title": "Finished actions",
+      "body": "The **pretérito indefinido** tells what happened at a definite moment in the past: *ayer, el lunes, en 2019*. Regular verbs take these endings.",
+      "table": {
+        "columns": [
+          "",
+          "hablar",
+          "comer",
+          "vivir"
+        ],
+        "rows": [
+          [
+            "yo",
+            "habl**é**",
+            "com**í**",
+            "viv**í**"
+          ],
+          [
+            "tú",
+            "habl**aste**",
+            "com**iste**",
+            "viv**iste**"
+          ],
+          [
+            "él / ella / usted",
+            "habl**ó**",
+            "com**ió**",
+            "viv**ió**"
+          ],
+          [
+            "nosotros",
+            "habl**amos**",
+            "com**imos**",
+            "viv**imos**"
+          ],
+          [
+            "vosotros",
+            "habl**asteis**",
+            "com**isteis**",
+            "viv**isteis**"
+          ],
+          [
+            "ellos / ustedes",
+            "habl**aron**",
+            "com**ieron**",
+            "viv**ieron**"
+          ]
+        ]
+      },
+      "tip": "The accent matters: *hablo* is “I speak”, *habló* is “he spoke”."
+    },
+    {
+      "type": "cloze",
+      "text": "Ayer [hablé] con mi madre.",
+      "hint": "hablar (yo)",
+      "translation": "Yesterday I spoke with my mother."
+    },
+    {
+      "type": "choice",
+      "prompt": "El lunes ellos ___ en un restaurante.",
+      "translation": "On Monday they ate in a restaurant.",
+      "options": [
+        "comen",
+        "comieron",
+        "comimos"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "cloze",
+      "text": "¿[Viviste] en Londres?",
+      "hint": "vivir (tú)",
+      "translation": "Did you live in London?"
+    },
+    {
+      "type": "explain",
+      "title": "Three irregulars you'll need",
+      "body": "**Ir** and **ser** share the same forms in the preterite; the context tells them apart. **Hacer** changes its stem.",
+      "table": {
+        "columns": [
+          "",
+          "ir / ser",
+          "hacer"
+        ],
+        "rows": [
+          [
+            "yo",
+            "fui",
+            "hice"
+          ],
+          [
+            "tú",
+            "fuiste",
+            "hiciste"
+          ],
+          [
+            "él / ella / usted",
+            "fue",
+            "hizo"
+          ],
+          [
+            "nosotros",
+            "fuimos",
+            "hicimos"
+          ],
+          [
+            "vosotros",
+            "fuisteis",
+            "hicisteis"
+          ],
+          [
+            "ellos / ustedes",
+            "fueron",
+            "hicieron"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Fuimos a la playa.",
+          "translation": "We went to the beach."
+        },
+        {
+          "text": "Fue un día increíble.",
+          "translation": "It was an amazing day."
+        },
+        {
+          "text": "¿Qué hiciste el fin de semana?",
+          "translation": "What did you do at the weekend?"
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "El año pasado ___ a Italia.",
+      "translation": "Last year I went to Italy.",
+      "options": [
+        "fui",
+        "fue",
+        "voy"
+      ],
+      "answer": 0,
+      "explanation": "*Ir*, first person: **fui**."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each subject with its form of hacer.",
+      "pairs": [
+        [
+          "yo",
+          "hice"
+        ],
+        [
+          "ella",
+          "hizo"
+        ],
+        [
+          "nosotros",
+          "hicimos"
+        ],
+        [
+          "ellos",
+          "hicieron"
+        ]
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Last night we watched a film.",
+      "answer": "Anoche vimos una película.",
+      "distractors": [
+        "vemos"
+      ]
+    },
+    {
+      "type": "truefalse",
+      "statement": "*Comió* means “I ate”.",
+      "answer": false,
+      "explanation": "*Comió* is “he, she or you (formal) ate”. “I ate” is **comí**."
+    }
+  ]
+}

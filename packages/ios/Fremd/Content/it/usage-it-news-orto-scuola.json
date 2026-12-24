@@ -1,0 +1,93 @@
+{
+  "format": "fremd.usage/1",
+  "id": "it.news-orto-scuola",
+  "language": "it",
+  "kind": "text",
+  "genre": "news",
+  "title": "Un orto a scuola",
+  "summary": "At a primary school, children grow the vegetables they’ll eat at lunch.",
+  "level": "A2",
+  "minutes": 3,
+  "published": "2026-12-17",
+  "source": {
+    "name": "Fremd sample article",
+    "license": "Written for Fremd"
+  },
+  "segments": [
+    {
+      "text": "Alla scuola elementare di Montefiore, dietro la palestra, c’è un nuovo orto. Lo curano gli alunni insieme agli insegnanti e ad alcuni nonni del paese.",
+      "translation": "At the primary school in Montefiore, behind the gym, there’s a new vegetable garden. The pupils look after it together with their teachers and some of the village’s grandparents."
+    },
+    {
+      "text": "Ogni classe ha la sua parte: i più piccoli piantano insalata e fragole, i più grandi pomodori, zucchine e basilico. Due volte alla settimana i bambini innaffiano le piante e tolgono le erbacce.",
+      "translation": "Each class has its own patch: the youngest plant lettuce and strawberries, the oldest tomatoes, courgettes and basil. Twice a week the children water the plants and pull up the weeds."
+    },
+    {
+      "text": "«All’inizio molti non volevano mangiare le verdure», racconta la maestra Elena. «Adesso, se le hanno coltivate loro, le assaggiano tutti.»",
+      "translation": "“At first, a lot of them didn’t want to eat vegetables,” says their teacher, Elena. “Now, if they grew them themselves, everyone tries them.”"
+    },
+    {
+      "text": "In primavera la mensa della scuola userà le verdure dell’orto per preparare il pranzo. Il comune vuole portare il progetto anche in altre due scuole.",
+      "translation": "In spring the school canteen will use vegetables from the garden to make lunch. The town council wants to bring the project to two more schools."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "l’orto",
+      "meaning": "vegetable garden"
+    },
+    {
+      "term": "l’alunno",
+      "meaning": "pupil"
+    },
+    {
+      "term": "innaffiare",
+      "meaning": "to water"
+    },
+    {
+      "term": "le erbacce",
+      "meaning": "weeds"
+    },
+    {
+      "term": "assaggiare",
+      "meaning": "to taste, to try"
+    },
+    {
+      "term": "la mensa",
+      "meaning": "canteen"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "Dove si trova l’orto?",
+      "options": [
+        "Dietro la palestra",
+        "Nel parco del paese",
+        "Sul tetto della scuola"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "prompt": "Che cosa piantano i più piccoli?",
+      "options": [
+        "Pomodori e zucchine",
+        "Insalata e fragole",
+        "Basilico"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "truefalse",
+      "statement": "Adesso i bambini assaggiano le verdure che hanno coltivato.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "statement": "La mensa usa già le verdure dell’orto.",
+      "answer": false,
+      "explanation": "That starts in spring: *in primavera… userà*."
+    }
+  ]
+}

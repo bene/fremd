@@ -1,0 +1,162 @@
+{
+  "format": "fremd.grammar/1",
+  "id": "it.essere-avere",
+  "language": "it",
+  "title": "Essere and avere",
+  "summary": "To be and to have, and why Italians “have” hunger.",
+  "level": "A1",
+  "unit": "First steps",
+  "order": 3,
+  "minutes": 5,
+  "steps": [
+    {
+      "type": "explain",
+      "title": "The two most important verbs",
+      "body": "**Essere** (to be) and **avere** (to have) are irregular and everywhere. Learn them first.",
+      "table": {
+        "columns": [
+          "",
+          "essere",
+          "avere"
+        ],
+        "rows": [
+          [
+            "io",
+            "sono",
+            "ho"
+          ],
+          [
+            "tu",
+            "sei",
+            "hai"
+          ],
+          [
+            "lui / lei / Lei",
+            "è",
+            "ha"
+          ],
+          [
+            "noi",
+            "siamo",
+            "abbiamo"
+          ],
+          [
+            "voi",
+            "siete",
+            "avete"
+          ],
+          [
+            "loro",
+            "sono",
+            "hanno"
+          ]
+        ]
+      },
+      "tip": "The *h* in *ho, hai, ha, hanno* is silent. It tells them apart from *o* (or), *ai* (to the), *a* (to) and *anno* (year)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Io ___ italiano.",
+      "translation": "I’m Italian.",
+      "options": [
+        "sono",
+        "ho",
+        "è"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "prompt": "Lei ___ due fratelli.",
+      "translation": "She has two brothers.",
+      "options": [
+        "è",
+        "ha",
+        "hai"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "explain",
+      "title": "Where English says “be”, Italian says “have”",
+      "body": "Many physical feelings, and age, use **avere**.",
+      "examples": [
+        {
+          "text": "Ho fame.",
+          "translation": "I’m hungry. (literally: I have hunger)"
+        },
+        {
+          "text": "Hai sete?",
+          "translation": "Are you thirsty?"
+        },
+        {
+          "text": "Abbiamo freddo.",
+          "translation": "We’re cold."
+        },
+        {
+          "text": "Quanti anni hai?",
+          "translation": "How old are you?"
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "text": "Mio fratello [ha] trent’anni.",
+      "hint": "avere",
+      "translation": "My brother is thirty.",
+      "explanation": "Age uses **avere**: *ha trent’anni*."
+    },
+    {
+      "type": "choice",
+      "prompt": "Noi ___ stanchi.",
+      "translation": "We’re tired.",
+      "options": [
+        "siamo",
+        "abbiamo"
+      ],
+      "answer": 0,
+      "explanation": "*Stanco* is an adjective, so it takes **essere**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Voi ___ sonno?",
+      "translation": "Are you all sleepy?",
+      "options": [
+        "siete",
+        "avete"
+      ],
+      "answer": 1,
+      "explanation": "Sleepiness uses avere: **avere sonno**."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each subject with the right form.",
+      "pairs": [
+        [
+          "io",
+          "ho"
+        ],
+        [
+          "tu",
+          "sei"
+        ],
+        [
+          "noi",
+          "abbiamo"
+        ],
+        [
+          "voi",
+          "siete"
+        ]
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "My sister is very hungry.",
+      "answer": "Mia sorella ha molta fame.",
+      "distractors": [
+        "è"
+      ]
+    }
+  ]
+}

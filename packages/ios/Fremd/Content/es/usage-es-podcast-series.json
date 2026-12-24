@@ -1,0 +1,148 @@
+{
+  "format": "fremd.usage/1",
+  "id": "es.podcast-series",
+  "language": "es",
+  "kind": "audio",
+  "genre": "podcast",
+  "title": "Aprender idiomas con series",
+  "summary": "Two friends talk about learning a language by watching TV series.",
+  "level": "B1",
+  "minutes": 2,
+  "source": {
+    "name": "Fremd sample podcast",
+    "license": "Written for Fremd, read by system voices"
+  },
+  "media": {
+    "src": "usage-es-podcast-series.m4a",
+    "duration": 47.81
+  },
+  "segments": [
+    {
+      "speaker": "Lucía",
+      "text": "Hola, Javi. Oye, tú aprendiste inglés viendo series, ¿verdad?",
+      "translation": "Hi, Javi. Hey, you learned English by watching series, right?",
+      "start": 0.35,
+      "end": 4.12
+    },
+    {
+      "speaker": "Javi",
+      "text": "Sí, bueno, en parte. Al principio las veía con subtítulos en español, pero no aprendía casi nada.",
+      "translation": "Yes, well, partly. At first I watched them with Spanish subtitles, but I hardly learned anything.",
+      "start": 4.82,
+      "end": 11.52
+    },
+    {
+      "speaker": "Lucía",
+      "text": "¿Y qué cambiaste?",
+      "translation": "So what did you change?",
+      "start": 12.22,
+      "end": 13.28
+    },
+    {
+      "speaker": "Javi",
+      "text": "Puse los subtítulos en inglés. Era más difícil, pero así escuchaba y leía las mismas palabras a la vez.",
+      "translation": "I switched the subtitles to English. It was harder, but that way I heard and read the same words at the same time.",
+      "start": 13.98,
+      "end": 20.43
+    },
+    {
+      "speaker": "Lucía",
+      "text": "Yo lo intenté con una serie francesa y me perdí en cinco minutos. ¡Hablaban rapidísimo!",
+      "translation": "I tried it with a French series and got lost within five minutes. They talked so fast!",
+      "start": 21.13,
+      "end": 25.81
+    },
+    {
+      "speaker": "Javi",
+      "text": "Claro, hay que elegir bien. Mi consejo es empezar con una comedia, porque los episodios son cortos y la gente habla de la vida diaria.",
+      "translation": "Sure, you have to choose well. My advice is to start with a comedy, because the episodes are short and people talk about everyday life.",
+      "start": 26.51,
+      "end": 34.26
+    },
+    {
+      "speaker": "Lucía",
+      "text": "¿Y si no entiendo una palabra?",
+      "translation": "And if I don't understand a word?",
+      "start": 34.96,
+      "end": 36.47
+    },
+    {
+      "speaker": "Javi",
+      "text": "Si se repite mucho, la buscas. Si no, sigues viendo. Lo importante es no parar cada diez segundos.",
+      "translation": "If it keeps coming up, you look it up. If not, you keep watching. The main thing is not to stop every ten seconds.",
+      "start": 37.17,
+      "end": 44.08
+    },
+    {
+      "speaker": "Lucía",
+      "text": "Vale. Esta noche pruebo con una comedia.",
+      "translation": "OK. Tonight I'll try a comedy.",
+      "start": 44.78,
+      "end": 47.21
+    }
+  ],
+  "glossary": [
+    {
+      "term": "los subtítulos",
+      "meaning": "subtitles"
+    },
+    {
+      "term": "a la vez",
+      "meaning": "at the same time"
+    },
+    {
+      "term": "perderse",
+      "meaning": "to get lost"
+    },
+    {
+      "term": "el consejo",
+      "meaning": "advice"
+    },
+    {
+      "term": "la vida diaria",
+      "meaning": "everyday life"
+    },
+    {
+      "term": "repetirse",
+      "meaning": "to come up again"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "¿Qué hacía Javi al principio?",
+      "options": [
+        "Veía series con subtítulos en español",
+        "Veía series sin subtítulos",
+        "Leía libros en inglés"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "statement": "Lucía entendió bien la serie francesa.",
+      "answer": false,
+      "explanation": "She got lost within five minutes (*me perdí en cinco minutos*)."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Por qué recomienda Javi empezar con una comedia?",
+      "options": [
+        "Porque es más divertida",
+        "Porque los episodios son cortos y hablan de la vida diaria",
+        "Porque no tiene subtítulos"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "prompt": "Según Javi, ¿qué haces con una palabra que no entiendes y que no se repite?",
+      "options": [
+        "La buscas en el diccionario",
+        "Sigues viendo",
+        "Paras el episodio"
+      ],
+      "answer": 1
+    }
+  ]
+}

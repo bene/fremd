@@ -1,0 +1,183 @@
+{
+  "format": "fremd.grammar/1",
+  "id": "it.present-regular",
+  "language": "it",
+  "title": "Present tense: -are, -ere, -ire",
+  "summary": "Three verb families, plus the -isc- verbs.",
+  "level": "A1",
+  "unit": "First steps",
+  "order": 2,
+  "minutes": 6,
+  "steps": [
+    {
+      "type": "explain",
+      "title": "Three verb families",
+      "body": "Italian verbs end in **-are**, **-ere** or **-ire**. Drop the ending and add the one for the person.",
+      "table": {
+        "columns": [
+          "",
+          "parlare",
+          "prendere",
+          "dormire"
+        ],
+        "rows": [
+          [
+            "io",
+            "parl**o**",
+            "prend**o**",
+            "dorm**o**"
+          ],
+          [
+            "tu",
+            "parl**i**",
+            "prend**i**",
+            "dorm**i**"
+          ],
+          [
+            "lui / lei / Lei",
+            "parl**a**",
+            "prend**e**",
+            "dorm**e**"
+          ],
+          [
+            "noi",
+            "parl**iamo**",
+            "prend**iamo**",
+            "dorm**iamo**"
+          ],
+          [
+            "voi",
+            "parl**ate**",
+            "prend**ete**",
+            "dorm**ite**"
+          ],
+          [
+            "loro",
+            "parl**ano**",
+            "prend**ono**",
+            "dorm**ono**"
+          ]
+        ]
+      },
+      "tip": "The subject pronoun is usually left out: *Parlo italiano* means “I speak Italian”."
+    },
+    {
+      "type": "cloze",
+      "text": "Io [parlo] con Marco.",
+      "hint": "parlare",
+      "translation": "I’m talking to Marco."
+    },
+    {
+      "type": "choice",
+      "prompt": "Noi ___ un caffè.",
+      "translation": "We’re having a coffee.",
+      "options": [
+        "prendiamo",
+        "prendete",
+        "prendono"
+      ],
+      "answer": 0,
+      "explanation": "With *noi*, every family ends in **-iamo**."
+    },
+    {
+      "type": "cloze",
+      "text": "Tu [dormi] molto.",
+      "hint": "dormire",
+      "translation": "You sleep a lot."
+    },
+    {
+      "type": "explain",
+      "title": "Some -ire verbs add -isc-",
+      "body": "Many -ire verbs, like **capire** and **finire**, add **-isc-** in every form except *noi* and *voi*.",
+      "table": {
+        "columns": [
+          "",
+          "capire"
+        ],
+        "rows": [
+          [
+            "io",
+            "cap**isco**"
+          ],
+          [
+            "tu",
+            "cap**isci**"
+          ],
+          [
+            "lui / lei",
+            "cap**isce**"
+          ],
+          [
+            "noi",
+            "cap**iamo**"
+          ],
+          [
+            "voi",
+            "cap**ite**"
+          ],
+          [
+            "loro",
+            "cap**iscono**"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Capisco l’italiano.",
+          "translation": "I understand Italian."
+        },
+        {
+          "text": "Il film finisce alle dieci.",
+          "translation": "The film ends at ten."
+        }
+      ]
+    },
+    {
+      "type": "match",
+      "prompt": "Match each subject with its form of scrivere.",
+      "pairs": [
+        [
+          "io",
+          "scrivo"
+        ],
+        [
+          "tu",
+          "scrivi"
+        ],
+        [
+          "noi",
+          "scriviamo"
+        ],
+        [
+          "loro",
+          "scrivono"
+        ]
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Loro ___ in centro.",
+      "translation": "They live in the centre.",
+      "options": [
+        "abitano",
+        "abitate",
+        "abita"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Do you understand the question?",
+      "answer": "Capisci la domanda?",
+      "distractors": [
+        "capite"
+      ]
+    },
+    {
+      "type": "cloze",
+      "text": "Voi [leggete] il giornale?",
+      "hint": "leggere",
+      "translation": "Do you all read the newspaper?"
+    }
+  ]
+}

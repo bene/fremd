@@ -1,0 +1,104 @@
+{
+  "format": "fremd.usage/1",
+  "id": "fr.book-verne",
+  "language": "fr",
+  "kind": "text",
+  "genre": "book",
+  "title": "Phileas Fogg, gentleman énigmatique",
+  "summary": "The opening of Around the World in Eighty Days: who is Phileas Fogg?",
+  "level": "C1",
+  "minutes": 4,
+  "source": {
+    "name": "Le Tour du monde en quatre-vingts jours",
+    "author": "Jules Verne",
+    "year": 1872,
+    "license": "Public domain"
+  },
+  "segments": [
+    {
+      "text": "En l’année 1872, la maison portant le numéro 7 de Saville-row, Burlington Gardens — maison dans laquelle Sheridan mourut en 1814 —, était habitée par Phileas Fogg, esq., l’un des membres les plus singuliers et les plus remarqués du Reform-Club de Londres, bien qu’il semblât prendre à tâche de ne rien faire qui pût attirer l’attention.",
+      "translation": "In the year 1872, the house at number 7 Saville Row, Burlington Gardens — the house in which Sheridan died in 1814 — was home to Phileas Fogg, Esq., one of the most peculiar and most noticed members of the Reform Club in London, although he seemed to make a point of doing nothing that might attract attention."
+    },
+    {
+      "text": "À l’un des plus grands orateurs qui honorent l’Angleterre, succédait donc ce Phileas Fogg, personnage énigmatique, dont on ne savait rien, sinon que c’était un fort galant homme et l’un des plus beaux gentlemen de la haute société anglaise.",
+      "translation": "So one of the greatest orators to honour England was followed by this Phileas Fogg, an enigmatic figure of whom nothing was known except that he was a most courteous man and one of the finest gentlemen of English high society."
+    },
+    {
+      "text": "On disait qu’il ressemblait à Byron — par la tête, car il était irréprochable quant aux pieds —, mais un Byron à moustaches et à favoris, un Byron impassible, qui aurait vécu mille ans sans vieillir.",
+      "translation": "People said he looked like Byron — in the head, for he was faultless as to the feet — but a Byron with a moustache and sideburns, an impassive Byron who could have lived a thousand years without ageing."
+    },
+    {
+      "text": "Anglais, à coup sûr, Phileas Fogg n’était peut-être pas Londonner. On ne l’avait jamais vu ni à la Bourse, ni à la Banque, ni dans aucun des comptoirs de la Cité.",
+      "translation": "English he certainly was, but perhaps not a Londoner. He had never been seen at the Stock Exchange, nor at the Bank, nor in any of the counting houses of the City."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "habité",
+      "meaning": "lived in"
+    },
+    {
+      "term": "singulier",
+      "meaning": "peculiar, odd"
+    },
+    {
+      "term": "attirer l’attention",
+      "meaning": "to attract attention"
+    },
+    {
+      "term": "énigmatique",
+      "meaning": "mysterious"
+    },
+    {
+      "term": "ressembler à",
+      "meaning": "to look like"
+    },
+    {
+      "term": "vieillir",
+      "meaning": "to grow old"
+    },
+    {
+      "term": "la Bourse",
+      "meaning": "stock exchange"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "Où habite Phileas Fogg ?",
+      "options": [
+        "À Saville-row, à Londres",
+        "Au Reform-Club",
+        "Dans la Cité"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "statement": "Phileas Fogg aime attirer l’attention.",
+      "answer": false,
+      "explanation": "He seemed to make a point of doing nothing that might attract attention."
+    },
+    {
+      "type": "choice",
+      "prompt": "À qui ressemblait-il, selon les gens ?",
+      "options": [
+        "À Sheridan",
+        "À Byron",
+        "À un banquier"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "prompt": "Que savait-on de lui ?",
+      "options": [
+        "Presque rien",
+        "Toute sa vie",
+        "Qu’il travaillait à la Banque"
+      ],
+      "answer": 0,
+      "explanation": "*dont on ne savait rien, sinon que…*: nothing was known except that he was a gentleman."
+    }
+  ]
+}

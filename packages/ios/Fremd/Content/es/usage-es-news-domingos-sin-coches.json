@@ -1,0 +1,104 @@
+{
+  "format": "fremd.usage/1",
+  "id": "es.news-domingos-sin-coches",
+  "language": "es",
+  "kind": "text",
+  "genre": "news",
+  "title": "Domingos sin coches",
+  "summary": "A city closes its centre to cars on Sundays. Not everyone is happy about it.",
+  "level": "A2",
+  "minutes": 3,
+  "published": "2026-12-18",
+  "source": {
+    "name": "Fremd sample article",
+    "license": "Written for Fremd"
+  },
+  "segments": [
+    {
+      "text": "Desde este mes, el centro de Puerto Claro está cerrado a los coches todos los domingos, de nueve de la mañana a nueve de la noche. El ayuntamiento quiere reducir el ruido y la contaminación, y dar más espacio a los peatones y a las bicicletas.",
+      "translation": "Since this month, the centre of Puerto Claro has been closed to cars every Sunday, from nine in the morning to nine at night. The city council wants to cut noise and pollution and give more space to pedestrians and bicycles."
+    },
+    {
+      "text": "El primer domingo, miles de personas pasearon por las calles principales. Hubo mercados, música en las plazas y actividades para niños. «Es la primera vez que mis hijos montan en bici por aquí sin miedo», explica Marta, una vecina del barrio antiguo.",
+      "translation": "On the first Sunday, thousands of people strolled through the main streets. There were markets, music in the squares and activities for children. “It's the first time my kids have ridden their bikes here without being scared,” says Marta, who lives in the old quarter."
+    },
+    {
+      "text": "Pero no todos están contentos. Algunos comerciantes dicen que venden menos porque sus clientes no pueden aparcar cerca. El ayuntamiento responde que los autobuses son gratis los domingos y que va a abrir dos aparcamientos nuevos en las afueras.",
+      "translation": "But not everyone is happy. Some shopkeepers say they're selling less because their customers can't park nearby. The council replies that buses are free on Sundays and that it will open two new car parks on the outskirts."
+    },
+    {
+      "text": "La medida es una prueba de seis meses. En junio, los vecinos van a votar si quieren continuar.",
+      "translation": "The measure is a six-month trial. In June, residents will vote on whether to keep it."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "el ayuntamiento",
+      "meaning": "city council"
+    },
+    {
+      "term": "el peatón",
+      "meaning": "pedestrian"
+    },
+    {
+      "term": "el comerciante",
+      "meaning": "shopkeeper"
+    },
+    {
+      "term": "aparcar",
+      "meaning": "to park"
+    },
+    {
+      "term": "las afueras",
+      "meaning": "the outskirts"
+    },
+    {
+      "term": "la medida",
+      "meaning": "measure"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuándo está cerrado el centro a los coches?",
+      "options": [
+        "Todos los días",
+        "Los domingos",
+        "Los fines de semana"
+      ],
+      "answer": 1,
+      "explanation": "«…cerrado a los coches **todos los domingos**»."
+    },
+    {
+      "type": "truefalse",
+      "statement": "Los autobuses son gratis los domingos.",
+      "answer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Por qué están descontentos algunos comerciantes?",
+      "options": [
+        "Porque hay demasiado ruido",
+        "Porque venden menos",
+        "Porque no hay autobuses"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "truefalse",
+      "statement": "La medida ya es definitiva.",
+      "answer": false,
+      "explanation": "It's a six-month trial (*una prueba de seis meses*), and residents vote in June."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Qué significa «sin miedo»?",
+      "options": [
+        "without fear",
+        "without money",
+        "with friends"
+      ],
+      "answer": 0
+    }
+  ]
+}

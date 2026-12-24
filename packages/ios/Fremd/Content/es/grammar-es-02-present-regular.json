@@ -1,0 +1,157 @@
+{
+  "format": "fremd.grammar/1",
+  "id": "es.present-regular",
+  "language": "es",
+  "title": "Present tense: -ar, -er, -ir",
+  "summary": "Three families of regular verbs and the endings that say who is doing it.",
+  "level": "A1",
+  "unit": "First steps",
+  "order": 2,
+  "minutes": 6,
+  "steps": [
+    {
+      "type": "explain",
+      "title": "Three families of verbs",
+      "body": "Spanish verbs end in **-ar**, **-er** or **-ir**. For the present tense, drop that ending and add the one for the person.",
+      "table": {
+        "columns": [
+          "",
+          "hablar",
+          "comer",
+          "vivir"
+        ],
+        "rows": [
+          [
+            "yo",
+            "habl**o**",
+            "com**o**",
+            "viv**o**"
+          ],
+          [
+            "tú",
+            "habl**as**",
+            "com**es**",
+            "viv**es**"
+          ],
+          [
+            "él / ella / usted",
+            "habl**a**",
+            "com**e**",
+            "viv**e**"
+          ],
+          [
+            "nosotros",
+            "habl**amos**",
+            "com**emos**",
+            "viv**imos**"
+          ],
+          [
+            "vosotros",
+            "habl**áis**",
+            "com**éis**",
+            "viv**ís**"
+          ],
+          [
+            "ellos / ustedes",
+            "habl**an**",
+            "com**en**",
+            "viv**en**"
+          ]
+        ]
+      },
+      "tip": "-er and -ir verbs share every ending except *nosotros* and *vosotros*."
+    },
+    {
+      "type": "cloze",
+      "text": "Yo [hablo] tres idiomas.",
+      "hint": "hablar",
+      "translation": "I speak three languages."
+    },
+    {
+      "type": "cloze",
+      "text": "¿Tú [vives] en Madrid?",
+      "hint": "vivir",
+      "translation": "Do you live in Madrid?"
+    },
+    {
+      "type": "choice",
+      "prompt": "Nosotros ___ pizza los viernes.",
+      "translation": "We eat pizza on Fridays.",
+      "options": [
+        "comemos",
+        "comen",
+        "comimos"
+      ],
+      "answer": 0,
+      "explanation": "With *nosotros*, -er verbs end in **-emos**."
+    },
+    {
+      "type": "explain",
+      "title": "Where did the subject go?",
+      "body": "The ending already shows who is acting, so Spanish usually drops *yo, tú, él*. Keep the pronoun only to stress it or to avoid confusion.",
+      "examples": [
+        {
+          "text": "Trabajo en una oficina.",
+          "translation": "I work in an office."
+        },
+        {
+          "text": "¿Escribes muchos correos?",
+          "translation": "Do you write a lot of emails?"
+        },
+        {
+          "text": "Ella estudia, pero él trabaja.",
+          "translation": "She studies, but he works."
+        }
+      ]
+    },
+    {
+      "type": "match",
+      "prompt": "Match each subject with its form of beber.",
+      "pairs": [
+        [
+          "yo",
+          "bebo"
+        ],
+        [
+          "tú",
+          "bebes"
+        ],
+        [
+          "nosotros",
+          "bebemos"
+        ],
+        [
+          "ellos",
+          "beben"
+        ]
+      ]
+    },
+    {
+      "type": "cloze",
+      "text": "Mis padres [trabajan] mucho.",
+      "hint": "trabajar",
+      "translation": "My parents work a lot.",
+      "explanation": "*Mis padres* means *ellos*, so: **trabajan**."
+    },
+    {
+      "type": "order",
+      "prompt": "We live near the beach.",
+      "answer": "Vivimos cerca de la playa.",
+      "distractors": [
+        "Viven"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Usted ___ muy bien.",
+      "translation": "You (formal) dance very well.",
+      "options": [
+        "bailas",
+        "baila",
+        "bailan"
+      ],
+      "answer": 1,
+      "explanation": "*Usted* takes the same form as *él* and *ella*: **baila**."
+    }
+  ]
+}

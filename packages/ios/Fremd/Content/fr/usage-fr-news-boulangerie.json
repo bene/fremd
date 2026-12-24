@@ -1,0 +1,98 @@
+{
+  "format": "fremd.usage/1",
+  "id": "fr.news-boulangerie",
+  "language": "fr",
+  "kind": "text",
+  "genre": "news",
+  "title": "La boulangerie qui ne jette plus rien",
+  "summary": "A baker finds a second life for yesterday’s bread.",
+  "level": "B1",
+  "minutes": 3,
+  "published": "2026-12-16",
+  "source": {
+    "name": "Fremd sample article",
+    "license": "Written for Fremd"
+  },
+  "segments": [
+    {
+      "text": "À Bellerive, petite ville de quatre mille habitants, la boulangerie de Sophie Martin ne jette plus un seul morceau de pain. Depuis septembre, tout ce qui n’est pas vendu le soir trouve une deuxième vie.",
+      "translation": "In Bellerive, a small town of four thousand people, Sophie Martin’s bakery no longer throws away a single piece of bread. Since September, everything left unsold in the evening gets a second life."
+    },
+    {
+      "text": "Le matin, les baguettes de la veille deviennent du pain perdu, vendu à moitié prix. Le reste part chaque soir à l’épicerie solidaire du quartier, qui le distribue gratuitement.",
+      "translation": "In the morning, the previous day’s baguettes become French toast, sold at half price. The rest goes every evening to the neighbourhood’s community grocery, which hands it out for free."
+    },
+    {
+      "text": "« Avant, je jetais presque dix kilos de pain par semaine. Ça me faisait mal au cœur », raconte la boulangère. Ses clients ont tout de suite adoré l’idée, et certains viennent maintenant exprès pour le pain perdu.",
+      "translation": "“Before, I threw away almost ten kilos of bread a week. It broke my heart,” the baker says. Her customers loved the idea straight away, and some now come specially for the French toast."
+    },
+    {
+      "text": "D’autres commerçants de la ville veulent suivre l’exemple : le marchand de fruits et légumes prépare déjà des soupes avec les légumes un peu abîmés.",
+      "translation": "Other shopkeepers in town want to follow her lead: the greengrocer is already making soups from slightly bruised vegetables."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "jeter",
+      "meaning": "to throw away"
+    },
+    {
+      "term": "la veille",
+      "meaning": "the day before"
+    },
+    {
+      "term": "le pain perdu",
+      "meaning": "French toast"
+    },
+    {
+      "term": "à moitié prix",
+      "meaning": "at half price"
+    },
+    {
+      "term": "exprès",
+      "meaning": "on purpose, specially"
+    },
+    {
+      "term": "abîmé",
+      "meaning": "damaged, bruised"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "Que devient le pain de la veille, le matin ?",
+      "options": [
+        "Du pain perdu",
+        "Des croissants",
+        "De la soupe"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "statement": "L’épicerie solidaire vend le pain à moitié prix.",
+      "answer": false,
+      "explanation": "The community grocery gives it away (*gratuitement*); it’s the French toast that’s half price."
+    },
+    {
+      "type": "choice",
+      "prompt": "Combien de pain la boulangère jetait-elle avant ?",
+      "options": [
+        "Un kilo par jour",
+        "Presque dix kilos par semaine",
+        "Dix baguettes par mois"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "prompt": "Que fait le marchand de fruits et légumes ?",
+      "options": [
+        "Il vend du pain",
+        "Il prépare des soupes",
+        "Il ferme le soir"
+      ],
+      "answer": 1
+    }
+  ]
+}

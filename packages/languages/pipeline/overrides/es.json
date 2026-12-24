@@ -1,0 +1,693 @@
+{
+ "min_share": 0.03,
+ "min_share_function_words": 0.005,
+ "source_weights": {
+  "subs": 0.5,
+  "news": 0.25,
+  "wiki": 0.25
+ },
+ "dispersion_cap": {
+  "subs": 8,
+  "news": 8,
+  "wiki": 3
+ },
+ "normalize": {
+  "sólo": "solo",
+  "fué": "fue",
+  "dió": "dio",
+  "vió": "vio",
+  "fuí": "fui",
+  "guión": "guion"
+ },
+ "abbreviations": {
+  "sr": "señor",
+  "sra": "señor",
+  "srta": "señorita",
+  "dr": "doctor",
+  "dra": "doctor",
+  "ud": [
+   "usted",
+   "pron"
+  ],
+  "uds": [
+   "ustedes",
+   "pron"
+  ],
+  "vd": [
+   "usted",
+   "pron"
+  ],
+  "vds": [
+   "ustedes",
+   "pron"
+  ]
+ },
+ "interjection_stoplist": [
+  "oh",
+  "ah",
+  "eh",
+  "uh",
+  "um",
+  "mm",
+  "mmm",
+  "hmm",
+  "hm",
+  "ja",
+  "jaja",
+  "jajaja",
+  "jajajaja",
+  "je",
+  "jeje",
+  "ji",
+  "uf",
+  "bah",
+  "puf",
+  "ey",
+  "hey",
+  "ok",
+  "okay",
+  "okey",
+  "wow",
+  "ups",
+  "oops",
+  "huh",
+  "ha",
+  "aah",
+  "ahh",
+  "ohh",
+  "oooh",
+  "ooh",
+  "uau",
+  "guau",
+  "shh",
+  "sh",
+  "psst",
+  "pst",
+  "ehh",
+  "mmmm",
+  "aja",
+  "ajá",
+  "yeah",
+  "yay",
+  "bla"
+ ],
+ "propn_keep": [
+  "dios"
+ ],
+ "feminine_keep_separate": [
+  "rata",
+  "paloma",
+  "lola",
+  "cabra",
+  "mona",
+  "tata",
+  "lora",
+  "negrita",
+  "diva",
+  "momia",
+  "cuca",
+  "paca",
+  "tita",
+  "matrona",
+  "orca",
+  "cucha",
+  "señorita",
+  "minina",
+  "suricata",
+  "venada",
+  "gocha",
+  "jaña",
+  "fámula",
+  "chozna",
+  "cipota",
+  "pantalonera",
+  "burrera",
+  "esparraguera",
+  "macaca",
+  "chiquita"
+ ],
+ "nominal_infinitives": [
+  "poder",
+  "deber",
+  "ser",
+  "pesar",
+  "parecer",
+  "amanecer",
+  "atardecer",
+  "anochecer",
+  "placer",
+  "saber",
+  "haber",
+  "querer",
+  "cantar"
+ ],
+ "verb_form": {},
+ "form_lemma": {
+  "joder": [
+   "joder",
+   "verb",
+   "verb"
+  ],
+  "detente": [
+   "detener",
+   "verb",
+   "verb"
+  ],
+  "des": [
+   "dar",
+   "verb",
+   "verb"
+  ],
+  "mediados": [
+   "mediados",
+   "other",
+   "noun"
+  ],
+  "vacaciones": [
+   "vacaciones",
+   "other",
+   "noun"
+  ],
+  "finanzas": [
+   "finanzas",
+   "other",
+   "noun"
+  ],
+  "embarazada": [
+   "embarazada",
+   "other",
+   "adj"
+  ],
+  "embarazadas": [
+   "embarazada",
+   "other",
+   "adj"
+  ],
+  "sexy": [
+   "sexy",
+   "other",
+   "adj"
+  ],
+  "así": [
+   "así",
+   "other",
+   "adv"
+  ],
+  "mía": [
+   "mío",
+   "other",
+   "pron"
+  ],
+  "mío": [
+   "mío",
+   "other",
+   "pron"
+  ],
+  "mías": [
+   "mío",
+   "other",
+   "pron"
+  ],
+  "míos": [
+   "mío",
+   "other",
+   "pron"
+  ],
+  "eres": [
+   "ser",
+   "verb",
+   "verb"
+  ],
+  "sabes": [
+   "saber",
+   "verb",
+   "verb"
+  ],
+  "dan": [
+   "dar",
+   "verb",
+   "verb"
+  ],
+  "ves": [
+   "ver",
+   "verb",
+   "verb"
+  ],
+  "mientes": [
+   "mentir",
+   "verb",
+   "verb"
+  ],
+  "miente": [
+   "mentir",
+   "verb",
+   "verb"
+  ],
+  "contesta": [
+   "contestar",
+   "verb",
+   "verb"
+  ],
+  "contestas": [
+   "contestar",
+   "verb",
+   "verb"
+  ],
+  "mira": [
+   "mirar",
+   "verb",
+   "verb"
+  ],
+  "miras": [
+   "mirar",
+   "verb",
+   "verb"
+  ],
+  "podes": [
+   "poder",
+   "verb",
+   "verb"
+  ],
+  "ganas": [
+   "ganas",
+   "other",
+   "noun"
+  ],
+  "vete": [
+   "ir",
+   "verb",
+   "verb"
+  ],
+  "viste": [
+   "ver",
+   "verb",
+   "verb"
+  ],
+  "vengo": [
+   "venir",
+   "verb",
+   "verb"
+  ],
+  "vengas": [
+   "venir",
+   "verb",
+   "verb"
+  ],
+  "venga": [
+   "venir",
+   "verb",
+   "verb"
+  ],
+  "vengamos": [
+   "venir",
+   "verb",
+   "verb"
+  ],
+  "vengáis": [
+   "venir",
+   "verb",
+   "verb"
+  ],
+  "vengan": [
+   "venir",
+   "verb",
+   "verb"
+  ],
+  "pare": [
+   "parar",
+   "verb",
+   "verb"
+  ],
+  "paren": [
+   "parar",
+   "verb",
+   "verb"
+  ],
+  "date": [
+   "dar",
+   "verb",
+   "verb"
+  ],
+  "diste": [
+   "dar",
+   "verb",
+   "verb"
+  ],
+  "eras": [
+   "ser",
+   "verb",
+   "verb"
+  ]
+ },
+ "merge_lemmas": {
+  "órden": "orden",
+  "período": "periodo",
+  "vídeo": "video",
+  "super": "súper",
+  "caracter": "carácter",
+  "chica": "chico",
+  "novia": "novio",
+  "amiga": "amigo",
+  "prima": "primo",
+  "ministra": "ministro",
+  "maestra": "maestro",
+  "loca": "loco",
+  "perra": "perro",
+  "buena": "bueno",
+  "ocupada": "ocupado",
+  "fría": "frío",
+  "santa": "santo",
+  "sexi": "sexy",
+  "vacación": "vacaciones",
+  "finanza": "finanzas",
+  "embarazado": "embarazada",
+  "mediado": "mediados",
+  "prostituto": "prostituta",
+  "datos": "dato",
+  "media": "medio",
+  "gana": "ganas",
+  "directora": "director",
+  "presidenta": "presidente",
+  "doctora": "doctor",
+  "autora": "autor",
+  "bailarina": "bailarín",
+  "roja": "rojo",
+  "alta": "alto",
+  "letras": "letra",
+  "bebe": "bebé"
+ },
+ "exclude_forms": [
+  "jaja",
+  "jajaja",
+  "jajajaja",
+  "jeje",
+  "xd",
+  "xD",
+  "lol",
+  "sub",
+  "anti",
+  "pre",
+  "post",
+  "vs",
+  "at",
+  "io",
+  "ío",
+  "re",
+  "eva",
+  "etc",
+  "km",
+  "eeuu",
+  "http",
+  "https",
+  "www",
+  "com",
+  "to",
+  "do",
+  "tv",
+  "tony",
+  "et",
+  "mm",
+  "am",
+  "pm",
+  "pc",
+  "cd",
+  "ma",
+  "iphone",
+  "whatsapp",
+  "man",
+  "go",
+  "so",
+  "charles",
+  "nasa",
+  "dvd",
+  "bla",
+  "eta",
+  "ca",
+  "pete",
+  "lisa",
+  "tabasco",
+  "vega",
+  "kirchnerista",
+  "pp",
+  "ere",
+  "lit"
+ ],
+ "exclude_lemmas": [
+  "ío",
+  "at",
+  "paúl",
+  "habano",
+  "abecé",
+  "prest",
+  "etilvinilacetato",
+  "as",
+  "vs",
+  "ve|other",
+  "pp",
+  "tv",
+  "ere",
+  "kirchnerista",
+  "asir",
+  "miar",
+  "vega"
+ ],
+ "labels": {
+  "donde": "adv",
+  "dónde": "adv",
+  "cómo": "adv",
+  "cuándo": "adv",
+  "adonde": "adv",
+  "adónde": "adv",
+  "ambos": "det",
+  "nosotros": "pron",
+  "vosotros": "pron",
+  "usted": "pron",
+  "ustedes": "pron",
+  "vos": "pron",
+  "el": "art",
+  "un": "art",
+  "así": "adv",
+  "medio": "adj/noun"
+ },
+ "share": {
+  "era": [
+   "noun",
+   {
+    "subs": 0.0062,
+    "news": 0.027,
+    "wiki": 0.018
+   }
+  ],
+  "ser": [
+   "noun",
+   {
+    "subs": 0.019,
+    "news": 0.021,
+    "wiki": 0.021
+   }
+  ]
+ },
+ "glosses": {
+  "que|conj/pron": {
+   "gloss": "that, which, than"
+  },
+  "y|conj": {
+   "gloss": "and"
+  },
+  "se|pron": {
+   "gloss": "himself, herself, oneself (reflexive)"
+  },
+  "haber|verb": {
+   "gloss": "to have (auxiliary), there is/are"
+  },
+  "lo|pron": {
+   "gloss": "him, it, you (formal)"
+  },
+  "su|det": {
+   "gloss": "his, her, its, their, your (formal)"
+  },
+  "me|pron": {
+   "gloss": "me, myself"
+  },
+  "tener|verb": {
+   "gloss": "to have"
+  },
+  "ir|verb": {
+   "gloss": "to go"
+  },
+  "pero|conj": {
+   "gloss": "but"
+  },
+  "te|pron": {
+   "gloss": "you, yourself"
+  },
+  "si|conj": {
+   "gloss": "if, whether"
+  },
+  "mi|det": {
+   "gloss": "my"
+  },
+  "tu|det": {
+   "gloss": "your"
+  },
+  "eso|pron": {
+   "gloss": "that"
+  },
+  "muy|adv": {
+   "gloss": "very"
+  },
+  "ya|adv": {
+   "gloss": "already, now, anymore"
+  },
+  "bueno|adj/interj": {
+   "gloss": "good; well, OK"
+  },
+  "sí|interj/adv": {
+   "gloss": "yes"
+  },
+  "esto|pron": {
+   "gloss": "this"
+  },
+  "día|noun": {
+   "gloss": "day"
+  },
+  "dos|num": {
+   "gloss": "two"
+  },
+  "la|pron": {
+   "gloss": "her, it, you (formal)"
+  },
+  "ellos|pron": {
+   "gloss": "they, them"
+  },
+  "ti|pron": {
+   "gloss": "you (after a preposition)"
+  },
+  "usted|pron": {
+   "gloss": "you (formal)"
+  },
+  "gustar|verb": {
+   "gloss": "to like, to please"
+  },
+  "amigo|noun": {
+   "gloss": "friend"
+  },
+  "persona|noun": {
+   "gloss": "person"
+  },
+  "venir|verb": {
+   "gloss": "to come"
+  },
+  "siempre|adv": {
+   "gloss": "always"
+  },
+  "hecho|noun/adj": {
+   "gloss": "fact, deed; done"
+  },
+  "cual|pron": {
+   "gloss": "which"
+  },
+  "vacaciones|noun": {
+   "gloss": "holidays, vacation"
+  },
+  "embarazada|adj": {
+   "gloss": "pregnant"
+  },
+  "sexy|adj": {
+   "gloss": "sexy"
+  },
+  "finanzas|noun": {
+   "gloss": "finances"
+  },
+  "importante|adj": {
+   "gloss": "important"
+  },
+  "punto|noun": {
+   "gloss": "point, dot, full stop"
+  },
+  "mano|noun": {
+   "gloss": "hand"
+  },
+  "cuenta|noun": {
+   "gloss": "bill, account, count"
+  },
+  "favor|noun": {
+   "gloss": "favor"
+  },
+  "quedar|verb": {
+   "gloss": "to stay, to remain, to be left"
+  },
+  "llamar|verb": {
+   "gloss": "to call"
+  },
+  "primero|adj": {
+   "gloss": "first"
+  },
+  "dar|verb": {
+   "gloss": "to give"
+  },
+  "gente|noun": {
+   "gloss": "people"
+  },
+  "mayor|adj": {
+   "gloss": "older, bigger, main"
+  },
+  "estado|noun": {
+   "gloss": "state"
+  },
+  "partido|noun": {
+   "gloss": "match, game, (political) party"
+  },
+  "dejar|verb": {
+   "gloss": "to leave, to let"
+  },
+  "tanto|adv/noun": {
+   "gloss": "so much, so many"
+  },
+  "le|pron": {
+   "gloss": "(to) him, (to) her, (to) you"
+  },
+  "nos|pron": {
+   "gloss": "us, ourselves"
+  },
+  "uno|pron": {
+   "gloss": "one, someone"
+  },
+  "como|conj": {
+   "gloss": "as, like, since"
+  },
+  "más|adv": {
+   "gloss": "more, most"
+  },
+  "cómo|adv": {
+   "gloss": "how"
+  },
+  "ni|conj": {
+   "gloss": "nor, not even"
+  },
+  "quién|pron": {
+   "gloss": "who"
+  },
+  "tal|noun": {
+   "gloss": "such"
+  },
+  "hora|noun": {
+   "gloss": "hour, time"
+  },
+  "medio|adj/noun": {
+   "gloss": "half, middle, average"
+  },
+  "follar|verb": {
+   "gloss": "to have sex (vulgar)"
+  },
+  "ahí|adv": {
+   "gloss": "there"
+  },
+  "durante|prep": {
+   "gloss": "during, for"
+  },
+  "ganar|verb": {
+   "gloss": "to win, to earn"
+  }
+ }
+}

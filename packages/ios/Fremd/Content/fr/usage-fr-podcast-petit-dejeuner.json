@@ -1,0 +1,136 @@
+{
+  "format": "fremd.usage/1",
+  "id": "fr.podcast-petit-dejeuner",
+  "language": "fr",
+  "kind": "audio",
+  "genre": "podcast",
+  "title": "Le petit-déjeuner",
+  "summary": "Two colleagues compare their breakfast habits.",
+  "level": "B1",
+  "minutes": 2,
+  "source": {
+    "name": "Fremd sample podcast",
+    "license": "Written for Fremd, read by system voices"
+  },
+  "media": {
+    "src": "usage-fr-podcast-petit-dejeuner.m4a",
+    "duration": 41.98
+  },
+  "segments": [
+    {
+      "speaker": "Claire",
+      "text": "Thomas, qu’est-ce que tu as mangé ce matin ?",
+      "translation": "Thomas, what did you have this morning?",
+      "start": 0.35,
+      "end": 2.86
+    },
+    {
+      "speaker": "Thomas",
+      "text": "Rien du tout. Juste un café noir, debout dans la cuisine. Et toi ?",
+      "translation": "Nothing at all. Just a black coffee, standing in the kitchen. And you?",
+      "start": 3.56,
+      "end": 8.17
+    },
+    {
+      "speaker": "Claire",
+      "text": "Moi, je ne peux pas commencer la journée sans un vrai petit-déjeuner : une tartine avec du beurre et de la confiture, un jus d’orange et un grand bol de café au lait.",
+      "translation": "I can’t start the day without a proper breakfast: bread with butter and jam, an orange juice and a big bowl of milky coffee.",
+      "start": 8.87,
+      "end": 17.86
+    },
+    {
+      "speaker": "Thomas",
+      "text": "Un bol ? Comme mes grands-parents !",
+      "translation": "A bowl? Like my grandparents!",
+      "start": 18.56,
+      "end": 20.42
+    },
+    {
+      "speaker": "Claire",
+      "text": "Exactement. J’y trempe ma tartine. C’est ce que je préfère.",
+      "translation": "Exactly. I dunk my bread in it. That’s my favourite part.",
+      "start": 21.12,
+      "end": 25.57
+    },
+    {
+      "speaker": "Thomas",
+      "text": "Le week-end, je fais un effort. Je vais à la boulangerie et j’achète des croissants pour toute la famille.",
+      "translation": "At the weekend I make an effort. I go to the bakery and buy croissants for the whole family.",
+      "start": 26.27,
+      "end": 32.5
+    },
+    {
+      "speaker": "Claire",
+      "text": "Tu vois, tu es plus traditionnel que tu ne le crois.",
+      "translation": "You see, you’re more traditional than you think.",
+      "start": 33.2,
+      "end": 36.28
+    },
+    {
+      "speaker": "Thomas",
+      "text": "Peut-être. Mais en semaine, je préfère dormir dix minutes de plus !",
+      "translation": "Maybe. But on weekdays I’d rather sleep ten minutes longer!",
+      "start": 36.98,
+      "end": 41.38
+    }
+  ],
+  "glossary": [
+    {
+      "term": "le petit-déjeuner",
+      "meaning": "breakfast"
+    },
+    {
+      "term": "une tartine",
+      "meaning": "slice of bread with a spread"
+    },
+    {
+      "term": "la confiture",
+      "meaning": "jam"
+    },
+    {
+      "term": "tremper",
+      "meaning": "to dunk"
+    },
+    {
+      "term": "en semaine",
+      "meaning": "on weekdays"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "Qu’est-ce que Thomas a pris ce matin ?",
+      "options": [
+        "Un café noir",
+        "Des croissants",
+        "Un bol de café au lait"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "statement": "Claire boit son café dans un bol.",
+      "answer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "Que fait Thomas le week-end ?",
+      "options": [
+        "Il dort plus longtemps",
+        "Il achète des croissants",
+        "Il ne mange rien"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "prompt": "Pourquoi Thomas ne mange-t-il pas en semaine ?",
+      "options": [
+        "Il n’aime pas le pain",
+        "Il préfère dormir plus",
+        "Il n’a pas faim"
+      ],
+      "answer": 1
+    }
+  ]
+}

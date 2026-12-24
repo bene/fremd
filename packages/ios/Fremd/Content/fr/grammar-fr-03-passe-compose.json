@@ -1,0 +1,188 @@
+{
+  "format": "fremd.grammar/1",
+  "id": "fr.passe-compose",
+  "language": "fr",
+  "title": "Passé composé: avoir or être",
+  "summary": "Say what happened, and pick the right helper verb.",
+  "level": "A2",
+  "unit": "Talking about the past",
+  "order": 3,
+  "minutes": 7,
+  "steps": [
+    {
+      "type": "explain",
+      "title": "Talking about what happened",
+      "body": "The **passé composé** tells what happened. It has two parts: **avoir** (or *être*) in the present, plus the past participle. For -er verbs the participle ends in **-é**.",
+      "table": {
+        "columns": [
+          "",
+          "avoir",
+          "participle"
+        ],
+        "rows": [
+          [
+            "j’",
+            "ai",
+            "mangé"
+          ],
+          [
+            "tu",
+            "as",
+            "mangé"
+          ],
+          [
+            "il / elle",
+            "a",
+            "mangé"
+          ],
+          [
+            "nous",
+            "avons",
+            "mangé"
+          ],
+          [
+            "vous",
+            "avez",
+            "mangé"
+          ],
+          [
+            "ils / elles",
+            "ont",
+            "mangé"
+          ]
+        ],
+        "highlight": 1
+      },
+      "examples": [
+        {
+          "text": "J’ai mangé une crêpe.",
+          "translation": "I ate a crêpe."
+        },
+        {
+          "text": "Nous avons regardé un film.",
+          "translation": "We watched a film."
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "text": "Hier, j’[ai] travaillé tard.",
+      "hint": "avoir",
+      "translation": "Yesterday I worked late."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle ___ acheté du pain.",
+      "translation": "She bought some bread.",
+      "options": [
+        "a",
+        "est",
+        "as"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "explain",
+      "title": "Verbs of movement take être",
+      "body": "A small group of verbs, mostly about coming and going, use **être**: *aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber*. With *être*, the participle agrees with the subject like an adjective.",
+      "table": {
+        "columns": [
+          "",
+          "être",
+          "participle"
+        ],
+        "rows": [
+          [
+            "je",
+            "suis",
+            "allé(e)"
+          ],
+          [
+            "tu",
+            "es",
+            "allé(e)"
+          ],
+          [
+            "il / elle",
+            "est",
+            "allé / allée"
+          ],
+          [
+            "nous",
+            "sommes",
+            "allé(e)s"
+          ],
+          [
+            "vous",
+            "êtes",
+            "allé(e)(s)"
+          ],
+          [
+            "ils / elles",
+            "sont",
+            "allés / allées"
+          ]
+        ],
+        "highlight": 1
+      },
+      "examples": [
+        {
+          "text": "Elle est arrivée à huit heures.",
+          "translation": "She arrived at eight o’clock."
+        },
+        {
+          "text": "Ils sont partis tôt.",
+          "translation": "They left early."
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Nous ___ allés au cinéma.",
+      "translation": "We went to the cinema.",
+      "options": [
+        "avons",
+        "sommes"
+      ],
+      "answer": 1,
+      "explanation": "*Aller* takes **être**."
+    },
+    {
+      "type": "choice",
+      "prompt": "Tu ___ fini tes devoirs ?",
+      "translation": "Have you finished your homework?",
+      "options": [
+        "as",
+        "es"
+      ],
+      "answer": 0,
+      "explanation": "*Finir* takes **avoir**: *tu as fini*."
+    },
+    {
+      "type": "choice",
+      "prompt": "Marie est ___ en retard.",
+      "translation": "Marie arrived late.",
+      "options": [
+        "arrivé",
+        "arrivée",
+        "arrivés"
+      ],
+      "answer": 1,
+      "explanation": "With *être*, the participle agrees: Marie is feminine, so **arrivée**."
+    },
+    {
+      "type": "order",
+      "prompt": "They went to the beach.",
+      "answer": "Ils sont allés à la plage.",
+      "distractors": [
+        "ont"
+      ]
+    },
+    {
+      "type": "truefalse",
+      "statement": "*J’ai allé* is correct French.",
+      "answer": false,
+      "explanation": "*Aller* takes être: **je suis allé(e)**."
+    }
+  ]
+}

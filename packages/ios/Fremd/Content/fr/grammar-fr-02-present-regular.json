@@ -1,0 +1,149 @@
+{
+  "format": "fremd.grammar/1",
+  "id": "fr.present-regular",
+  "language": "fr",
+  "title": "Present tense of -er verbs",
+  "summary": "The biggest verb family, and its mostly silent endings.",
+  "level": "A1",
+  "unit": "First steps",
+  "order": 2,
+  "minutes": 6,
+  "steps": [
+    {
+      "type": "explain",
+      "title": "The biggest verb family",
+      "body": "Most French verbs end in **-er**, and almost all of them follow one pattern: drop *-er* and add the ending.",
+      "table": {
+        "columns": [
+          "",
+          "parler",
+          "aimer"
+        ],
+        "rows": [
+          [
+            "je / j’",
+            "parl**e**",
+            "aim**e**"
+          ],
+          [
+            "tu",
+            "parl**es**",
+            "aim**es**"
+          ],
+          [
+            "il / elle / on",
+            "parl**e**",
+            "aim**e**"
+          ],
+          [
+            "nous",
+            "parl**ons**",
+            "aim**ons**"
+          ],
+          [
+            "vous",
+            "parl**ez**",
+            "aim**ez**"
+          ],
+          [
+            "ils / elles",
+            "parl**ent**",
+            "aim**ent**"
+          ]
+        ]
+      },
+      "tip": "*-e, -es* and *-ent* are silent: *parle, parles, parlent* all sound the same."
+    },
+    {
+      "type": "cloze",
+      "text": "Je [parle] un peu français.",
+      "hint": "parler",
+      "translation": "I speak a little French."
+    },
+    {
+      "type": "cloze",
+      "text": "Nous [habitons] à Lyon.",
+      "hint": "habiter",
+      "translation": "We live in Lyon."
+    },
+    {
+      "type": "choice",
+      "prompt": "Vous ___ le café ?",
+      "translation": "Do you like coffee?",
+      "options": [
+        "aimez",
+        "aimes",
+        "aiment"
+      ],
+      "answer": 0,
+      "explanation": "With *vous*, the ending is **-ez**."
+    },
+    {
+      "type": "explain",
+      "title": "Je becomes j’",
+      "body": "Before a vowel or a silent *h*, **je** becomes **j’**. In speech, **on** often replaces *nous*.",
+      "examples": [
+        {
+          "text": "J’aime la musique.",
+          "translation": "I like music."
+        },
+        {
+          "text": "J’habite à Paris.",
+          "translation": "I live in Paris."
+        },
+        {
+          "text": "On mange à midi.",
+          "translation": "We eat at noon."
+        }
+      ]
+    },
+    {
+      "type": "match",
+      "prompt": "Match each subject with its form of regarder.",
+      "pairs": [
+        [
+          "je",
+          "regarde"
+        ],
+        [
+          "tu",
+          "regardes"
+        ],
+        [
+          "nous",
+          "regardons"
+        ],
+        [
+          "vous",
+          "regardez"
+        ]
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Ils ___ dans un restaurant.",
+      "translation": "They work in a restaurant.",
+      "options": [
+        "travaillent",
+        "travaillons",
+        "travailles"
+      ],
+      "answer": 0,
+      "explanation": "With *ils*, the ending is **-ent** (silent)."
+    },
+    {
+      "type": "order",
+      "prompt": "We are looking for the station.",
+      "answer": "Nous cherchons la gare.",
+      "distractors": [
+        "cherchez"
+      ]
+    },
+    {
+      "type": "cloze",
+      "text": "Tu [écoutes] la radio ?",
+      "hint": "écouter",
+      "translation": "Are you listening to the radio?"
+    }
+  ]
+}

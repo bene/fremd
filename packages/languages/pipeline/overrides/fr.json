@@ -1,0 +1,732 @@
+{
+ "min_share": 0.03,
+ "min_share_function_words": 0.005,
+ "source_weights": {
+  "subs": 0.5,
+  "news": 0.25,
+  "wiki": 0.25
+ },
+ "dispersion_cap": {
+  "subs": 8,
+  "news": 8,
+  "wiki": 3
+ },
+ "normalize": {
+  "oeil": "œil",
+  "oeuvre": "œuvre",
+  "oeuvres": "œuvres",
+  "coeur": "cœur",
+  "coeurs": "cœurs",
+  "soeur": "sœur",
+  "soeurs": "sœurs",
+  "boeuf": "bœuf",
+  "noeud": "nœud",
+  "voeu": "vœu",
+  "voeux": "vœux",
+  "oeuf": "œuf",
+  "oeufs": "œufs",
+  "moeurs": "mœurs",
+  "manoeuvre": "manœuvre",
+  "ca": "ça",
+  "ouai": "ouais",
+  "qu": "qu'",
+  "voila": "voilà"
+ },
+ "abbreviations": {
+  "m": "monsieur",
+  "mme": "madame",
+  "mmes": "madame",
+  "mlle": "mademoiselle",
+  "mlles": "mademoiselle",
+  "dr": "docteur",
+  "mr": "monsieur"
+ },
+ "interjection_stoplist": [
+  "oh",
+  "ah",
+  "eh",
+  "euh",
+  "heu",
+  "hum",
+  "hmm",
+  "hm",
+  "mm",
+  "mmm",
+  "mmmm",
+  "hé",
+  "hey",
+  "ho",
+  "ohh",
+  "ooh",
+  "oooh",
+  "ahh",
+  "aah",
+  "pff",
+  "pfff",
+  "ouf",
+  "bah",
+  "beurk",
+  "ok",
+  "okay",
+  "wow",
+  "oups",
+  "haha",
+  "hahaha",
+  "ha",
+  "hi",
+  "hihi",
+  "yeah",
+  "yay",
+  "bla",
+  "tss",
+  "psst",
+  "pst",
+  "hu",
+  "ha-ha"
+ ],
+ "propn_keep": [
+  "dieu"
+ ],
+ "feminine_keep_separate": [
+  "maîtresse"
+ ],
+ "nominal_infinitives": [
+  "être",
+  "avoir",
+  "pouvoir",
+  "devoir",
+  "savoir",
+  "vouloir",
+  "dîner",
+  "déjeuner",
+  "souper",
+  "goûter",
+  "souvenir",
+  "sourire",
+  "rire",
+  "devenir",
+  "avenir",
+  "plaisir",
+  "loisir",
+  "coucher",
+  "lever",
+  "baiser",
+  "manger",
+  "toucher"
+ ],
+ "verb_form": {},
+ "form_lemma": {
+  "tu": [
+   "tu",
+   "other",
+   "pron"
+  ],
+  "voilà": [
+   "voilà",
+   "other",
+   "prep"
+  ],
+  "voici": [
+   "voici",
+   "other",
+   "prep"
+  ],
+  "faites": [
+   "faire",
+   "verb",
+   "verb"
+  ],
+  "cas": [
+   "cas",
+   "other",
+   "noun"
+  ],
+  "cours": [
+   "cours",
+   "other",
+   "noun"
+  ],
+  "fils": [
+   "fils",
+   "other",
+   "noun"
+  ],
+  "fonds": [
+   "fonds",
+   "other",
+   "noun"
+  ],
+  "dire": [
+   "dire",
+   "verb",
+   "verb"
+  ],
+  "lire": [
+   "lire",
+   "verb",
+   "verb"
+  ],
+  "foutre": [
+   "foutre",
+   "verb",
+   "verb"
+  ],
+  "as": [
+   "avoir",
+   "verb",
+   "verb"
+  ],
+  "content": [
+   "content",
+   "other",
+   "adj"
+  ],
+  "contente": [
+   "content",
+   "other",
+   "adj"
+  ],
+  "contents": [
+   "content",
+   "other",
+   "adj"
+  ],
+  "contentes": [
+   "content",
+   "other",
+   "adj"
+  ],
+  "tiens": [
+   "tenir",
+   "verb",
+   "verb"
+  ],
+  "vacances": [
+   "vacances",
+   "other",
+   "noun"
+  ],
+  "chut": [
+   "chut",
+   "other",
+   "interj"
+  ],
+  "sois": [
+   "être",
+   "verb",
+   "verb"
+  ],
+  "désolée": [
+   "désolé",
+   "other",
+   "adj"
+  ],
+  "désolés": [
+   "désolé",
+   "other",
+   "adj"
+  ],
+  "désolées": [
+   "désolé",
+   "other",
+   "adj"
+  ],
+  "issu": [
+   "issu",
+   "other",
+   "adj"
+  ],
+  "réputé": [
+   "réputé",
+   "other",
+   "adj"
+  ],
+  "réputée": [
+   "réputé",
+   "other",
+   "adj"
+  ],
+  "réputés": [
+   "réputé",
+   "other",
+   "adj"
+  ],
+  "réputées": [
+   "réputé",
+   "other",
+   "adj"
+  ],
+  "censée": [
+   "censé",
+   "other",
+   "adj"
+  ],
+  "censés": [
+   "censé",
+   "other",
+   "adj"
+  ],
+  "censées": [
+   "censé",
+   "other",
+   "adj"
+  ],
+  "mets": [
+   "mettre",
+   "verb",
+   "verb"
+  ],
+  "pue": [
+   "puer",
+   "verb",
+   "verb"
+  ],
+  "etre": [
+   "être",
+   "verb",
+   "verb"
+  ]
+ },
+ "merge_lemmas": {
+  "parce": "parce que",
+  "tandis": "tandis que",
+  "enceint": "enceinte",
+  "connaitre": "connaître",
+  "paraitre": "paraître",
+  "ile": "île",
+  "boite": "boîte",
+  "age": "âge",
+  "surement": "sûrement",
+  "agé": "âgé",
+  "française": "français",
+  "noire": "noir",
+  "demie": "demi",
+  "parties": "partie",
+  "vacance": "vacances",
+  "blanche": "blanc",
+  "blonde": "blond",
+  "couilles": "couille"
+ },
+ "exclude_forms": [
+  "am",
+  "and",
+  "baby",
+  "bla-bla",
+  "cd",
+  "com",
+  "dvd",
+  "etc",
+  "facebook",
+  "for",
+  "google",
+  "hey",
+  "html",
+  "http",
+  "https",
+  "in",
+  "instagram",
+  "iphone",
+  "is",
+  "it",
+  "jsp",
+  "km",
+  "lol",
+  "mdr",
+  "my",
+  "of",
+  "oh",
+  "ok",
+  "okay",
+  "pc",
+  "pm",
+  "ptdr",
+  "stp",
+  "svp",
+  "t",
+  "that",
+  "the",
+  "this",
+  "to",
+  "tv",
+  "twitter",
+  "vs",
+  "what",
+  "whatsapp",
+  "with",
+  "www",
+  "xd",
+  "yeah",
+  "yes",
+  "you",
+  "your",
+  "youtube",
+  "ch",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j",
+  "k",
+  "l",
+  "n",
+  "o",
+  "p",
+  "q",
+  "r",
+  "s",
+  "u",
+  "v",
+  "w",
+  "x",
+  "z",
+  "mm",
+  "cm",
+  "kg",
+  "mg",
+  "ml",
+  "cv",
+  "so",
+  "rdc",
+  "rdv",
+  "mac",
+  "inter",
+  "mn",
+  "ah",
+  "eh",
+  "euh",
+  "heu",
+  "hum",
+  "hmm",
+  "hm",
+  "mmm",
+  "mmmm",
+  "hé",
+  "ho",
+  "ohh",
+  "ooh",
+  "oooh",
+  "ahh",
+  "aah",
+  "pff",
+  "pfff",
+  "ouf",
+  "bah",
+  "beurk",
+  "wow",
+  "oups",
+  "haha",
+  "hahaha",
+  "ha",
+  "hi",
+  "hihi",
+  "yay",
+  "bla",
+  "tss",
+  "psst",
+  "pst",
+  "hu",
+  "ha-ha",
+  "ass",
+  "re",
+  "ren",
+  "cu",
+  "ku",
+  "tva",
+  "usa",
+  "al",
+  "san",
+  "macron",
+  "st",
+  "do",
+  "man",
+  "ed",
+  "bill",
+  "mark",
+  "big",
+  "girl",
+  "pete",
+  "carter",
+  "boston",
+  "figaro",
+  "césar",
+  "dan",
+  "val",
+  "us",
+  "mi",
+  "vatican",
+  "havre",
+  "clément",
+  "ist",
+  "ci"
+ ],
+ "exclude_lemmas": [
+  "alpe",
+  "socceroos",
+  "havoir",
+  "élysée"
+ ],
+ "labels": {
+  "le": "art",
+  "un": "art",
+  "ensemble": "adv/noun",
+  "merci": "interj",
+  "tout": "det/pron",
+  "c'est-à-dire": "conj",
+  "bonjour": "interj",
+  "drôle": "adj",
+  "mien": "pron",
+  "tien": "pron",
+  "sien": "pron",
+  "tandis que": "conj",
+  "salut": "interj",
+  "être": "noun",
+  "soi": "pron",
+  "bravo": "interj",
+  "adieu": "interj/noun",
+  "bienvenue": "interj/noun",
+  "dedans": "adv",
+  "exact": "adj"
+ },
+ "share": {
+  "été": [
+   "noun",
+   {
+    "subs": 0.034,
+    "news": 0.038,
+    "wiki": 0.088
+   }
+  ],
+  "est": [
+   "noun",
+   {
+    "subs": 0.0014,
+    "news": 0.0083,
+    "wiki": 0.017
+   }
+  ],
+  "être": [
+   "noun",
+   {
+    "subs": 0.0088,
+    "news": 0.0057,
+    "wiki": 0.014
+   }
+  ]
+ },
+ "glosses": {
+  "le|art": {
+   "gloss": "the"
+  },
+  "de|prep": {
+   "gloss": "of, from"
+  },
+  "que|conj/pron": {
+   "gloss": "that, which, than"
+  },
+  "pas|adv": {
+   "gloss": "not (with ne)"
+  },
+  "il|pron": {
+   "gloss": "he, it"
+  },
+  "ne|adv": {
+   "gloss": "not (with pas)"
+  },
+  "dans|prep": {
+   "gloss": "in, into"
+  },
+  "se|pron": {
+   "gloss": "himself, herself, oneself (reflexive)"
+  },
+  "faire|verb": {
+   "gloss": "to do, to make"
+  },
+  "vous|pron": {
+   "gloss": "you (plural or formal)"
+  },
+  "y|pron": {
+   "gloss": "there, of it, about it"
+  },
+  "lui|pron": {
+   "gloss": "him, (to) him, (to) her"
+  },
+  "après|prep": {
+   "gloss": "after"
+  },
+  "venir|verb": {
+   "gloss": "to come"
+  },
+  "trouver|verb": {
+   "gloss": "to find"
+  },
+  "dernier|adj": {
+   "gloss": "last, latest"
+  },
+  "vie|noun": {
+   "gloss": "life"
+  },
+  "moins|adv": {
+   "gloss": "less, fewer, minus"
+  },
+  "fille|noun": {
+   "gloss": "girl, daughter"
+  },
+  "meilleur|adj": {
+   "gloss": "better, best"
+  },
+  "puis|conj": {
+   "gloss": "then"
+  },
+  "mieux|adv": {
+   "gloss": "better"
+  },
+  "coup|noun": {
+   "gloss": "blow, hit, knock"
+  },
+  "semaine|noun": {
+   "gloss": "week"
+  },
+  "jeune|adj": {
+   "gloss": "young"
+  },
+  "public|adj/noun": {
+   "gloss": "public; audience"
+  },
+  "tuer|verb": {
+   "gloss": "to kill"
+  },
+  "lieu|noun": {
+   "gloss": "place"
+  },
+  "gens|noun": {
+   "gloss": "people"
+  },
+  "mort|noun": {
+   "gloss": "death, dead person"
+  },
+  "tête|noun": {
+   "gloss": "head"
+  },
+  "père|noun": {
+   "gloss": "father"
+  },
+  "service|noun": {
+   "gloss": "service, favor"
+  },
+  "raison|noun": {
+   "gloss": "reason"
+  },
+  "lors|adv": {
+   "gloss": "then (lors de: during)"
+  },
+  "jusque|prep": {
+   "gloss": "until, up to"
+  },
+  "eux|pron": {
+   "gloss": "them"
+  },
+  "vacances|noun": {
+   "gloss": "holidays, vacation"
+  },
+  "moindre|adj": {
+   "gloss": "lesser, least"
+  },
+  "info|noun": {
+   "gloss": "news, info"
+  },
+  "réputé|adj": {
+   "gloss": "renowned"
+  },
+  "pib|noun": {
+   "gloss": "GDP"
+  },
+  "pdg|noun": {
+   "gloss": "CEO"
+  },
+  "bd|noun": {
+   "gloss": "comic book"
+  },
+  "sms|noun": {
+   "gloss": "text message"
+  },
+  "mal|adv/noun": {
+   "gloss": "badly; pain, harm"
+  },
+  "homme|noun": {
+   "gloss": "man"
+  },
+  "partie|noun": {
+   "gloss": "part, game"
+  },
+  "histoire|noun": {
+   "gloss": "story, history"
+  },
+  "accord|noun": {
+   "gloss": "agreement"
+  },
+  "droit|noun": {
+   "gloss": "right, law"
+  },
+  "parler|verb": {
+   "gloss": "to speak, to talk"
+  },
+  "celui|pron": {
+   "gloss": "the one"
+  },
+  "en|prep": {
+   "gloss": "in, to, by"
+  },
+  "plus|adv": {
+   "gloss": "more, most"
+  },
+  "dire|verb": {
+   "gloss": "to say, to tell"
+  },
+  "devoir|verb": {
+   "gloss": "must, to have to, to owe"
+  },
+  "même|adv/adj": {
+   "gloss": "even; same"
+  },
+  "personne|noun": {
+   "gloss": "person"
+  },
+  "fait|noun": {
+   "gloss": "fact"
+  },
+  "aller|verb": {
+   "gloss": "to go"
+  },
+  "falloir|verb": {
+   "gloss": "to be necessary (il faut: one must)"
+  },
+  "donner|verb": {
+   "gloss": "to give"
+  },
+  "beau|adj": {
+   "gloss": "beautiful, handsome, fine"
+  },
+  "politique|adj/noun": {
+   "gloss": "political; politics, policy"
+  },
+  "enfant|noun": {
+   "gloss": "child"
+  },
+  "pays|noun": {
+   "gloss": "country"
+  },
+  "nom|noun": {
+   "gloss": "name, noun"
+  },
+  "comme|prep": {
+   "gloss": "like, as"
+  },
+  "quoi|pron": {
+   "gloss": "what"
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+  "format": "fremd.usage/1",
+  "id": "it.podcast-pranzo-domenica",
+  "language": "it",
+  "kind": "audio",
+  "genre": "podcast",
+  "title": "Il pranzo della domenica",
+  "summary": "Two friends talk about Sunday lunch at grandma’s.",
+  "level": "B1",
+  "minutes": 2,
+  "source": {
+    "name": "Fremd sample podcast",
+    "license": "Written for Fremd, read by system voices"
+  },
+  "media": {
+    "src": "usage-it-podcast-pranzo-domenica.m4a",
+    "duration": 47.06
+  },
+  "segments": [
+    {
+      "speaker": "Giulia",
+      "text": "Marco, che cosa fai domenica?",
+      "translation": "Marco, what are you doing on Sunday?",
+      "start": 0.35,
+      "end": 2.59
+    },
+    {
+      "speaker": "Marco",
+      "text": "Come sempre, pranzo da mia nonna. Ogni domenica cucina per tutta la famiglia: siamo almeno in dodici.",
+      "translation": "Same as always, lunch at my grandmother’s. Every Sunday she cooks for the whole family: there are at least twelve of us.",
+      "start": 3.29,
+      "end": 10.68
+    },
+    {
+      "speaker": "Giulia",
+      "text": "Dodici persone! E che cosa prepara?",
+      "translation": "Twelve people! And what does she make?",
+      "start": 11.38,
+      "end": 13.94
+    },
+    {
+      "speaker": "Marco",
+      "text": "Prima le lasagne, poi l’arrosto con le patate, e alla fine il tiramisù. Dopo pranzo nessuno riesce a muoversi.",
+      "translation": "First lasagne, then roast meat with potatoes, and tiramisù to finish. After lunch nobody can move.",
+      "start": 14.64,
+      "end": 22.07
+    },
+    {
+      "speaker": "Giulia",
+      "text": "Anche mia nonna faceva così. Mi ha insegnato a fare la pasta fresca a mano, con la farina e le uova.",
+      "translation": "My grandmother used to do that too. She taught me to make fresh pasta by hand, with flour and eggs.",
+      "start": 22.77,
+      "end": 28.54
+    },
+    {
+      "speaker": "Marco",
+      "text": "Davvero? Io non ho mai provato. Mi sembra difficilissimo.",
+      "translation": "Really? I’ve never tried. It seems really hard to me.",
+      "start": 29.24,
+      "end": 33.98
+    },
+    {
+      "speaker": "Giulia",
+      "text": "Ma no, ci vuole solo un po’ di pazienza. Se vuoi, sabato la facciamo insieme e domenica la porti a tua nonna.",
+      "translation": "Not at all, it just takes a bit of patience. If you like, we’ll make it together on Saturday and you can take it to your grandmother on Sunday.",
+      "start": 34.68,
+      "end": 41.77
+    },
+    {
+      "speaker": "Marco",
+      "text": "Affare fatto! Ma se non è buona, la colpa è tua.",
+      "translation": "Deal! But if it’s no good, it’s your fault.",
+      "start": 42.47,
+      "end": 46.46
+    }
+  ],
+  "glossary": [
+    {
+      "term": "pranzare",
+      "meaning": "to have lunch"
+    },
+    {
+      "term": "l’arrosto",
+      "meaning": "roast"
+    },
+    {
+      "term": "la farina",
+      "meaning": "flour"
+    },
+    {
+      "term": "le uova",
+      "meaning": "eggs"
+    },
+    {
+      "term": "ci vuole",
+      "meaning": "it takes"
+    },
+    {
+      "term": "affare fatto",
+      "meaning": "deal!"
+    },
+    {
+      "term": "la colpa",
+      "meaning": "fault, blame"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "Dove pranza Marco la domenica?",
+      "options": [
+        "Al ristorante",
+        "Da sua nonna",
+        "A casa di Giulia"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "prompt": "Che cosa prepara la nonna alla fine del pranzo?",
+      "options": [
+        "Le lasagne",
+        "L’arrosto",
+        "Il tiramisù"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "truefalse",
+      "statement": "Marco sa già fare la pasta fresca.",
+      "answer": false,
+      "explanation": "*Io non ho mai provato*: he has never tried."
+    },
+    {
+      "type": "choice",
+      "prompt": "Che cosa propone Giulia?",
+      "options": [
+        "Di andare al ristorante",
+        "Di fare la pasta insieme sabato",
+        "Di invitare la nonna"
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "format": "fremd.usage/1",
+  "id": "fr.radio-meteo",
+  "language": "fr",
+  "kind": "audio",
+  "genre": "radio",
+  "title": "La météo du week-end",
+  "summary": "Rain in the west, mild in the south, snow in the mountains.",
+  "level": "A2",
+  "minutes": 2,
+  "source": {
+    "name": "Fremd sample broadcast",
+    "license": "Written for Fremd, read by a system voice"
+  },
+  "media": {
+    "src": "usage-fr-radio-meteo.m4a",
+    "duration": 35.34
+  },
+  "segments": [
+    {
+      "speaker": "Présentatrice",
+      "text": "Bonjour à tous, voici la météo pour ce week-end.",
+      "translation": "Hello everyone, here’s the weather for this weekend.",
+      "start": 0.35,
+      "end": 3.79
+    },
+    {
+      "speaker": "Présentatrice",
+      "text": "Samedi, il va pleuvoir sur toute la Bretagne et la Normandie, avec un vent fort sur les côtes. À Paris, le ciel sera gris le matin, mais quelques éclaircies sont prévues l’après-midi.",
+      "translation": "On Saturday it’s going to rain across Brittany and Normandy, with strong winds on the coast. In Paris the sky will be grey in the morning, but a few sunny spells are expected in the afternoon.",
+      "start": 4.24,
+      "end": 15.25
+    },
+    {
+      "speaker": "Présentatrice",
+      "text": "Dans le Sud, il fait beau et doux : jusqu’à dix-neuf degrés à Marseille et à Nice.",
+      "translation": "In the South it’s fine and mild: up to nineteen degrees in Marseille and Nice.",
+      "start": 15.7,
+      "end": 20.83
+    },
+    {
+      "speaker": "Présentatrice",
+      "text": "Dimanche, attention au froid dans l’Est : il peut neiger en montagne, dans les Alpes et dans les Vosges. À Strasbourg, les températures descendent à moins deux degrés le matin.",
+      "translation": "On Sunday, watch out for the cold in the East: it may snow in the mountains, in the Alps and the Vosges. In Strasbourg, temperatures drop to minus two degrees in the morning.",
+      "start": 21.28,
+      "end": 31.33
+    },
+    {
+      "speaker": "Présentatrice",
+      "text": "Bon week-end, et n’oubliez pas votre écharpe !",
+      "translation": "Have a good weekend, and don’t forget your scarf!",
+      "start": 31.78,
+      "end": 34.74
+    }
+  ],
+  "glossary": [
+    {
+      "term": "pleuvoir",
+      "meaning": "to rain"
+    },
+    {
+      "term": "une éclaircie",
+      "meaning": "sunny spell"
+    },
+    {
+      "term": "doux",
+      "meaning": "mild"
+    },
+    {
+      "term": "neiger",
+      "meaning": "to snow"
+    },
+    {
+      "term": "une écharpe",
+      "meaning": "scarf"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "Quel temps fait-il samedi en Bretagne ?",
+      "options": [
+        "Il pleut",
+        "Il neige",
+        "Il fait beau"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "prompt": "Où fait-il dix-neuf degrés ?",
+      "options": [
+        "À Paris",
+        "À Marseille et à Nice",
+        "À Strasbourg"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "truefalse",
+      "statement": "Il peut neiger dimanche dans les Alpes.",
+      "answer": true
+    },
+    {
+      "type": "choice",
+      "prompt": "Que conseille la présentatrice ?",
+      "options": [
+        "De prendre une écharpe",
+        "De rester à la maison",
+        "D’aller à la plage"
+      ],
+      "answer": 0
+    }
+  ]
+}
