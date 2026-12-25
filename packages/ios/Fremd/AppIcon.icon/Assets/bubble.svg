@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Speech bubble in chalk: a rounded body with a short tail at the lower left. -->
+  <path fill="#EEF1EE" d="M348,222 H676 A176,176 0 0 1 852,398 V536 A176,176 0 0 1 676,712 H348 A176,176 0 0 1 172,536 V398 A176,176 0 0 1 348,222 Z"/>
+  <path fill="#EEF1EE" d="M292,632 L472,632 L472,710 C422,756 342,804 258,824 C290,786 304,746 300,710 Z"/>
+</svg>

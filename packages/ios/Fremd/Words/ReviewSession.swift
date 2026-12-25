@@ -51,6 +51,13 @@ final class ReviewQueue {
             if index % 3 == 2, let next = newIterator.next() { queue.append(Item(entry: next)) }
         }
         while let next = newIterator.next() { queue.append(Item(entry: next)) }
+        #if DEBUG
+        // `-card <word>` puts that word first, for screenshots.
+        if let word = DebugLaunch.value("-card"), let entry = library.deck.first(where: { $0.word == word }) {
+            queue.removeAll { $0.entry.id == entry.id }
+            queue.insert(Item(entry: entry), at: 0)
+        }
+        #endif
 
         items = queue
         dueCount = due.count

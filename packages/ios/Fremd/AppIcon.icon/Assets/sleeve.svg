@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- A barbell sleeve in steel ink, as in fit's icon: shaft, inner collar, sleeve, clamp. -->
+  <g fill="#13202D">
+    <rect x="223" y="453" width="160" height="28" rx="10"/>
+    <rect x="333" y="445" width="472" height="44" rx="14"/>
+    <rect x="319" y="391" width="38" height="152" rx="13"/>
+    <rect x="711" y="407" width="38" height="120" rx="13"/>
+  </g>
+</svg>

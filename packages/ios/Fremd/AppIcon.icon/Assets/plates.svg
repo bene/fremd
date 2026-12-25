@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- The three parts of a day as bumper plates: Words blue, Grammar red, Usage green. -->
+  <rect x="373" y="301" width="100" height="332" rx="30" fill="#2456C8"/>
+  <rect x="489" y="301" width="114" height="332" rx="34" fill="#D23A2E"/>
+  <rect x="619" y="301" width="76" height="332" rx="23" fill="#23924F"/>
+</svg>

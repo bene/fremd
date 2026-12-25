@@ -1,5 +1,16 @@
 # Fremd
 
+<p align="center">
+  <img src="AppStore/Screenshots/en-US/iphone-6.9/01-today.png" width="115" alt="Today: the day's goals and streak">
+  <img src="AppStore/Screenshots/en-US/iphone-6.9/02-review.png" width="115" alt="A word card with its answer showing">
+  <img src="AppStore/Screenshots/en-US/iphone-6.9/03-reader.png" width="115" alt="A news article with a word looked up">
+  <img src="AppStore/Screenshots/en-US/iphone-6.9/04-lesson.png" width="115" alt="A grammar lesson">
+  <img src="AppStore/Screenshots/en-US/iphone-6.9/05-listen.png" width="115" alt="A radio clip with its transcript">
+  <img src="AppStore/Screenshots/en-US/iphone-6.9/06-words.png" width="115" alt="Coverage of everyday Spanish">
+  <img src="AppStore/Screenshots/en-US/iphone-6.9/07-progress.png" width="115" alt="Streak and progress">
+  <img src="AppStore/Screenshots/en-US/iphone-6.9/08-languages.png" width="115" alt="Spanish, French or Italian">
+</p>
+
 Fremd is an app for learning Spanish, French or Italian in a few minutes a day. It has three parts:
 
 - **Words**: flash cards for the 5,000 most common words, scheduled by spaced repetition
@@ -52,6 +63,11 @@ Debug builds accept these launch arguments, which can be set in the scheme or pa
 | `-lesson N` | with `-screen lesson`, open the Nth lesson, counted from 0 |
 | `-step N` | open a lesson or quiz at step N |
 | `-reveal` | open review with the first card's answer showing |
+| `-card WORD` | with `-screen review`, put WORD first in the queue |
+| `-lookup WORD` | with `-screen reader`, open the lookup sheet for WORD as if it had been tapped |
+| `-transcript` | with `-screen listen`, show the transcript |
+| `-seek N` | with `-screen listen`, move the clip to second N |
+| `-language es\|fr\|it` | learn that language (the Settings value, for this launch) |
 
 For example:
 
@@ -99,6 +115,7 @@ playback, and a tap on a line jumps to it.
 | `Session/` | session frame (close button, progress, goal clock, celebrations) and the exercise views |
 | `Content/` | content types and loader, and the content files per language |
 | `DemoData.swift` | sample history for `-demo` and previews |
+| `AppIcon.icon` | the app icon, an Icon Composer document (see Design) |
 
 Any file added under `Fremd/` is part of the target, with no project edit needed. Resources end up
 flat in the app bundle, so content file names carry their language (see FORMAT.md).
@@ -131,6 +148,29 @@ text and cards, and colors taken from bumper plates. Each part has its plate: bl
 for Grammar and green for Usage. Yellow is kept for the one thing to do next on each screen, such
 as *Continue grammar*, *Show answer* or the play button of a clip that hasn't been heard yet.
 Headings use expanded black SF.
+
+The app icon is a sibling of fit's: fit's barbell sleeve inside a chalk speech bubble, on the same
+steel-ink ground, with one plate for each part. It is an Icon Composer document,
+`Fremd/AppIcon.icon`, with the bubble, the sleeve and the plates as separate SVG layers, so the
+system renders it in Liquid Glass and makes the dark, clear and tinted versions itself. Open it in
+Icon Composer (in Xcode's Developer Tools) to edit it.
+
+## App Store screenshots
+
+`AppStore/Screenshots` holds the App Store screenshots for iPhone 6.9" (1320 × 2868) and iPad 13"
+(2064 × 2752), in English (`en-US`) and German (`de-DE`). To make them again, run this from this
+folder:
+
+```sh
+Scripts/AppStoreScreenshots/make.sh
+```
+
+It builds the app, captures the demo screens on an iPhone Pro Max and an iPad Pro 13" simulator in
+both languages, and composes the slides. It takes about a quarter of an hour, and leaves the two
+simulators set to English. Headlines, captions and the regions lifted out of each screen are listed
+at the top of `Scripts/AppStoreScreenshots/compose.swift`. To try a change there without capturing
+again, run `make.sh` once with `RAW=<dir>` to keep the captures, then again with
+`RAW=<dir> COMPOSE_ONLY=1`.
 
 ## Licenses and credits
 

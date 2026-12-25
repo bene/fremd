@@ -397,6 +397,7 @@ private struct ReadView: View {
             WordDetailSheet(entry: lookup.entry, language: item.language, tappedForm: lookup.form)
         }
         .overlay(alignment: .bottom) { MissedToast(word: $missed) }
+        .task { await applyDebugLaunch() }
     }
 
     private func tap(_ word: String) {
@@ -405,6 +406,15 @@ private struct ReadView: View {
         } else {
             withAnimation(.snappy) { missed = word }
         }
+    }
+
+    /// `-lookup <word>` opens the lookup sheet for a word, as if it had been tapped.
+    private func applyDebugLaunch() async {
+        #if DEBUG
+        guard let word = DebugLaunch.value("-lookup") else { return }
+        try? await Task.sleep(for: .milliseconds(800)) // let the session cover settle first
+        tap(word)
+        #endif
     }
 }
 
@@ -553,7 +563,7 @@ private struct ListenView: View {
     let player: ClipPlayer
 
     @Environment(ContentLibrary.self) private var library
-    @State private var showTranscript = false
+    @State private var showTranscript = DebugLaunch.flag("-transcript")
     @State private var showTranslation = false
     @State private var lookup: Lookup?
     @State private var missed: String?
@@ -597,7 +607,10 @@ private struct ListenView: View {
             .frame(maxWidth: 640, alignment: .leading)
             .frame(maxWidth: .infinity)
         }
-        .onAppear { if let media = item.media { player.load(media) } }
+        .onAppear {
+            if let media = item.media { player.load(media) }
+            if let seconds = DebugLaunch.number("-seek") { player.seek(to: Double(seconds)) }
+        }
         .sheet(item: $lookup) { lookup in
             WordDetailSheet(entry: lookup.entry, language: item.language, tappedForm: lookup.form)
         }

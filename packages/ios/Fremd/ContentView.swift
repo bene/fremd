@@ -74,6 +74,15 @@ enum DebugLaunch {
         return nil
     }
 
+    /// The text after a launch argument, as in `-lookup coches`.
+    static func value(_ name: String) -> String? {
+        #if DEBUG
+        let args = ProcessInfo.processInfo.arguments
+        if let index = args.firstIndex(of: name), index + 1 < args.count { return args[index + 1] }
+        #endif
+        return nil
+    }
+
     static func flag(_ name: String) -> Bool {
         #if DEBUG
         return ProcessInfo.processInfo.arguments.contains(name)
