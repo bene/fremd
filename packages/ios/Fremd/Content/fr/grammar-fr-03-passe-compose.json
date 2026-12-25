@@ -50,10 +50,7 @@
           ],
           [
             "il / elle",
-            {
-              "en": "a",
-              "de": "ein/eine"
-            },
+            "a",
             "mangé"
           ],
           [
@@ -108,10 +105,7 @@
         "de": "Sie hat Brot gekauft."
       },
       "options": [
-        {
-          "en": "a",
-          "de": "ein/eine"
-        },
+        "a",
         "est",
         "as"
       ],
